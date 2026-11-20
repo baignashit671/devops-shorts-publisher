@@ -1,5 +1,5 @@
 # Publishes a Short to YouTube when the daily Claude run pushes a branch named publish/<name>.
-# That branch holds exactly two files at its root: <anything>.mp4 and metadata.json
+# The branch is made FROM main (so it carries this workflow) and adds video/<anything>.mp4 + video/metadata.json
 #   { "title", "description", "tags": [...], "category_id", "privacy", "topic", "style" }
 # After the upload the workflow writes results/<name>.json + a _published.md line on main
 # and deletes the publish branch (so videos don't pile up in the repo).
@@ -34,7 +34,10 @@ jobs:
 
       - name: Check out the publish branch (video)
         uses: actions/checkout@v4
-        with: { ref: "${{ env.BRANCH }}", path: pub }
+        with: { ref: "${{ env.BRANCH }}", path: branch }
+
+      - name: Link the video folder
+        run: ln -s branch/video pub
 
       - name: Name + skip if already published
         id: guard
