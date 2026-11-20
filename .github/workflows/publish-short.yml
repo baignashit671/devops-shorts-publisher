@@ -1,22 +1,24 @@
-# Publishes a Short to YouTube when the daily Claude run creates a GitHub Release.
-# The release must carry two assets: the video (*.mp4) and metadata.json
+# Publishes a Short to YouTube when the daily Claude run pushes a branch named publish/<name>.
+# That branch holds exactly two files at its root: <anything>.mp4 and metadata.json
 #   { "title", "description", "tags": [...], "category_id", "privacy", "topic", "style" }
+# After the upload the workflow writes results/<name>.json + a _published.md line on main
+# and deletes the publish branch (so videos don't pile up in the repo).
 name: Publish Short to YouTube
 
 on:
-  release:
-    types: [published]
+  push:
+    branches: ["publish/**"]
   workflow_dispatch:
     inputs:
-      tag:
-        description: "Release tag to (re)publish"
+      branch:
+        description: "publish/<name> branch to (re)publish"
         required: true
 
 permissions:
   contents: write
 
 concurrency:
-  group: publish-${{ github.event.release.tag_name || inputs.tag }}
+  group: publish-${{ github.ref_name || inputs.branch }}
   cancel-in-progress: false
 
 jobs:
@@ -24,26 +26,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      TAG: ${{ github.event.release.tag_name || inputs.tag }}
-      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ inputs.branch || github.ref_name }}
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out main (scripts + log)
+        uses: actions/checkout@v4
+        with: { ref: main, path: main }
 
-      - name: Skip if already published
+      - name: Check out the publish branch (video)
+        uses: actions/checkout@v4
+        with: { ref: "${{ env.BRANCH }}", path: pub }
+
+      - name: Name + skip if already published
         id: guard
         run: |
-          notes=$(gh release view "$TAG" --json body -q .body)
-          if echo "$notes" | grep -q "youtube.com/watch"; then
-            echo "Already published: $notes"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          name="${BRANCH#publish/}"; echo "name=$name" >> "$GITHUB_OUTPUT"
+          if [ -f "main/results/$name.json" ]; then
+            echo "Already published:"; cat "main/results/$name.json"; echo "skip=true" >> "$GITHUB_OUTPUT"
           else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
-
-      - name: Download release assets
-        if: steps.guard.outputs.skip == 'false'
-        run: |
-          mkdir -p dl && gh release download "$TAG" -D dl
-          ls -la dl
-          test -f dl/metadata.json
-          ls dl/*.mp4
+          ls -la pub; test -f pub/metadata.json; ls pub/*.mp4
 
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.skip == 'false'
@@ -59,15 +59,30 @@ jobs:
           EXPECTED_CHANNEL_ID: UCwyWfptctY0e1BHY_GAD12w
         run: |
           pip install -q google-api-python-client google-auth
-          python scripts/upload_youtube.py dl
+          python main/scripts/upload_youtube.py pub
 
-      - name: Record link on the release and in the log
+      - name: Record the result on main
         if: steps.guard.outputs.skip == 'false'
+        env:
+          NAME: ${{ steps.guard.outputs.name }}
+          URL: ${{ steps.yt.outputs.url }}
         run: |
-          url="${{ steps.yt.outputs.url }}"
-          gh release edit "$TAG" --notes "Published: $url"
-          line=$(python -c "import json;m=json.load(open('dl/metadata.json'));print(f\"- $(date -u +%F) | {m.get('topic','')} | {m.get('style','')} | {m['title']} | $url\")")
+          cd main
+          mkdir -p results
+          python - <<'PY'
+          import json, os, datetime
+          m = json.load(open('../pub/metadata.json'))
+          name, url = os.environ['NAME'], os.environ['URL']
+          d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          json.dump({'name': name, 'url': url, 'title': m['title'], 'privacy': m.get('privacy', 'public'), 'date': d},
+                    open(f'results/{name}.json', 'w'), indent=1)
+          if m.get('privacy', 'public') == 'public':
+              open('_published.md', 'a').write(f"- {d} | {m.get('topic','')} | {m.get('style','')} | {m['title']} | {url}\n")
+          PY
           git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
-          git pull --rebase -q
-          echo "$line" >> _published.md
-          git add _published.md && git commit -m "log: $TAG $url" && git push
+          git add -A && git commit -m "published: $NAME $URL"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+
+      - name: Delete the publish branch
+        if: always() && steps.guard.outcome == 'success'
+        run: git -C main push origin --delete "$BRANCH" || true
