@@ -1,0 +1,73 @@
+# Publishes a Short to YouTube when the daily Claude run creates a GitHub Release.
+# The release must carry two assets: the video (*.mp4) and metadata.json
+#   { "title", "description", "tags": [...], "category_id", "privacy", "topic", "style" }
+name: Publish Short to YouTube
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to (re)publish"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-${{ github.event.release.tag_name || inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip if already published
+        id: guard
+        run: |
+          notes=$(gh release view "$TAG" --json body -q .body)
+          if echo "$notes" | grep -q "youtube.com/watch"; then
+            echo "Already published: $notes"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Download release assets
+        if: steps.guard.outputs.skip == 'false'
+        run: |
+          mkdir -p dl && gh release download "$TAG" -D dl
+          ls -la dl
+          test -f dl/metadata.json
+          ls dl/*.mp4
+
+      - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip == 'false'
+        with: { python-version: "3.12" }
+
+      - name: Upload to YouTube
+        if: steps.guard.outputs.skip == 'false'
+        id: yt
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCwyWfptctY0e1BHY_GAD12w
+        run: |
+          pip install -q google-api-python-client google-auth
+          python scripts/upload_youtube.py dl
+
+      - name: Record link on the release and in the log
+        if: steps.guard.outputs.skip == 'false'
+        run: |
+          url="${{ steps.yt.outputs.url }}"
+          gh release edit "$TAG" --notes "Published: $url"
+          line=$(python -c "import json;m=json.load(open('dl/metadata.json'));print(f\"- $(date -u +%F) | {m.get('topic','')} | {m.get('style','')} | {m['title']} | $url\")")
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git pull --rebase -q
+          echo "$line" >> _published.md
+          git add _published.md && git commit -m "log: $TAG $url" && git push
