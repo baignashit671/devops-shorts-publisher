@@ -2,3 +2,4 @@
 One line per published Short: date | topic | style | title | YouTube link. Never repeat a topic listed here.
 
 - 2026-11-19 | Why framework-only developers hit a wall (fundamentals vs frameworks) | deep-dive (studio host variant) | Why Framework-Only Developers Hit a Wall | https://www.youtube.com/watch?v=ea1_NN2i0m0
+- 2026-11-21 | Turkey tryptophan myth / Thanksgiving food coma | deep-dive | Is Turkey Why You Pass Out? #shorts | https://www.youtube.com/watch?v=sj9J30hfBU0
