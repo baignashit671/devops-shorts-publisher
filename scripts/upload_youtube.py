@@ -32,7 +32,7 @@ if want:
 title = meta['title'][:100]
 body = {
     'snippet': {'title': title, 'description': meta.get('description', ''), 'tags': meta.get('tags', [])[:15],
-                'categoryId': str(meta.get('category_id', '28')), 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
+                'categoryId': str(meta.get('category_id', '27')), 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
     'status': {'privacyStatus': meta.get('privacy', 'public'), 'selfDeclaredMadeForKids': False, 'embeddable': True,
                'license': 'youtube'},
 }
