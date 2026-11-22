@@ -1,0 +1,42 @@
+{
+ "updated": "2026-11-22T09:15Z",
+ "channel": {
+  "viewCount": 465069,
+  "subscriberCount": 1450,
+  "videoCount": 273
+ },
+ "videos": [
+  {
+   "id": "sj9J30hfBU0",
+   "url": "https://www.youtube.com/watch?v=sj9J30hfBU0",
+   "title": "Is Turkey Why You Pass Out? #shorts",
+   "published": "2026-11-21T15:04:43Z",
+   "duration": "PT41S",
+   "category_id": "27",
+   "views": 1454,
+   "likes": 23,
+   "comments": 0,
+   "hours_live": 18.2,
+   "views_per_hour": 80.0,
+   "date": "2026-11-21",
+   "topic": "Turkey tryptophan myth / Thanksgiving food coma",
+   "style": "deep-dive"
+  },
+  {
+   "id": "ea1_NN2i0m0",
+   "url": "https://www.youtube.com/watch?v=ea1_NN2i0m0",
+   "title": "Why Framework-Only Developers Hit a Wallachia",
+   "published": "2026-11-19T15:32:55Z",
+   "duration": "PT42S",
+   "category_id": "27",
+   "views": 161,
+   "likes": 4,
+   "comments": 0,
+   "hours_live": 65.7,
+   "views_per_hour": 2.5,
+   "date": "2026-11-19",
+   "topic": "Why framework-only developers hit a wall (fundamentals vs frameworks)",
+   "style": "deep-dive (studio host variant)"
+  }
+ ]
+}
