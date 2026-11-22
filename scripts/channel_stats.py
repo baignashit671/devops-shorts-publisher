@@ -35,6 +35,6 @@ for i in range(0, len(ids), 50):
                        'hours_live': round(hrs, 1), 'views_per_hour': round(v / hrs, 1), **log.get(it['id'], {})})
 videos.sort(key=lambda x: x['published'], reverse=True)
 ch = yt.channels().list(part='statistics', mine=True).execute()['items'][0]['statistics']
-out = {'updated': now.strftime('%Y-%m-%dT%H:%MZ'), 'channel': {k: int(v) for k, v in ch.items() if v.isdigit()}, 'videos': videos}
+out = {'updated': now.strftime('%Y-%m-%dT%H:%MZ'), 'channel': {k: int(v) for k, v in ch.items() if str(v).isdigit()}, 'videos': videos}
 os.makedirs('stats', exist_ok=True); json.dump(out, open('stats/latest.json', 'w'), indent=1)
 print(json.dumps(out['channel']), len(videos), 'videos')
