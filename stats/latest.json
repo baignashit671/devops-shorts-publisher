@@ -1,11 +1,27 @@
 {
- "updated": "2026-11-22T09:15Z",
+ "updated": "2026-11-22T20:17Z",
  "channel": {
-  "viewCount": 465069,
-  "subscriberCount": 1450,
-  "videoCount": 273
+  "viewCount": 466603,
+  "subscriberCount": 1460,
+  "videoCount": 277
  },
  "videos": [
+  {
+   "id": "TNRW4kkNg1M",
+   "url": "https://www.youtube.com/watch?v=TNRW4kkNg1M",
+   "title": "What If Your Spacesuit Tore Open? #shorts",
+   "published": "2026-11-22T14:54:44Z",
+   "duration": "PT28S",
+   "category_id": "27",
+   "views": 1158,
+   "likes": 30,
+   "comments": 2,
+   "hours_live": 5.4,
+   "views_per_hour": 215.4,
+   "date": "2026-11-22",
+   "topic": "Spacesuit tears open in space / body in vacuum",
+   "style": "deep-dive"
+  },
   {
    "id": "sj9J30hfBU0",
    "url": "https://www.youtube.com/watch?v=sj9J30hfBU0",
@@ -13,11 +29,11 @@
    "published": "2026-11-21T15:04:43Z",
    "duration": "PT41S",
    "category_id": "27",
-   "views": 1454,
+   "views": 1471,
    "likes": 23,
    "comments": 0,
-   "hours_live": 18.2,
-   "views_per_hour": 80.0,
+   "hours_live": 29.2,
+   "views_per_hour": 50.4,
    "date": "2026-11-21",
    "topic": "Turkey tryptophan myth / Thanksgiving food coma",
    "style": "deep-dive"
@@ -29,11 +45,11 @@
    "published": "2026-11-19T15:32:55Z",
    "duration": "PT42S",
    "category_id": "27",
-   "views": 161,
+   "views": 162,
    "likes": 4,
    "comments": 0,
-   "hours_live": 65.7,
-   "views_per_hour": 2.5,
+   "hours_live": 76.7,
+   "views_per_hour": 2.1,
    "date": "2026-11-19",
    "topic": "Why framework-only developers hit a wall (fundamentals vs frameworks)",
    "style": "deep-dive (studio host variant)"
