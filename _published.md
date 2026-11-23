@@ -4,3 +4,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-19 | Why framework-only developers hit a wall (fundamentals vs frameworks) | deep-dive (studio host variant) | Why Framework-Only Developers Hit a Wall | https://www.youtube.com/watch?v=ea1_NN2i0m0
 - 2026-11-21 | Turkey tryptophan myth / Thanksgiving food coma | deep-dive | Is Turkey Why You Pass Out? #shorts | https://www.youtube.com/watch?v=sj9J30hfBU0
 - 2026-11-22 | Spacesuit tears open in space / body in vacuum | deep-dive | What If Your Spacesuit Tore Open? #shorts | https://www.youtube.com/watch?v=TNRW4kkNg1M
+- 2026-11-23 | Knight Capital 2012 bad deploy lost $460M in 45 min | tall-tale | One Server Lost $10 Million a Minute #shorts | https://www.youtube.com/watch?v=AIul4B8UCWE
