@@ -5,3 +5,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-21 | Turkey tryptophan myth / Thanksgiving food coma | deep-dive | Is Turkey Why You Pass Out? #shorts | https://www.youtube.com/watch?v=sj9J30hfBU0
 - 2026-11-22 | Spacesuit tears open in space / body in vacuum | deep-dive | What If Your Spacesuit Tore Open? #shorts | https://www.youtube.com/watch?v=TNRW4kkNg1M
 - 2026-11-23 | Knight Capital 2012 bad deploy lost $460M in 45 min | tall-tale | One Server Lost $10 Million a Minute #shorts | https://www.youtube.com/watch?v=AIul4B8UCWE
+- 2026-11-23 | Sinking to the Challenger Deep / ocean pressure on the body | deep-dive | What If You Sank to the Deepest Ocean? #shorts | https://www.youtube.com/watch?v=2y5aHDtSVRU
