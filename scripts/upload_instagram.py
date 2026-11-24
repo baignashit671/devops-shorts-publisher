@@ -54,8 +54,13 @@ def caption_for(meta):
     # Links aren't clickable on IG: drop them, and drop a label left dangling ("More:", "Watch here ->").
     desc = re.sub(r'https?://\S+', '', meta.get('description', ''))
     desc = '\n'.join(re.sub(r'\s*[^.!?\n]{0,30}(:|->|→|–|-)\s*$', '', l.rstrip()) for l in desc.splitlines())
+    # YouTube-only bits: #shorts, "Subscribe" (on Instagram it's "Follow").
+    yt_only = lambda s: '\n'.join(l.strip() for l in re.sub(r'#shorts\b', '', s, flags=re.I).splitlines()).replace('  ', ' ')
+    desc = yt_only(desc).replace('Subscribe', 'Follow').replace('subscribe', 'follow')
     desc = re.sub(r'\n{3,}', '\n\n', desc).strip()
-    parts = [meta['title'].strip(), desc, hashtags]
+    if re.search(r'#\w', desc):  # description already carries hashtags: don't add a second set
+        hashtags = ''
+    parts = [yt_only(meta['title']).strip(), desc, hashtags]
     return '\n\n'.join(p for p in parts if p)[:2200]
 
 

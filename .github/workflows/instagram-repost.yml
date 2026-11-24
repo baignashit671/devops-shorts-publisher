@@ -1,0 +1,64 @@
+# Manual: post an already-published Short to Instagram only (YouTube is not touched).
+# Input: the publish commit (its video/ folder holds the mp4 + metadata.json) and the result name.
+# Adds instagram_url to results/<name>.json on main. Skips if that result already has an instagram_url.
+name: Instagram repost
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: "Commit SHA of the publish/<name> branch (has video/)"
+        required: true
+      name:
+        description: "Result name, e.g. 2026-11-24-ice-cracked"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-repost
+  cancel-in-progress: false
+
+jobs:
+  repost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: main }
+      - uses: actions/checkout@v4
+        with: { ref: "${{ inputs.commit }}", path: branch, sparse-checkout: video }
+      - name: Skip if already on Instagram
+        id: guard
+        env: { NAME: "${{ inputs.name }}" }
+        run: |
+          f="main/results/$NAME.json"
+          test -f "$f" || { echo "no $f"; exit 1; }
+          if grep -q instagram_url "$f"; then echo "already posted:"; cat "$f"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+          ls -la branch/video
+      - name: Post Reel to Instagram
+        if: steps.guard.outputs.skip == 'false'
+        id: ig
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_USER_ID: "17841462616522972"
+        run: python3 main/scripts/upload_instagram.py branch/video
+      - name: Record the Reel link on main
+        if: steps.guard.outputs.skip == 'false' && steps.ig.outputs.ig_url != ''
+        env:
+          NAME: ${{ inputs.name }}
+          IG_URL: ${{ steps.ig.outputs.ig_url }}
+        run: |
+          cd main
+          python3 - <<'PY'
+          import json, os
+          p = f"results/{os.environ['NAME']}.json"
+          r = json.load(open(p)); r['instagram_url'] = os.environ['IG_URL']
+          json.dump(r, open(p, 'w'), indent=1)
+          PY
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -m "instagram: $NAME $IG_URL"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

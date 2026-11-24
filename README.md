@@ -13,7 +13,7 @@ then deletes the publish branch.
   (public videos only; skip one with `"instagram": false`, override the caption with `"instagram_caption"`).
   If it fails, YouTube is unaffected; the Reel link lands in `results/<name>.json` as `instagram_url`.
   Secret `IG_ACCESS_TOKEN` (system-user token, DGZ Publisher app, Unified login, never expires; calls go to graph.facebook.com),
-  variable `IG_USERNAME`. **Instagram token check** workflow (manual): reads the account and does an upload dry run, never posts.
+  variable `IG_USERNAME`. **Instagram repost** workflow (manual): posts an already-published Short (by its publish commit SHA) to Instagram only. **Instagram token check** workflow (manual): reads the account and does an upload dry run, never posts.
   `GH_SECRETS_PAT` (Secrets read/write on this repo) is stored for future token rotation; nothing uses it yet.
 - `scripts/channel_stats.py` + **Channel stats snapshot** workflow (00:05 and 13:05 UTC): writes `stats/latest.json`
   (subscribers + views/likes/comments per Short) so each daily run can learn which topics, styles and titles work
