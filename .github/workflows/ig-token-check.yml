@@ -41,7 +41,7 @@ jobs:
                   with urllib.request.urlopen(url, timeout=20) as r:
                       data = json.load(r)
                   print(f"OK   {label}: {json.dumps(data)}")
-                  if data.get("username"):
+                  if isinstance(data, dict) and data.get("username"):
                       match = data["username"].lower() == want.lower()
                       print(f"username matches IG_USERNAME: {match}")
                       ok = ok or match
