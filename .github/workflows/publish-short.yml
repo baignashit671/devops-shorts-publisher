@@ -64,11 +64,23 @@ jobs:
           pip install -q google-api-python-client google-auth
           python main/scripts/upload_youtube.py pub
 
+      # Instagram Reel: public videos only. If it fails, YouTube is unaffected and the result is still recorded.
+      - name: Post Reel to Instagram
+        if: steps.guard.outputs.skip == 'false' && steps.yt.outcome == 'success'
+        id: ig
+        continue-on-error: true
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_USER_ID: "17841462616522972"
+        run: python main/scripts/upload_instagram.py pub
+
       - name: Record the result on main
         if: steps.guard.outputs.skip == 'false'
         env:
           NAME: ${{ steps.guard.outputs.name }}
           URL: ${{ steps.yt.outputs.url }}
+          IG_URL: ${{ steps.ig.outputs.ig_url }}
         run: |
           cd main
           mkdir -p results
@@ -77,8 +89,10 @@ jobs:
           m = json.load(open('../pub/metadata.json'))
           name, url = os.environ['NAME'], os.environ['URL']
           d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
-          json.dump({'name': name, 'url': url, 'title': m['title'], 'privacy': m.get('privacy', 'public'), 'date': d},
-                    open(f'results/{name}.json', 'w'), indent=1)
+          res = {'name': name, 'url': url, 'title': m['title'], 'privacy': m.get('privacy', 'public'), 'date': d}
+          if os.environ.get('IG_URL'):
+              res['instagram_url'] = os.environ['IG_URL']
+          json.dump(res, open(f'results/{name}.json', 'w'), indent=1)
           if m.get('privacy', 'public') == 'public':
               open('_published.md', 'a').write(f"- {d} | {m.get('topic','')} | {m.get('style','')} | {m['title']} | {url}\n")
           PY

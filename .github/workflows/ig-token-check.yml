@@ -56,3 +56,21 @@ jobs:
               sys.exit("Could not read the devopsgeniuszone account with this token")
           print("Token works for the Instagram account.")
           PY
+
+      # Dry run of the real uploader on a 5 s test clip: uploads + processes, never publishes.
+      - uses: actions/checkout@v4
+      - name: Make a 5 s vertical test clip
+        run: |
+          mkdir -p dry
+          ffmpeg -loglevel error -f lavfi -i "color=c=0x1e3a5f:s=1080x1920:r=30:d=5" \
+            -f lavfi -i "anullsrc=r=44100:cl=stereo" -shortest \
+            -c:v libx264 -pix_fmt yuv420p -profile:v high -c:a aac -b:a 128k -movflags +faststart dry/test.mp4
+          echo '{"title": "Pipeline dry run", "description": "test", "tags": ["devops"], "privacy": "public"}' > dry/metadata.json
+          ls -la dry
+      - name: Instagram upload dry run (no post)
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_USER_ID: "17841462616522972"
+          IG_DRY_RUN: "1"
+        run: python3 scripts/upload_instagram.py dry
