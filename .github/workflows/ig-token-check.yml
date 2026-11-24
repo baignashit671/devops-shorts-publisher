@@ -1,0 +1,58 @@
+# Read-only check that IG_ACCESS_TOKEN works. It never posts anything and never prints the token.
+name: Instagram token check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the account with the token
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_USER_ID: "17841462616522972"
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request, urllib.error
+
+          token = os.environ.get("IG_ACCESS_TOKEN", "")
+          want = os.environ.get("IG_USERNAME", "")
+          uid = os.environ["IG_USER_ID"]
+          if not token:
+              sys.exit("IG_ACCESS_TOKEN secret is empty or missing")
+          print(f"token length: {len(token)}  expected username: {want}")
+
+          # Instagram-login tokens use graph.instagram.com; system-user tokens use graph.facebook.com.
+          tries = [
+              ("graph.instagram.com /me", "https://graph.instagram.com/v23.0/me", "user_id,username,account_type"),
+              ("graph.facebook.com /<ig_user_id>", f"https://graph.facebook.com/v23.0/{uid}", "id,username,name,media_count"),
+              ("graph.facebook.com /me", "https://graph.facebook.com/v23.0/me", "id,name"),
+          ]
+          ok = False
+          for label, base, fields in tries:
+              url = base + "?" + urllib.parse.urlencode({"fields": fields, "access_token": token})
+              try:
+                  with urllib.request.urlopen(url, timeout=20) as r:
+                      data = json.load(r)
+                  print(f"OK   {label}: {json.dumps(data)}")
+                  if data.get("username"):
+                      match = data["username"].lower() == want.lower()
+                      print(f"username matches IG_USERNAME: {match}")
+                      ok = ok or match
+              except urllib.error.HTTPError as e:
+                  try:
+                      err = json.load(e).get("error", {})
+                      msg = f"{err.get('type')} code={err.get('code')} {err.get('message')}"
+                  except Exception:
+                      msg = str(e)
+                  print(f"FAIL {label}: HTTP {e.code} {msg.replace(token, '***')}")
+          if not ok:
+              sys.exit("Could not read the devopsgeniuszone account with this token")
+          print("Token works for the Instagram account.")
+          PY
