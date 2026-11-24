@@ -1,9 +1,10 @@
-# Publishes a Short to YouTube when the daily Claude run pushes a branch named publish/<name>.
+# Publishes a Short to YouTube (and, when the IG_* secrets are set, as an Instagram Reel) when the daily Claude run
+# pushes a branch named publish/<name>. The Instagram step never blocks the YouTube result: its outcome is recorded.
 # The branch is made FROM main (so it carries this workflow) and adds video/<anything>.mp4 + video/metadata.json
 #   { "title", "description", "tags": [...], "category_id", "privacy", "topic", "style" }
 # After the upload the workflow writes results/<name>.json + a _published.md line on main
 # and deletes the publish branch (so videos don't pile up in the repo).
-name: Publish Short to YouTube
+name: Publish Short to YouTube + Instagram
 
 on:
   push:
@@ -64,11 +65,23 @@ jobs:
           pip install -q google-api-python-client google-auth
           python main/scripts/upload_youtube.py pub
 
+      - name: Post to Instagram as a Reel
+        if: steps.guard.outputs.skip == 'false'
+        id: ig
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          EXPECTED_IG_USERNAME: ${{ vars.IG_USERNAME }}
+        run: python main/scripts/upload_instagram.py pub
+
       - name: Record the result on main
         if: steps.guard.outputs.skip == 'false'
         env:
           NAME: ${{ steps.guard.outputs.name }}
           URL: ${{ steps.yt.outputs.url }}
+          IG_URL: ${{ steps.ig.outputs.ig_url }}
+          IG_OUTCOME: ${{ steps.ig.outcome }}
         run: |
           cd main
           mkdir -p results
@@ -77,8 +90,10 @@ jobs:
           m = json.load(open('../pub/metadata.json'))
           name, url = os.environ['NAME'], os.environ['URL']
           d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
-          json.dump({'name': name, 'url': url, 'title': m['title'], 'privacy': m.get('privacy', 'public'), 'date': d},
-                    open(f'results/{name}.json', 'w'), indent=1)
+          r = {'name': name, 'url': url, 'title': m['title'], 'privacy': m.get('privacy', 'public'), 'date': d}
+          ig, igo = os.environ.get('IG_URL', ''), os.environ.get('IG_OUTCOME', '')
+          r['instagram'] = ig if ig else ('failed: see the "Post to Instagram" step log' if igo == 'failure' else 'not set up')
+          json.dump(r, open(f'results/{name}.json', 'w'), indent=1)
           if m.get('privacy', 'public') == 'public':
               open('_published.md', 'a').write(f"- {d} | {m.get('topic','')} | {m.get('style','')} | {m['title']} | {url}\n")
           PY
