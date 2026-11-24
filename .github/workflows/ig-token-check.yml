@@ -61,6 +61,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Make a 5 s vertical test clip
         run: |
+          command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
           mkdir -p dry
           ffmpeg -loglevel error -f lavfi -i "color=c=0x1e3a5f:s=1080x1920:r=30:d=5" \
             -f lavfi -i "anullsrc=r=44100:cl=stereo" -shortest \
