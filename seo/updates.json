@@ -1,0 +1,171 @@
+[
+ {
+  "id": "keh2NpdjzVQ",
+  "title": "One Typo Crashed AWS: The 2017 S3 Outage #shorts",
+  "description": "How did one typo crash Amazon's cloud? On February 28, 2017, an engineer fixing a slow billing system mistyped one input, removed far more servers than planned and knocked AWS S3 in Virginia (us-east-1) offline for over four hours.\nTrello, Quora and Giphy went down with it, and Amazon's own status page stayed green because it ran on S3 too. Subscribe for a new one every day.\nSources: AWS S3 incident summary, TechCrunch\n#shorts #aws #outage #devops #tech",
+  "tags": [
+   "aws outage 2017",
+   "aws s3 outage",
+   "amazon s3 typo",
+   "one typo broke the internet",
+   "why did aws go down",
+   "amazon web services outage",
+   "us-east-1 outage",
+   "cloud outage explained",
+   "biggest tech outages",
+   "devops",
+   "site reliability engineering",
+   "tech history",
+   "tech facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "Iy6vo7-ukzs",
+  "title": "What If the Ice Cracked Under You? #shorts",
+  "description": "What should you do if you fall through ice? Remember the 1-10-1 rule: about 1 minute to get your breathing under control after the cold shock, about 10 minutes of useful movement to get yourself out, and up to 1 hour before hypothermia knocks you out.\nKick your legs, slide onto the ice on your stomach and roll away instead of standing up. Subscribe for a new one every day.\n#shorts #icesafety #survival #winter #science",
+  "tags": [
+   "what to do if you fall through ice",
+   "falling through ice",
+   "1-10-1 rule",
+   "cold water shock",
+   "ice safety tips",
+   "how to survive falling through ice",
+   "frozen lake survival",
+   "hypothermia",
+   "winter safety",
+   "survival tips",
+   "what if",
+   "science facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "C61S9LjHTwE",
+  "title": "Undersea Internet Cables: What Really Breaks Them #shorts",
+  "description": "What really breaks the undersea internet cables? Almost all international internet traffic travels through cables on the ocean floor, and in the deep sea many are only about as thick as a garden hose.\nSharks get the blame, but most cable breaks are accidents caused by fishing gear and ship anchors. Subscribe for a new one every day.\n#shorts #internet #undersea #tech #science",
+  "tags": [
+   "undersea internet cables",
+   "submarine cables",
+   "how does the internet cross the ocean",
+   "what breaks undersea cables",
+   "internet cable cut",
+   "sharks biting internet cables",
+   "ocean floor cables",
+   "how the internet works",
+   "fiber optic cables",
+   "internet infrastructure",
+   "tech facts",
+   "science facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "2y5aHDtSVRU",
+  "title": "What If You Sank to the Deepest Ocean? #shorts",
+  "description": "What happens if you sink to the bottom of the Mariana Trench? At the Challenger Deep, nearly 36,000 feet down, the water pressure is more than 1,000 times what you feel at the surface: over 8 tons pressing on every square inch.\nHere's what that pressure does to the human body on the way down. Subscribe for a new one every day.\n#shorts #ocean #marianatrench #humanbody #science",
+  "tags": [
+   "mariana trench",
+   "challenger deep",
+   "what happens if you sink to the bottom of the ocean",
+   "deepest part of the ocean",
+   "ocean pressure on human body",
+   "deep sea pressure",
+   "how deep is the mariana trench",
+   "water pressure",
+   "deep ocean facts",
+   "human body",
+   "what if",
+   "science facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "AIul4B8UCWE",
+  "title": "Knight Capital Lost $460 Million in 45 Minutes #shorts",
+  "description": "How did Knight Capital lose $460 million in 45 minutes? On August 1, 2012, a botched software deploy left old code running on one of eight servers, and it flooded the stock market with millions of unwanted orders.\nIt's one of the most expensive software bugs in Wall Street history and a lesson every DevOps engineer learns. Subscribe for a new one every day.\n#shorts #knightcapital #wallstreet #devops #tech",
+  "tags": [
+   "knight capital",
+   "knight capital glitch",
+   "knight capital 460 million",
+   "most expensive software bug",
+   "bad deployment",
+   "stock market glitch 2012",
+   "wall street trading bug",
+   "software failure",
+   "deployment gone wrong",
+   "devops",
+   "tech history",
+   "tech facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "TNRW4kkNg1M",
+  "title": "What If Your Spacesuit Tore Open in Space? #shorts",
+  "description": "What happens to your body in space without a spacesuit? You wouldn't explode or freeze solid on the spot. You'd stay conscious for only about 15 seconds as oxygen leaves your blood, and the saliva on your tongue would start to boil.\nHere's what happens second by second. Subscribe for a new one every day.\n#shorts #space #astronaut #humanbody #science",
+  "tags": [
+   "what happens if your spacesuit rips",
+   "human body in space without a suit",
+   "how long can you survive in space",
+   "exposure to vacuum",
+   "spacesuit tear",
+   "astronaut facts",
+   "space facts",
+   "what happens in a vacuum",
+   "would you explode in space",
+   "human body",
+   "what if",
+   "science facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "sj9J30hfBU0",
+  "title": "Does Turkey Make You Sleepy? The Real Reason #shorts",
+  "description": "Does turkey make you sleepy after Thanksgiving dinner? Turkey does contain tryptophan, but no more than chicken or many other foods, so it isn't the real reason for the food coma.\nThe big meal itself is: tons of carbs and fat, a full stomach and often a drink or two. Subscribe for a new one every day.\n#shorts #thanksgiving #turkey #science #foodfacts",
+  "tags": [
+   "does turkey make you sleepy",
+   "turkey tryptophan",
+   "thanksgiving food coma",
+   "why am i tired after thanksgiving dinner",
+   "tryptophan myth",
+   "thanksgiving science",
+   "turkey myth",
+   "food coma",
+   "thanksgiving facts",
+   "food science",
+   "science facts",
+   "myth busted"
+  ],
+  "category_id": "27",
+  "language": "en"
+ },
+ {
+  "id": "ea1_NN2i0m0",
+  "title": "Why Framework-Only Developers Hit a Wall #shorts",
+  "description": "Why do framework-only developers hit a wall? Frameworks change every few years, but programming fundamentals like data structures, HTTP and how the browser actually works stay the same.\nLearn what's underneath React or Angular and every new framework gets easier. Subscribe for a new one every day.\n#shorts #programming #webdevelopment #coding",
+  "tags": [
+   "programming fundamentals",
+   "learn programming fundamentals",
+   "frameworks vs fundamentals",
+   "why developers struggle",
+   "react developer",
+   "javascript frameworks",
+   "learn to code",
+   "coding tips",
+   "web development",
+   "software engineering",
+   "developer career",
+   "tech facts"
+  ],
+  "category_id": "27",
+  "language": "en"
+ }
+]

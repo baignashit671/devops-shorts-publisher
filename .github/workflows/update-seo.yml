@@ -1,0 +1,39 @@
+# Refresh the SEO (title / description / tags) of already-published Shorts.
+# Runs when seo/updates.json changes on main, or by hand from the Actions tab (with an optional dry run).
+name: Update Shorts SEO
+
+on:
+  push:
+    branches: [main]
+    paths: ["seo/updates.json"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print what would change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-seo
+  cancel-in-progress: false
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Update video metadata
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCwyWfptctY0e1BHY_GAD12w
+        run: |
+          pip install -q google-api-python-client google-auth
+          python scripts/update_metadata.py seo/updates.json ${{ inputs.dry_run && '--dry-run' || '' }}

@@ -4,7 +4,7 @@ name: Channel stats snapshot
 
 on:
   schedule:
-    - cron: "5 0,13 * * *"
+    - cron: "5 16,22 * * *"   # ~1 h before the tech (12:07 PM ET) and science (6:43 PM ET) runs
   workflow_dispatch:
 
 permissions:
