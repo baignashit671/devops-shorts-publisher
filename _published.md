@@ -8,3 +8,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-23 | Sinking to the Challenger Deep / ocean pressure on the body | deep-dive | What If You Sank to the Deepest Ocean? #shorts | https://www.youtube.com/watch?v=2y5aHDtSVRU
 - 2026-11-24 | Undersea internet cables / what really breaks them | deep-dive | Your Internet Hangs on a Garden Hose #shorts | https://www.youtube.com/watch?v=C61S9LjHTwE
 - 2026-11-24 | Falling through ice / cold shock and the 1-10-1 rule | deep-dive | What If the Ice Cracked Under You? #shorts | https://www.youtube.com/watch?v=Iy6vo7-ukzs
+- 2026-11-25 | AWS S3 2017 outage caused by one mistyped command input | deep-dive | One Typo Crashed Amazon's Cloud #shorts | https://www.youtube.com/watch?v=keh2NpdjzVQ
