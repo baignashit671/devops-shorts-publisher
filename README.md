@@ -17,3 +17,9 @@ then deletes the publish branch.
   `GH_SECRETS_PAT` (Secrets read/write on this repo) is stored for future token rotation; nothing uses it yet.
 - `scripts/channel_stats.py` + **Channel stats snapshot** workflow (00:05 and 13:05 UTC): writes `stats/latest.json`
   (subscribers + views/likes/comments per Short) so each daily run can learn which topics, styles and titles work
+
+## kit/ (craft kit used by the daily Short runs)
+- `kit/CRAFT.md` beat sheet, pacing, motion, colour, sound and QA rules (distilled from open-source film-in-code skills: cinematic-skill, vox-director, brag, huashu-art-motion, lemo-opuscar, anidoodle, manim; rewritten, no prompt text copied)
+- `kit/ease.js` easing/motion helpers (smooth, backOut, expoIn/Out, slam, logLerp, shake, hit)
+- `kit/mix_pro.py` extra synthesized cues (riser, boom, impact, ticks, heartbeat, whip) + two-pass loudnorm to -14 LUFS / -1.5 dBTP
+- `kit/lint.py` pacing lint (shot length, event gaps, caption at frame 1, duration, words/s, push-in budget)
