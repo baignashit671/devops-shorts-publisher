@@ -10,3 +10,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-24 | Falling through ice / cold shock and the 1-10-1 rule | deep-dive | What If the Ice Cracked Under You? #shorts | https://www.youtube.com/watch?v=Iy6vo7-ukzs
 - 2026-11-25 | AWS S3 2017 outage caused by one mistyped command input | deep-dive | One Typo Crashed Amazon's Cloud #shorts | https://www.youtube.com/watch?v=keh2NpdjzVQ
 - 2026-11-25 | Why frozen turkeys explode in a deep fryer (steam expands 1,700x) | deep-dive | What If You Fry a Frozen Turkey? #shorts | https://www.youtube.com/watch?v=xoXd0tOvw_g
+- 2026-11-25 | Leaked AWS keys on GitHub get abused in a minute (honeypot) / git history | deep-dive | What If You Leak AWS Keys on GitHub? #shorts | https://www.youtube.com/watch?v=emDhaj337yc
