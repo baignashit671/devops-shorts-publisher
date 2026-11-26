@@ -12,3 +12,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-25 | Why frozen turkeys explode in a deep fryer (steam expands 1,700x) | deep-dive | What If You Fry a Frozen Turkey? #shorts | https://www.youtube.com/watch?v=xoXd0tOvw_g
 - 2026-11-25 | Leaked AWS keys on GitHub get abused in a minute (honeypot) / git history | deep-dive | What If You Leak AWS Keys on GitHub? #shorts | https://www.youtube.com/watch?v=emDhaj337yc
 - 2026-11-26 | Getting struck by lightning / flashover and 90% survival | deep-dive | What If You Got Struck by Lightning? #shorts | https://www.youtube.com/watch?v=PGfTUYTg1nU
+- 2026-11-26 | Can your stomach burst from overeating / 20-minute fullness delay | deep-dive | Can Your Stomach Burst on Thanksgiving? #shorts | https://www.youtube.com/watch?v=den1ReEpyD0
