@@ -11,3 +11,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-25 | AWS S3 2017 outage caused by one mistyped command input | deep-dive | One Typo Crashed Amazon's Cloud #shorts | https://www.youtube.com/watch?v=keh2NpdjzVQ
 - 2026-11-25 | Why frozen turkeys explode in a deep fryer (steam expands 1,700x) | deep-dive | What If You Fry a Frozen Turkey? #shorts | https://www.youtube.com/watch?v=xoXd0tOvw_g
 - 2026-11-25 | Leaked AWS keys on GitHub get abused in a minute (honeypot) / git history | deep-dive | What If You Leak AWS Keys on GitHub? #shorts | https://www.youtube.com/watch?v=emDhaj337yc
+- 2026-11-26 | Getting struck by lightning / flashover and 90% survival | deep-dive | What If You Got Struck by Lightning? #shorts | https://www.youtube.com/watch?v=PGfTUYTg1nU
