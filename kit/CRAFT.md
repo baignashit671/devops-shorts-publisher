@@ -61,3 +61,12 @@ Read this before writing a script or shots.js. The rules come from studying open
 - `python3 REPO/kit/lint.py <project> check.txt` (check.txt = output of `capture.mjs check`): fails on shots > 3 s,
   gaps > 2.5 s without an event, a first caption after 0.1 s, duration outside 18-40 s, speech faster than 3.3 words/s.
 - Look at t = 0 full size: it must be the most dramatic frame, with a caption.
+
+
+## The channel host (added 2026-11-26)
+Every Deep Dive 3D Short uses the SAME host, "Max": `cp REPO/kit/host.js <project>/src/core/host.js`, then
+`import { host } from './core/host.js'; const max = host();` wherever the style would use `new Human({})` for the main person
+(kitchen/world shots AND the x-ray body: `max.setBodyMaterial(SETS.xrayMaterial()); max.spine.add(SETS.insides().group)`).
+He is a normal Human (pose, walk, head, eyes, lids). Never change his look (short side-parted hair, trimmed beard, purple
+hoodie with lime drawstrings). Extras / crowds may stay `new Human({...})` in other colours. Face close-ups: camera ≥ 0.6 m
+from the face. Reference look: kit/host_sheet.jpg.
