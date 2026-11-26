@@ -2,6 +2,6 @@
 # script  = path of an existing script, "next" = Gemini writes the next topic, "dry" = only test Gemini (no video)
 # privacy = public | unlisted | private   (Instagram only posts public ones)
 # gemini_test = 1 runs a dry Gemini check first (nothing saved)
-script=dry
-privacy=unlisted
-gemini_test=1
+script=interview_shorts/scripts/q001_k8s_crashloop.json
+privacy=public
+gemini_test=0
