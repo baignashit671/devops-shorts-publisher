@@ -5,11 +5,29 @@ Writes scripts/qNNN_<slug>.json and prints its path. Keeps progress in state/don
 
 env: GEMINI_API_KEY (required), GEMINI_MODELS (optional, comma list)
 """
-import json, os, re, sys, time, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MODELS = os.environ.get("GEMINI_MODELS", "gemini-2.5-flash,gemini-2.0-flash,gemini-1.5-flash").split(",")
+API = "https://generativelanguage.googleapis.com/v1beta"
+PREFERRED = [m for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
+
+
+def list_models(key):
+    """Ask the API which models this key can use (model names get retired, so never hard-code them)."""
+    try:
+        with urllib.request.urlopen(f"{API}/models?key={key}&pageSize=200", timeout=30) as r:
+            ms = json.loads(r.read()).get("models", [])
+    except Exception as e:
+        print(f"[gemini] model list failed: {e}", file=sys.stderr); return []
+    names = [m["name"].split("/", 1)[1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+    bad = ("image", "tts", "audio", "live", "embedding", "vision", "learnlm", "gemma", "robotics", "computer-use", "exp")
+    names = [n for n in names if n.startswith("gemini") and not any(b in n for b in bad)]
+    def rank(n):
+        v = re.findall(r"gemini-(\d+(?:\.\d+)?)", n); ver = float(v[0]) if v else 0
+        tier = 2 if "flash" in n and "lite" not in n else 1 if "flash" in n else 0  # flash > flash-lite > pro (free quota)
+        return (tier, ver, "preview" not in n, "latest" in n)
+    return sorted(names, key=rank, reverse=True)
 ICONS = "branch merge box bug check x alert clock shield cloud terminal rocket layers gear lock user chart bolt key db eye question info bulb"
 
 SCHEMA_HINT = r"""
@@ -54,11 +72,15 @@ Total spoken words across all lines: 95-120 (about 40-45 seconds).
 
 def ask_gemini(prompt: str) -> dict:
     key = os.environ["GEMINI_API_KEY"]
+    models = PREFERRED + [m for m in list_models(key) if m not in PREFERRED]
+    if not models:
+        models = ["gemini-flash-latest", "gemini-2.5-flash"]
+    print(f"[gemini] candidates: {models[:5]}", file=sys.stderr)
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"}}).encode()
     last = None
-    for m in MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m.strip()}:generateContent?key={key}"
+    for m in models[:5]:
+        url = f"{API}/models/{m.strip()}:generateContent?key={key}"
         for attempt in range(3):
             try:
                 req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
@@ -67,6 +89,11 @@ def ask_gemini(prompt: str) -> dict:
                 txt = out["candidates"][0]["content"]["parts"][0]["text"]
                 txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
                 return json.loads(txt)
+            except urllib.error.HTTPError as e:
+                detail = e.read()[:300].decode("utf-8", "replace")
+                last = f"{e.code} {detail}"; print(f"[gemini] {m} attempt {attempt+1}: {last}", file=sys.stderr)
+                if e.code in (400, 403, 404): break          # wrong model/key: try the next model, don't retry
+                time.sleep(6 * (attempt + 1))
             except Exception as e:
                 last = e; print(f"[gemini] {m} attempt {attempt+1}: {e}", file=sys.stderr); time.sleep(4 * (attempt + 1))
     raise SystemExit(f"Gemini failed: {last}")

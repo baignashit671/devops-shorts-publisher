@@ -82,6 +82,7 @@ jobs:
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
           S="${{ steps.cfg.outputs.script }}"
+          if [ "$S" = "dry" ]; then echo "Gemini dry check only — nothing rendered or uploaded."; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ "$S" = "next" ] || [ -z "$S" ]; then S=$(python interview_shorts/generate_script.py | tail -1); S=${S#"$PWD/"}; fi
           test -f "$S"
           name=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$S")
@@ -89,9 +90,11 @@ jobs:
           if [ -f "results/$name.json" ]; then echo "Already published:"; cat "results/$name.json"; exit 1; fi
 
       - name: Render
+        if: steps.pick.outputs.skip != 'true'
         run: python interview_shorts/render.py "${{ steps.pick.outputs.path }}" -o out --tts edge
 
       - name: Package for the uploaders (pub/ = *.mp4 + metadata.json)
+        if: steps.pick.outputs.skip != 'true'
         env:
           NAME: ${{ steps.pick.outputs.name }}
           PRIVACY: ${{ steps.cfg.outputs.privacy }}
@@ -109,6 +112,7 @@ jobs:
           cat pub/metadata.json
 
       - uses: actions/upload-artifact@v4
+        if: steps.pick.outputs.skip != 'true'
         with:
           name: ${{ steps.pick.outputs.name }}
           path: |
@@ -118,6 +122,7 @@ jobs:
           retention-days: 14
 
       - name: Upload to YouTube
+        if: steps.pick.outputs.skip != 'true'
         id: yt
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -128,7 +133,7 @@ jobs:
 
       - name: Post Reel to Instagram (public only)
         id: ig
-        if: steps.yt.outcome == 'success'
+        if: steps.pick.outputs.skip != 'true' && steps.yt.outcome == 'success'
         continue-on-error: true
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -137,6 +142,7 @@ jobs:
         run: python scripts/upload_instagram.py pub
 
       - name: Record result + progress on main
+        if: steps.pick.outputs.skip != 'true'
         env:
           NAME: ${{ steps.pick.outputs.name }}
           URL: ${{ steps.yt.outputs.url }}
