@@ -1,0 +1,7 @@
+# Edit + commit this file on main to start one run of "DevOps Interview Short" right away.
+# script  = path of an existing script, or "next" to let Gemini write the next topic from topics.txt
+# privacy = public | unlisted | private   (Instagram only posts public ones)
+# gemini_test = 1 runs a dry Gemini check first (nothing saved)
+script=interview_shorts/scripts/q001_k8s_crashloop.json
+privacy=unlisted
+gemini_test=1

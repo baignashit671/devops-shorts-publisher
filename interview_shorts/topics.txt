@@ -1,0 +1,367 @@
+# 365 daily DevOps interview Shorts — one topic per line, posted in this order.
+# Used lines are tracked in state/done.txt. Add new lines at the end any time.
+Kubernetes liveness vs readiness vs startup probes, and what breaks when you mix them up
+Kubernetes pod running but app returns 503 — the readiness probe path
+Kubernetes affinity spread — topologySpreadConstraints for high availability
+Jenkins or GitHub Actions pipeline takes 40 minutes — how to speed it up
+CMD vs ENTRYPOINT in 45 seconds
+AWS EC2 unreachable over SSH — security groups, NACLs and route tables
+On-call incident: the website is down — your first 5 minutes
+Kubernetes requests too high — pods Pending while nodes look empty
+Docker image is 2 GB — shrink it with multi-stage builds and distroless
+Terraform state lock error in a team pipeline — fix it safely
+Linux server disk 100% full — find and fix without downtime
+High latency after a deploy — find the cause with Prometheus and Grafana
+Container image has 300 CVEs — what to fix first
+AI in DevOps — what AIOps really does in an incident
+Platform engineering vs DevOps — what changed
+Load balancer returns 502 Bad Gateway — health checks and timeouts
+Kubernetes secrets from AWS Secrets Manager — External Secrets Operator
+Kubernetes pod stuck in Pending — scheduling, resources, taints and node affinity
+Azure AKS vs AWS EKS vs GKE — what really differs for DevOps
+Git merge conflicts on a team of 10 — trunk-based vs GitFlow
+Tell me about a production outage you caused — how to answer
+Kubernetes admission webhooks blocking every deploy
+CI pipeline is flaky — tests pass locally but fail in CI
+FinOps — cutting the cloud bill 40% without downtime
+Ansible playbook works on one server but fails on another — idempotency and facts
+Database connection pool exhausted during a traffic spike
+ClusterIP vs NodePort vs LoadBalancer
+Kubernetes kube-proxy iptables vs IPVS vs eBPF
+AWS S3 bucket accidentally public — detect, fix and block it org-wide
+SLI vs SLO vs SLA — explained with one example
+Kubernetes ImagePullBackOff — registry auth, tags and network causes
+Kubernetes Velero backups — restoring a deleted namespace
+Kubernetes VPA vs HPA — can you use both
+Docker container exits immediately — PID 1, entrypoint and CMD
+Terraform plan wants to destroy production resources — drift explained
+GitHub Actions OIDC instead of long-lived cloud keys
+Server load average is 50 — CPU, I/O wait or something else
+Prometheus alert fatigue — alert on SLOs instead of CPU
+Shift-left security — SAST, DAST and SCA in the pipeline
+Running LLMs on Kubernetes — GPUs, node pools and autoscaling
+Internal developer platform with Backstage
+Kubernetes ephemeral storage evictions
+Horizontal vs vertical scaling
+Kubernetes HPA not scaling — metrics-server, requests and target utilization
+Kubernetes headless services for databases
+AWS IAM AccessDenied in a pipeline — policies, roles and trust relationships
+SSL certificate expired in production — fix now, automate renewal
+Error budgets — when to stop shipping features
+Kubernetes CPU limits — why some teams remove them
+Blue-green vs canary vs rolling deployment for a payments API
+Kubernetes image pull is slow — image size and pre-pulling
+Kubernetes Service not reachable — selectors, endpoints and targetPort
+Azure Managed Identity vs service principal secrets
+Secrets leaked in a Git repo — immediate response and prevention
+DevOps interview: design a CI/CD pipeline for a microservices app
+Stateful vs stateless apps
+Kubernetes kubeconfig leaked — rotate certificates and tokens
+Docker build cache not working in CI — layer ordering and cache mounts
+Terraform modules vs workspaces for dev, staging and prod
+Port already in use — finding the process with ss and lsof
+Log volume costs exploding — sampling, retention and structured logs
+SBOM explained — why every release needs one
+MLOps vs DevOps — what's different in the pipeline
+Golden paths — making the right way the easy way
+Cost spike on the AWS bill overnight — how to find the cause
+Blameless postmortem — what a good one looks like
+Kubernetes API deprecations broke the upgrade
+Zero-downtime database migration during a deploy
+Kubernetes node NotReady — kubelet, disk pressure and networking
+Rightsizing Kubernetes requests to save money
+Ansible vs Terraform — who does what
+Postgres replication lag — read replicas returning stale data
+Helm values hell — managing per-environment config
+Helm vs Kustomize — which one for your team
+Rolling back a Kubernetes deployment in one command
+It's always DNS — a real outage walkthrough
+Helm chart rollback restored the wrong config
+Kubernetes resource requests vs limits — CPU throttling and noisy neighbors
+Helm upgrade failed and the release is stuck — rollback and recovery
+The October 2025 AWS us-east-1 outage — what DevOps teams learned about DNS and DynamoDB
+The CrowdStrike 2024 outage — what it teaches about staged rollouts
+Docker BuildKit secrets — passing tokens without leaking them
+Container running as root — why it matters and how to fix it
+Rolling back a bad Terraform apply
+Deleted a huge log file but disk space didn't come back
+Memory leak in a service — catch it with metrics before it OOMs
+Signing container images with Cosign and Sigstore
+AI coding agents in CI — guardrails before they push to prod
+Self-service infrastructure without losing control
+Docker restart policies vs Kubernetes restartPolicy
+Kubernetes RBAC — giving a team access to only their namespace
+Azure Key Vault access denied from AKS — workload identity
+git reset vs revert vs restore — which one in production
+System design: deploy a global app with 99.99% availability
+ConfigMap vs Secret
+Container startup time from 60 seconds to 5
+GitOps with Argo CD — what happens when someone changes the cluster by hand
+Distroless vs Alpine vs Ubuntu base images
+NAT Gateway bill is huge — VPC endpoints explained
+The Cloudflare November 2025 outage — one bad config file, global impact
+AWS ECS vs EKS — when Kubernetes is overkill
+DNS issues inside Kubernetes — CoreDNS and the ndots trap
+504 Gateway Timeout vs 502 Bad Gateway — what each one means
+AWS Fargate cold start and cost trade-offs
+Readiness gate failure — traffic sent to a pod that isn't ready
+COPY vs ADD in a Dockerfile — the security trap
+Terraform state file deleted — how to recover
+Argo CD vs Flux — choosing a GitOps tool
+Too many open files error — ulimits explained
+Metrics vs logs vs traces — when to use which
+Least privilege IAM — how to find unused permissions
+Prompt injection risk in DevOps chatbots with cloud access
+Developer experience metrics — measuring platform success
+AWS CloudTrail — who deleted the production database
+Reserved instances vs savings plans vs spot
+Ansible Vault — keeping secrets out of playbooks
+Running databases on Kubernetes — yes or no
+Kubernetes PersistentVolume stuck in Terminating — finalizers explained
+AWS Organizations and SCPs — guardrails for every account
+Lambda timeout and cold starts in production
+Chaos engineering — breaking production on purpose
+AWS VPC flow logs — finding rejected traffic
+Monorepo CI — only build what changed
+Taints vs tolerations vs node affinity
+AWS Elastic IP and IPv4 charges — the new cost surprise
+Someone ran kubectl delete namespace prod — how do you recover
+Azure DevOps pipeline agent out of disk space
+Force push wiped a teammate's commits — recover with reflog
+DevOps engineer vs SRE vs platform engineer
+AWS SQS message processed twice — visibility timeout and idempotency
+Docker container can't reach the host database — networking modes explained
+Terraform import existing resources without downtime
+SSH connection refused vs timed out — what each one means
+Prometheus high cardinality killed the server
+Exposed .env file on a public website — damage control
+GPU nodes are expensive — scaling AI inference to zero
+Service mesh — do you really need Istio
+AWS S3 lifecycle rules — cutting storage cost automatically
+ALB vs NLB — which load balancer for gRPC and websockets
+TCP connection timeouts between microservices — keepalives and conntrack
+Cascading failures — retries, timeouts and circuit breakers
+Jenkins controller crashed — backups, agents and config as code
+AWS Secrets Manager vs Parameter Store
+Kubernetes pod evicted — node pressure, QoS classes and priority
+Container vs virtual machine — what really isolates them
+AWS Graviton migration — 20% cheaper on ARM
+AWS CloudFront 403 errors — origin access control
+Deployment vs StatefulSet vs DaemonSet — which one for a database
+GitHub Actions self-hosted runners — the security risk nobody talks about
+AWS EBS volume full on a running instance — grow it live
+RDS failover took 2 minutes — Multi-AZ, DNS TTL and connection pools
+Thundering herd after a cache restart
+Push vs pull deployment models
+Zombie processes in a container — why you need tini
+count vs for_each in Terraform — the index shifting trap
+Cron job runs manually but not from cron — the PATH problem
+OpenTelemetry explained — one standard for traces, metrics and logs
+Zero trust explained for DevOps engineers
+Using AI to write Terraform — what can go wrong
+Istio vs Linkerd vs Cilium service mesh
+AWS Transit Gateway vs VPC peering
+Idle resources — finding zombie infrastructure
+Configuration drift on servers — immutable infrastructure fix
+Long-running migration locked a production table
+Terraform for_each over modules — scaling to 50 environments
+Rolling update stuck at 50% — maxSurge, maxUnavailable and readiness
+GCP service account key leaked — the safer Workload Identity way
+Git rebase vs merge — what interviewers want to hear
+The one Kubernetes question every interview asks
+Client IP is lost behind the load balancer — X-Forwarded-For and proxy protocol
+Supply chain attack through a compromised GitHub Action — pin to SHA
+Terraform sentinel and policy checks before apply
+Terraform state split — when one state file is too big
+EKS pods can't assume an IAM role — IRSA vs Pod Identity
+Disaster recovery — RPO vs RTO explained
+Idempotency — why it matters in automation
+Kubernetes Ingress returns 404 — path types, ingressClass and host rules
+Terraform locals vs variables vs outputs
+Docker disk full on the build server — prune safely
+Secrets in Terraform state — how to keep them safe
+Feature flags vs long-lived branches
+Linux memory shows 95% used — free vs available explained
+Golden signals — latency, traffic, errors and saturation
+Kubernetes pod security standards — privileged vs restricted
+Model deployment — canary releases for ML models
+Microservices vs monolith — when microservices are a mistake
+Terraform lifecycle prevent_destroy and ignore_changes
+GitHub Actions reusable workflows vs composite actions
+Kubernetes Secrets are only base64 — how to really protect them
+Imperative vs declarative infrastructure
+Auto Scaling group keeps killing healthy instances — health check grace period
+Runbooks vs automation — what to automate first
+GitHub Actions concurrency — stopping duplicate deploys
+GitHub Actions environments and required reviewers
+Deploy on Friday — how mature teams make it safe
+CIDR overlap blocked VPC peering — planning IP ranges
+PodDisruptionBudget blocked a node drain during an upgrade
+GKE Autopilot vs Standard — when each one makes sense
+Huge Git repo is slow — LFS, shallow clones and sparse checkout
+DevOps roadmap 2026 — what to learn first
+Jenkins shared libraries — DRY pipelines
+Tagging strategy for cloud cost allocation
+Golden AMIs with Packer
+Database backup strategy — point-in-time recovery
+Jenkins vs GitHub Actions vs GitLab CI in 2026
+Docker Compose works locally but not in production — what's different
+Terraform vs OpenTofu — what changed and should you switch
+systemd service keeps restarting — reading journalctl
+P99 latency vs average — why averages lie
+Secret rotation without downtime
+Vector database in production — backups and scaling
+Event-driven architecture with Kafka — consumer lag in production
+TCP vs UDP — where each one shows up in DevOps
+S3 vs EFS vs EBS — picking storage for a Kubernetes app
+Capacity planning for Black Friday traffic
+Pipeline as code — why click-ops pipelines fail
+Semantic versioning and automated releases from commits
+Kubernetes cluster upgrade with zero downtime — the safe order
+Testing infrastructure code — Terratest and policy tests
+Ephemeral preview environments for every pull request
+Forward proxy vs reverse proxy
+Pod can't talk to another namespace — NetworkPolicy debugging
+Trunk-based development with feature flags at scale
+Build once, deploy many — why you never rebuild per environment
+CloudWatch alarms that never fire — missing data and statistics
+mTLS between services — how it works in 60 seconds
+Toil — how SREs measure and eliminate it
+Release trains vs continuous deployment
+latest tag deployed the wrong version — image tags vs digests
+Terraform provider version upgrade broke the plan
+High iowait — finding the noisy process with iotop
+Grafana dashboard every on-call engineer needs
+HashiCorp Vault dynamic database credentials
+Should AI auto-remediate incidents — where to draw the line
+Kafka consumer lag keeps growing — partitions and consumers
+Linux systemd timers vs cron
+Kubernetes Jobs and CronJobs that run twice — concurrencyPolicy explained
+Azure Front Door vs Application Gateway — which one and why
+Branch protection rules every repo needs
+Junior vs senior DevOps answer to the same question
+Linux file permissions 777 — why it's dangerous
+Symmetric vs asymmetric encryption for TLS
+Pipeline secrets leaked in logs — masking and prevention
+Linux swap on Kubernetes nodes — finally supported
+Cross-account access in AWS — assume role the right way
+Graceful shutdown — why pods drop requests during deploys
+Bash vs Python for automation — when to switch
+Init containers vs sidecars — Kubernetes native sidecars explained
+Data transfer costs — the hidden cloud bill
+Ansible running slow on 500 servers — forks, pipelining and strategy
+Too many connections error in MySQL or Postgres
+Nginx returns 413 Request Entity Too Large
+Docker vs Podman — rootless containers explained
+Terraform moved blocks — refactor without destroying anything
+Rollback vs roll forward — which one during an incident
+Permission denied even as root — SELinux and AppArmor
+Distributed tracing found a 3-second database call
+Dependency confusion attack — how private packages get hijacked
+MCP servers and AI agents with cloud credentials — the new attack surface
+Redis cache down — what happens to the database
+Load balancing algorithms — round robin vs least connections
+Nginx vs HAProxy vs Envoy
+CDN serves stale content after deploy — cache invalidation
+etcd is slow and the API server times out — what you check
+Envoy proxy explained for DevOps engineers
+AWS SSM Session Manager instead of SSH and bastion hosts
+Backups that were never tested — the restore drill
+Service discovery — Consul vs Kubernetes DNS
+Artifact repository — why Nexus or Artifactory matters
+TLS termination at the load balancer vs at the pod
+Kubernetes cluster autoscaler not adding nodes
+Multi-cloud vs hybrid cloud — what interviewers really ask
+Cherry-picking a hotfix to a release branch
+Explain Kubernetes to a non-technical manager in 30 seconds
+Cattle vs pets — the infrastructure mindset
+Prometheus pull model vs push gateway
+Healthcheck in Dockerfile vs Kubernetes probes — which wins
+Running Terraform in CI — plan on PR, apply on merge
+Inode exhaustion — disk not full but can't write files
+Loki vs Elasticsearch for logs — cost and trade-offs
+The xz utils backdoor — what it teaches about open source supply chains
+Monitoring LLM apps — latency, token cost and hallucination rate
+Serverless vs containers — cost at scale
+Grafana alert fired but nobody got paged
+Route 53 failover routing for a multi-region app
+Multi-region active-active vs active-passive
+DORA metrics — the four numbers that measure DevOps teams
+Karpenter vs Cluster Autoscaler — why teams are switching
+Recording rules to make slow Prometheus queries fast
+HTTP/2 and gRPC behind an ALB — common pitfalls
+Hot fix vs patch release process
+Thanos vs Mimir for long-term Prometheus storage
+Tracing sampling — head vs tail sampling
+Log and metric storage costs — retention tiers
+Cloud-init vs Ansible for server bootstrap
+Slow query took down the API — finding it fast
+Too many pods per node — IP exhaustion with the AWS VPC CNI
+Progressive delivery with Argo Rollouts
+SLO burn rate alerts explained
+Spot instances interrupted mid-deploy — handling the 2-minute warning
+Incident commander role — who does what in an outage
+Secrets baked into a Docker image layer — find and remove them
+Terraform depends_on overuse — implicit vs explicit dependencies
+Kernel OOM killer picked the wrong process
+Synthetic monitoring vs real user monitoring
+Policy as code with OPA Gatekeeper and Kyverno
+AI-generated pull requests — how to review them safely
+API gateway — what it does and when you need one
+Status page and customer comms during an outage
+Canary analysis — when to auto-rollback
+ConfigMap changed but the app still uses the old value
+Azure Policy blocked my deployment — reading the denial
+Git bisect to find the commit that broke production
+Biggest red flag in a DevOps interview answer
+Game day exercise — practicing incidents
+Caching dependencies in GitHub Actions the right way
+Feature flag caused an outage — kill switches
+DynamoDB throttling — hot partitions and on-demand mode
+Rate limiting an API under a DDoS
+Reducing MTTR — detection, diagnosis and recovery
+Rate limits from a third-party API took down checkout
+Kubernetes multi-tenancy — namespaces vs vClusters vs separate clusters
+What happens when you type kubectl apply
+Clock skew broke authentication tokens
+ARM vs x86 images — exec format error and multi-arch builds
+Remote state in S3 with DynamoDB locking — and the new native lockfile
+Matrix builds that cost too many CI minutes
+DNS resolution slow on a Linux server — resolv.conf and caching
+Alertmanager routing — paging the right team at 3 AM
+WAF blocked real users — tuning false positives
+Platform teams building internal AI tools — the golden path
+12-factor app — which factors still matter
+Leap second and time bugs in distributed systems
+Secrets scanning with gitleaks in pre-commit and CI
+Kubernetes Gateway API vs Ingress — why Ingress is being replaced
+AWS KMS key deleted — what happens to your encrypted data
+Health check endpoint that took down the whole fleet
+CVE in a base image — rebuild and redeploy everything fast
+What happens when you type a URL in the browser — DevOps edition
+Dev environments running all weekend — auto shutdown
+Mutable vs immutable infrastructure — interview answer
+Redis memory full — eviction policies explained
+Promoting releases from dev to prod with approvals
+Container runtime security with Falco
+Debugging a distroless container with kubectl debug
+GCP Cloud Run vs GKE — when to pick serverless containers
+Signed commits and why they matter in supply chain security
+How to explain your project architecture in an interview
+Network segmentation in Kubernetes for PCI compliance
+Traceroute and mtr to find where packets are dropped
+Docker logs filling the disk — log drivers and rotation
+Terraform vs Pulumi vs CloudFormation vs CDK
+Shell script failed silently — set -euo pipefail explained
+eBPF observability — seeing inside the kernel without code changes
+Rotating a leaked AWS access key in the right order
+Will AI replace DevOps engineers — what skills stay valuable
+Environment parity — why staging never matches prod
+HIPAA and SOC 2 for DevOps — what auditors check
+Hardening the AWS root account in your first hour
+Retry storm — exponential backoff with jitter
+How a container actually starts — namespaces and cgroups
+Database schema changes in CI/CD — Flyway and Liquibase
+Audit logging — proving who changed what
+Kubernetes OOMKilled even though memory looks fine — page cache and JVM
+Break-glass access in an emergency

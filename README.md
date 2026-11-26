@@ -23,3 +23,7 @@ then deletes the publish branch.
 - `kit/ease.js` easing/motion helpers (smooth, backOut, expoIn/Out, slam, logLerp, shake, hit)
 - `kit/mix_pro.py` extra synthesized cues (riser, boom, impact, ticks, heartbeat, whip) + two-pass loudnorm to -14 LUFS / -1.5 dBTP
 - `kit/lint.py` pacing lint (shot length, event gaps, caption at frame 1, duration, words/s, push-in budget)
+
+## Interview Shorts (second daily series)
+`interview_shorts/` + **DevOps Interview Short** workflow: a mock-interview DevOps Short every day at 13:31 UTC from a 365-topic list,
+script by Gemini, rendered in GitHub Actions (free edge-tts voices), uploaded with the same YouTube/Instagram scripts. See `interview_shorts/README.md`.

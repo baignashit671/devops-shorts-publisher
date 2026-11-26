@@ -1,0 +1,158 @@
+# Daily "mock interview" DevOps Short (interview_shorts/): topics.txt -> Gemini script -> render -> YouTube + Instagram Reel.
+# Runs on the cron below, by hand (Run workflow), or when interview_shorts/run.txt is edited on main.
+# Reuses scripts/upload_youtube.py + scripts/upload_instagram.py and records results/<name>.json + _published.md like publish-short.yml.
+name: DevOps Interview Short
+
+on:
+  schedule:
+    - cron: "31 13 * * *"   # 13:31 UTC = 7:01 PM IST = 8:31 AM ET
+  push:
+    branches: [main]
+    paths: ["interview_shorts/run.txt"]
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'Script path (e.g. interview_shorts/scripts/q001_k8s_crashloop.json) or "next" = Gemini writes the next topic'
+        default: "next"
+      privacy:
+        description: "public | unlisted | private"
+        default: "public"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: interview-short
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Settings
+        id: cfg
+        run: |
+          SCRIPT=next; PRIVACY=public; GTEST=0
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SCRIPT="${{ inputs.script }}"; PRIVACY="${{ inputs.privacy }}"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            v() { grep -E "^$1=" interview_shorts/run.txt | tail -1 | cut -d= -f2- | tr -d '[:space:]'; }
+            SCRIPT=$(v script); PRIVACY=$(v privacy); GTEST=$(v gemini_test)
+          fi
+          echo "script=${SCRIPT:-next}"   >> "$GITHUB_OUTPUT"
+          echo "privacy=${PRIVACY:-public}" >> "$GITHUB_OUTPUT"
+          echo "gtest=${GTEST:-0}"        >> "$GITHUB_OUTPUT"
+          echo "script=${SCRIPT:-next} privacy=${PRIVACY:-public} gemini_test=${GTEST:-0}"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: System deps (ffmpeg + fonts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter fonts-jetbrains-mono fonts-dejavu-core >/dev/null
+          fc-cache -f >/dev/null
+
+      - name: Python deps + Chromium
+        run: |
+          pip install -q -r interview_shorts/requirements.txt
+          python -m playwright install --with-deps chromium >/dev/null
+
+      - name: Kokoro voice cache (offline fallback if edge-tts is down)
+        uses: actions/cache@v4
+        with: { path: interview_shorts/models, key: kokoro-v1.0 }
+      - name: Kokoro voice download (first run only)
+        run: |
+          mkdir -p interview_shorts/models && cd interview_shorts/models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f kokoro-v1.0.onnx ] || curl -sSL -o kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -f voices-v1.0.bin ]  || curl -sSL -o voices-v1.0.bin  $base/voices-v1.0.bin
+
+      - name: Gemini smoke test (dry, nothing saved)
+        if: steps.cfg.outputs.gtest == '1'
+        continue-on-error: true
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: python interview_shorts/generate_script.py --dry
+
+      - name: Pick or generate the script
+        id: pick
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          S="${{ steps.cfg.outputs.script }}"
+          if [ "$S" = "next" ] || [ -z "$S" ]; then S=$(python interview_shorts/generate_script.py | tail -1); S=${S#"$PWD/"}; fi
+          test -f "$S"
+          name=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$S")
+          echo "path=$S" >> "$GITHUB_OUTPUT"; echo "name=$name" >> "$GITHUB_OUTPUT"
+          if [ -f "results/$name.json" ]; then echo "Already published:"; cat "results/$name.json"; exit 1; fi
+
+      - name: Render
+        run: python interview_shorts/render.py "${{ steps.pick.outputs.path }}" -o out --tts edge
+
+      - name: Package for the uploaders (pub/ = *.mp4 + metadata.json)
+        env:
+          NAME: ${{ steps.pick.outputs.name }}
+          PRIVACY: ${{ steps.cfg.outputs.privacy }}
+          SCRIPT: ${{ steps.pick.outputs.path }}
+        run: |
+          mkdir -p pub && cp "out/$NAME.mp4" pub/
+          python - <<'PY'
+          import json, os
+          s = json.load(open(os.environ['SCRIPT'])); m = json.load(open(f"out/{os.environ['NAME']}.meta.json"))
+          json.dump({'title': m['title'], 'description': m['description'], 'tags': m['tags'], 'category_id': '27',
+                     'privacy': os.environ['PRIVACY'], 'style': 'interview',
+                     'topic': f"{s.get('tag','')} — {s.get('title','')} {s.get('title_highlight','')}".strip()},
+                    open('pub/metadata.json', 'w'), indent=1)
+          PY
+          cat pub/metadata.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pick.outputs.name }}
+          path: |
+            out/*.mp4
+            out/*.jpg
+            pub/metadata.json
+          retention-days: 14
+
+      - name: Upload to YouTube
+        id: yt
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCwyWfptctY0e1BHY_GAD12w
+        run: python scripts/upload_youtube.py pub
+
+      - name: Post Reel to Instagram (public only)
+        id: ig
+        if: steps.yt.outcome == 'success'
+        continue-on-error: true
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
+          IG_USER_ID: "17841462616522972"
+        run: python scripts/upload_instagram.py pub
+
+      - name: Record result + progress on main
+        env:
+          NAME: ${{ steps.pick.outputs.name }}
+          URL: ${{ steps.yt.outputs.url }}
+          IG_URL: ${{ steps.ig.outputs.ig_url }}
+        run: |
+          python - <<'PY'
+          import json, os, datetime
+          m = json.load(open('pub/metadata.json')); name, url = os.environ['NAME'], os.environ['URL']
+          d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          res = {'name': name, 'url': url, 'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'interview'}
+          if os.environ.get('IG_URL'): res['instagram_url'] = os.environ['IG_URL']
+          os.makedirs('results', exist_ok=True); json.dump(res, open(f'results/{name}.json', 'w'), indent=1)
+          if m['privacy'] == 'public':
+              open('_published.md', 'a').write(f"- {d} | {m['topic']} | interview | {m['title']} | {url}\n")
+          PY
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git add results _published.md interview_shorts/scripts interview_shorts/state
+          git commit -m "published (interview): $NAME $URL"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

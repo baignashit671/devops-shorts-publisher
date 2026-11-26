@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""
+Picks the next topic from topics.txt and asks Gemini (free tier) to write the scene JSON.
+Writes scripts/qNNN_<slug>.json and prints its path. Keeps progress in state/done.txt.
+
+env: GEMINI_API_KEY (required), GEMINI_MODELS (optional, comma list)
+"""
+import json, os, re, sys, time, urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+MODELS = os.environ.get("GEMINI_MODELS", "gemini-2.5-flash,gemini-2.0-flash,gemini-1.5-flash").split(",")
+ICONS = "branch merge box bug check x alert clock shield cloud terminal rocket layers gear lock user chart bolt key db eye question info bulb"
+
+SCHEMA_HINT = r"""
+Return ONLY JSON with this exact shape (no markdown):
+{
+ "slug": "short_snake_case",
+ "tag": "<AREA> · INTERVIEW Q<N>",            // AREA like K8S, DOCKER, AWS, TERRAFORM, CI/CD, LINUX, GIT
+ "title": "<first part of hook, 2-4 words>",
+ "title_highlight": "<punchy key term + ?, max 18 chars>",
+ "steps": ["Problem","Debug","Fix"],          // 3 short step names that fit the story
+ "scenes": [
+  {"type":"question","speaker":"interviewer","step":0,
+   "line":"<spoken, 14-22 words, realistic production scenario>",
+   "label":"Interview question","text":"<on-screen version, max 16 words>","highlight":["<1-2 exact words from text>"],
+   "concept":{"kicker":"CONCEPT · MOST-ASKED","title":"<2-3 words>","meta":"<tiny context like ns: payments>","chart_label":"<METRIC / TIME>","trend":"up|down|flat"}},
+  {"type":"grid","speaker":"candidate","step":1,
+   "line":"<spoken, 18-28 words, names the 4 options in order>","label":"<2-3 words>","label_icon":"<icon>",
+   "items":[{"icon":"<icon>","tone":"good|bad|warn|info|neutral","title":"<max 16 chars>","sub":"<max 22 chars>","cue":"<one word from line said when this item is mentioned>"} x4 ]},
+  {"type":"code","speaker":"candidate","step":1,
+   "line":"<spoken, 18-28 words, explains the commands in plain words; never read flags symbol by symbol>",
+   "window":"bash — prod-cluster",
+   "lines":["$ <real command>","  <realistic output>","! <the error line>","$ <second command>","+ <good result or key output>"],
+   "note":"<one-line insight, max 9 words>","note_highlight":["<word>"],"cues":["<word from line>"]},
+  {"type":"answer","speaker":"candidate","step":2,
+   "line":"<spoken, 20-30 words, the fix and prevention>","label":"Strong answer",
+   "title":"<max 6 words>","highlight":["<1 word>"],
+   "points":["<max 48 chars>","<max 48 chars>","<max 48 chars>"],"cues":["<word>","<word>","<word>"]},
+  {"type":"cta","speaker":"interviewer","step":2,
+   "line":"<spoken, 14-20 words: challenge question + 'comment your answer, and follow for a new DevOps interview question every day.'>",
+   "title":"<challenge question, max 7 words>","highlight":["<word>"],"text":"Comment your answer below","button":"SUBSCRIBE",
+   "next":"Q<N+1> · <next topic, max 30 chars>","cues":["follow","every"]}
+ ],
+ "youtube":{"title":"<max 70 chars, hook + ' | DevOps Interview Q<N> #shorts'>",
+            "description":"<4-6 short lines: scenario, steps, fix, then 'New DevOps interview question every day — subscribe to DevOps Genius Zone.' then 5-6 hashtags>",
+            "tags":["<10 search tags, US English>"]}
+}
+Rules: technically correct, production-realistic, US English, no emojis in on-screen fields,
+icons only from: """ + ICONS + """. Cue words must appear verbatim in that scene's line.
+Total spoken words across all lines: 95-120 (about 40-45 seconds).
+"""
+
+
+def ask_gemini(prompt: str) -> dict:
+    key = os.environ["GEMINI_API_KEY"]
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"}}).encode()
+    last = None
+    for m in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m.strip()}:generateContent?key={key}"
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    out = json.loads(r.read())
+                txt = out["candidates"][0]["content"]["parts"][0]["text"]
+                txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
+                return json.loads(txt)
+            except Exception as e:
+                last = e; print(f"[gemini] {m} attempt {attempt+1}: {e}", file=sys.stderr); time.sleep(4 * (attempt + 1))
+    raise SystemExit(f"Gemini failed: {last}")
+
+
+def validate(d: dict):
+    assert [s["type"] for s in d["scenes"]] == ["question", "grid", "code", "answer", "cta"], "scene order"
+    for s in d["scenes"]:
+        assert s["speaker"] in ("interviewer", "candidate") and s["line"].strip()
+        low = s["line"].lower()
+        for c in (s.get("cues") or [it.get("cue") for it in s.get("items", [])]):
+            if c and c.lower() not in low:
+                print(f"[warn] cue '{c}' not in line; will auto-space", file=sys.stderr)
+    assert len(d["scenes"][1]["items"]) == 4
+    words = sum(len(s["line"].split()) for s in d["scenes"])
+    assert 70 <= words <= 150, f"script length {words} words"
+
+
+def main():
+    topics = [t.strip() for t in (HERE / "topics.txt").read_text(encoding="utf-8").splitlines() if t.strip() and not t.startswith("#")]
+    state = HERE / "state" / "done.txt"; state.parent.mkdir(exist_ok=True)
+    done = state.read_text().splitlines() if state.exists() else []
+    # question number continues after the hand-written samples already published
+    n = len(done) + int(os.environ.get("Q_OFFSET", "2"))
+    todo = [t for t in topics if t not in done]
+    if not todo:
+        raise SystemExit("All topics used — add more lines to topics.txt")
+    topic = todo[0]
+    nxt = todo[1] if len(todo) > 1 else "another real-world DevOps scenario"
+    prompt = (f"You write 45-second YouTube Shorts for the DevOps Genius Zone channel (US DevOps engineers). "
+              f"Goal: maximum retention and shares. Make it feel current for {time.strftime('%B %Y')}: use today's tools and versions "
+              f"(e.g. Kubernetes 1.3x, OpenTofu, Argo CD, OpenTelemetry, AI agents) where relevant, never outdated advice. "
+              f"VIRAL RULES: the first spoken line must open with a high-stakes production moment (money lost, pager at 3 AM, prod down, "
+              f"'most candidates get this wrong') in under 3 seconds; title_highlight is the curiosity gap; the code scene shows the "
+              f"exact command or config a senior engineer would run; the CTA is a challenge that invites comments. "
+              f"Format: a mock job interview. Interviewer asks, candidate answers like a senior engineer. "
+              f"This is question number {n}. Topic: {topic}. Next episode teaser topic: {nxt}.\n" + SCHEMA_HINT)
+    for attempt in range(3):
+        d = ask_gemini(prompt)
+        try:
+            validate(d); break
+        except AssertionError as e:
+            print(f"[validate] {e} — retrying", file=sys.stderr)
+    else:
+        raise SystemExit("Gemini output failed validation 3 times")
+    d["handle"] = "@devopsgeniuszone"
+    if "--dry" in sys.argv:  # smoke test: show the script, don't save anything
+        print(json.dumps(d, indent=2, ensure_ascii=False)[:3000]); print(f"[dry] OK — topic: {topic}"); return
+    slug = re.sub(r"[^a-z0-9_]+", "_", d.get("slug", "short").lower()).strip("_")[:40]
+    d["slug"] = f"q{n:03d}_{slug}"
+    out = HERE / "scripts" / f"{d['slug']}.json"
+    out.write_text(json.dumps(d, indent=2, ensure_ascii=False), encoding="utf-8")
+    with open(state, "a", encoding="utf-8") as f:
+        f.write(topic + "\n")
+    print(out)
+
+
+if __name__ == "__main__":
+    main()
