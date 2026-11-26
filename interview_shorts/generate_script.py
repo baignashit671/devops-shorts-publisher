@@ -79,9 +79,13 @@ def ask_gemini(prompt: str) -> dict:
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"}}).encode()
     last = None
-    for m in models[:5]:
+    # busy (503/429) -> move to the next model right away; two rounds over the list before giving up
+    plan = [(m, 0) for m in models[:6]] + [("__pause__", 0)] + [(m, 1) for m in models[:6]]
+    for m, attempt in plan:
+        if m == "__pause__":
+            time.sleep(45); continue
         url = f"{API}/models/{m.strip()}:generateContent?key={key}"
-        for attempt in range(3):
+        for _ in range(1):
             try:
                 req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
                 with urllib.request.urlopen(req, timeout=90) as r:
@@ -92,10 +96,9 @@ def ask_gemini(prompt: str) -> dict:
             except urllib.error.HTTPError as e:
                 detail = e.read()[:300].decode("utf-8", "replace")
                 last = f"{e.code} {detail}"; print(f"[gemini] {m} attempt {attempt+1}: {last}", file=sys.stderr)
-                if e.code in (400, 403, 404): break          # wrong model/key: try the next model, don't retry
-                time.sleep(6 * (attempt + 1))
+                time.sleep(2)
             except Exception as e:
-                last = e; print(f"[gemini] {m} attempt {attempt+1}: {e}", file=sys.stderr); time.sleep(4 * (attempt + 1))
+                last = e; print(f"[gemini] {m} attempt {attempt+1}: {e}", file=sys.stderr); time.sleep(3)
     raise SystemExit(f"Gemini failed: {last}")
 
 
