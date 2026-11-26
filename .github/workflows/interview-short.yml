@@ -5,7 +5,9 @@ name: DevOps Interview Short
 
 on:
   schedule:
-    - cron: "31 13 * * *"   # 13:31 UTC = 7:01 PM IST = 8:31 AM ET
+    # 01:17 UTC = 8:17 PM ET (EST) / 7:17 PM CT / 5:17 PM PT = 6:47 AM IST. Live ~8:25-8:35 PM ET, the US evening slot
+    # after the 7:15 PM science Short (other DGZ slots: ~9:15 AM science, ~12:45 PM tech, ~4:15 PM science).
+    - cron: "17 1 * * *"
   push:
     branches: [main]
     paths: ["interview_shorts/run.txt"]
@@ -105,7 +107,8 @@ jobs:
           import json, os
           s = json.load(open(os.environ['SCRIPT'])); m = json.load(open(f"out/{os.environ['NAME']}.meta.json"))
           json.dump({'title': m['title'], 'description': m['description'], 'tags': m['tags'], 'category_id': '27',
-                     'privacy': os.environ['PRIVACY'], 'style': 'interview',
+                     'privacy': os.environ['PRIVACY'], 'style': 'interview', 'language': 'en',
+                     'keyword': m.get('keyword', ''), 'hook': 'interview question',
                      'topic': f"{s.get('tag','')} — {s.get('title','')} {s.get('title_highlight','')}".strip()},
                     open('pub/metadata.json', 'w'), indent=1)
           PY

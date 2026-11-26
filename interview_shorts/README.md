@@ -11,7 +11,7 @@ Output: 1080×1920 MP4, ~40–45 s, plus a cover JPG and `.meta.json` (title/des
 the repo's own `scripts/upload_youtube.py` (channel guard) + `scripts/upload_instagram.py` (Reel, public only) →
 `results/<name>.json` + `_published.md` + `interview_shorts/state/done.txt` committed on main.
 
-- Cron: 13:31 UTC = 7:01 PM IST = 8:31 AM ET, public.
+- Cron: 01:17 UTC = 8:17 PM ET (US evening) = 6:47 AM IST, public. SEO follows the channel rules (title ≤ 50 chars + #shorts, keyword first, 60-110 word description, 12-15 tags).
 - Run by hand: Actions → **DevOps Interview Short** → Run workflow (`script` = a path or `next`, `privacy`).
 - Or edit `interview_shorts/run.txt` on main (web editor → commit) to start a run with those settings.
 - Secrets used: `GEMINI_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `IG_ACCESS_TOKEN`; variable `IG_USERNAME`.

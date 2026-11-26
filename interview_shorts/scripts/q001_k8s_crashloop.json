@@ -4,29 +4,72 @@
   "handle": "@devopsgeniuszone",
   "title": "Pod stuck in",
   "title_highlight": "CrashLoopBackOff?",
-  "steps": ["Problem", "Debug", "Fix"],
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
   "scenes": [
     {
-      "type": "question", "speaker": "interviewer", "step": 0,
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
       "line": "A pod in production keeps restarting in CrashLoopBackOff. Walk me through how you debug it.",
       "label": "Interview question",
       "text": "A pod in prod keeps restarting in CrashLoopBackOff. How do you debug it?",
-      "highlight": ["CrashLoopBackOff"],
-      "concept": {"kicker": "CONCEPT · MOST-ASKED", "title": "Pod restarts", "meta": "ns: payments", "chart_label": "RESTARTS / HOUR", "trend": "up"}
+      "highlight": [
+        "CrashLoopBackOff"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Pod restarts",
+        "meta": "ns: payments",
+        "chart_label": "RESTARTS / HOUR",
+        "trend": "up"
+      }
     },
     {
-      "type": "grid", "speaker": "candidate", "step": 1,
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
       "line": "First I narrow it down. It's usually one of four things: the app crashes, a config is missing, a probe is failing, or it runs out of memory.",
-      "label": "Usual suspects", "label_icon": "bug",
+      "label": "Usual suspects",
+      "label_icon": "bug",
       "items": [
-        {"icon": "bug",   "tone": "bad",  "title": "App crash",      "sub": "exit code 1", "cue": "crashes"},
-        {"icon": "key",   "tone": "warn", "title": "Missing config", "sub": "Secret / ConfigMap", "cue": "config"},
-        {"icon": "alert", "tone": "info", "title": "Failing probe",  "sub": "liveness kills it", "cue": "probe"},
-        {"icon": "db",    "tone": "bad",  "title": "OOMKilled",      "sub": "memory limit hit", "cue": "memory"}
+        {
+          "icon": "bug",
+          "tone": "bad",
+          "title": "App crash",
+          "sub": "exit code 1",
+          "cue": "crashes"
+        },
+        {
+          "icon": "key",
+          "tone": "warn",
+          "title": "Missing config",
+          "sub": "Secret / ConfigMap",
+          "cue": "config"
+        },
+        {
+          "icon": "alert",
+          "tone": "info",
+          "title": "Failing probe",
+          "sub": "liveness kills it",
+          "cue": "probe"
+        },
+        {
+          "icon": "db",
+          "tone": "bad",
+          "title": "OOMKilled",
+          "sub": "memory limit hit",
+          "cue": "memory"
+        }
       ]
     },
     {
-      "type": "code", "speaker": "candidate", "step": 1,
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
       "line": "Then I check the evidence. Describe shows the last state and exit code, and logs with the previous flag show why the old container died.",
       "window": "bash — prod-cluster",
       "lines": [
@@ -37,36 +80,71 @@
         "! java.lang.OutOfMemoryError: Java heap space"
       ],
       "note": "Exit code 137 = the kernel killed it for memory",
-      "note_highlight": ["137"],
-      "cues": ["previous"]
+      "note_highlight": [
+        "137"
+      ],
+      "cues": [
+        "previous"
+      ]
     },
     {
-      "type": "answer", "speaker": "candidate", "step": 2,
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
       "line": "So the fix is not just a restart. Set the memory limit from real usage, cap the Java heap below that limit, and alert on restarts so you catch it early.",
       "label": "Strong answer",
       "title": "Fix the cause, not the symptom",
-      "highlight": ["cause"],
+      "highlight": [
+        "cause"
+      ],
       "points": [
         "Size the memory limit from real usage (kubectl top)",
         "Cap JVM heap below it: MaxRAMPercentage=75",
         "Alert on container restarts in Prometheus"
       ],
-      "cues": ["memory", "heap", "alert"]
+      "cues": [
+        "memory",
+        "heap",
+        "alert"
+      ]
     },
     {
-      "type": "cta", "speaker": "interviewer", "step": 2,
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
       "line": "Would you have spotted exit code 137? Comment your answer, and follow for a new DevOps interview question every day.",
       "title": "Would you have spotted exit code 137?",
-      "highlight": ["137?"],
+      "highlight": [
+        "137?"
+      ],
       "text": "Comment your debug steps below",
       "button": "SUBSCRIBE",
       "next": "Q2 · Liveness vs Readiness probes",
-      "cues": ["follow", "every"]
+      "cues": [
+        "follow",
+        "every"
+      ]
     }
   ],
   "youtube": {
-    "title": "Pod stuck in CrashLoopBackOff? 🔥 DevOps Interview Q1 #shorts",
-    "description": "A pod keeps restarting in CrashLoopBackOff — how do you debug it in a real interview?\n\n1) Narrow it down: app crash, missing config, failing probe, or OOMKilled\n2) kubectl describe → Last State + Exit Code (137 = OOMKilled)\n3) kubectl logs --previous → why the old container died\n4) Fix the cause: right-size memory limits, cap JVM heap, alert on restarts\n\nNew DevOps interview question every day — subscribe to DevOps Genius Zone.\n\n#kubernetes #devops #devopsinterview #k8s #sre #shorts",
-    "tags": ["kubernetes", "crashloopbackoff", "devops interview questions", "kubernetes interview questions", "kubectl", "OOMKilled", "exit code 137", "sre", "devops", "k8s troubleshooting"]
+    "keyword": "kubernetes crashloopbackoff",
+    "title": "Kubernetes CrashLoopBackOff: How Would You Fix It? #shorts",
+    "description": "How do you fix Kubernetes CrashLoopBackOff in production? It is one of the most-asked DevOps interview questions.\nStart with kubectl describe pod to read the last state and exit code, then kubectl logs --previous to see why the old container died. Exit code 137 means OOMKilled: the kernel killed it for memory.\nThe strong answer fixes the cause, not the symptom: size the memory limit from real usage, cap the JVM heap below it, and alert on pod restarts in Prometheus.\nSubscribe for a new DevOps interview question every day.\n\n#shorts #kubernetes #k8s #devopsinterview #devops",
+    "tags": [
+      "kubernetes crashloopbackoff",
+      "crashloopbackoff",
+      "how to fix crashloopbackoff",
+      "kubernetes interview questions",
+      "devops interview questions",
+      "oomkilled exit code 137",
+      "kubectl logs previous",
+      "kubectl describe pod",
+      "kubernetes troubleshooting",
+      "pod keeps restarting",
+      "sre interview questions",
+      "devops interview questions and answers",
+      "kubernetes",
+      "devops"
+    ]
   }
 }

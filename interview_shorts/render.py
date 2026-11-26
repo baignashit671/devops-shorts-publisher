@@ -242,6 +242,7 @@ def build(script_path: Path, outdir: Path, tts: str, rate: str, music: str | Non
         "title": yt.get("title") or f"{data['title']} {data.get('title_highlight','')} | DevOps Interview #shorts".strip(),
         "description": yt.get("description", ""),
         "tags": yt.get("tags", []),
+        "keyword": yt.get("keyword", ""),
         "categoryId": "27", "duration_sec": round(total, 1), "file": mp4.name,
     }
     (outdir / f"{slug}.meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")

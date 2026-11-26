@@ -60,11 +60,15 @@ Return ONLY JSON with this exact shape (no markdown):
    "title":"<challenge question, max 7 words>","highlight":["<word>"],"text":"Comment your answer below","button":"SUBSCRIBE",
    "next":"Q<N+1> · <next topic, max 30 chars>","cues":["follow","every"]}
  ],
- "youtube":{"title":"<max 70 chars, hook + ' | DevOps Interview Q<N> #shorts'>",
-            "description":"<4-6 short lines: scenario, steps, fix, then 'New DevOps interview question every day — subscribe to DevOps Genius Zone.' then 5-6 hashtags>",
-            "tags":["<10 search tags, US English>"]}
+ "youtube":{"keyword":"<main keyword, 2-5 words, exactly how a US engineer would search it, e.g. kubernetes crashloopbackoff>",
+            "secondary":["<3-5 secondary keywords>"],
+            "title":"<MAX 50 chars, main keyword in the first 3-5 words, Title Case, a question or curiosity hook, no emoji, no #shorts, no 'Q<N>'>",
+            "description":"<60-110 words, no hashtags, no keyword lists. Line 1: the hook question containing the main keyword. Then 2-3 plain sentences answering it (the steps + the fix) using 2-3 secondary keywords naturally. Last line: 'Subscribe for a new DevOps interview question every day.'>",
+            "hashtags":["<2 specific topic hashtags without #, e.g. kubernetes, k8s>"],
+            "tags":["<12-15 tags: main keyword exactly, secondary keywords, 3-4 long-tail US search phrases like 'how to fix crashloopbackoff', tool names, plus 'devops interview questions'>"]}
 }
-Rules: technically correct, production-realistic, US English, no emojis in on-screen fields,
+SEO: the interviewer's first spoken line must contain the main keyword (YouTube reads speech and captions).
+Rules: technically correct, production-realistic, American English and US references, no emojis anywhere,
 icons only from: """ + ICONS + """. Cue words must appear verbatim in that scene's line.
 Total spoken words across all lines: 95-120 (about 40-45 seconds).
 """
@@ -115,6 +119,35 @@ def validate(d: dict):
     assert 70 <= words <= 150, f"script length {words} words"
 
 
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
+BASE_TAGS = ["devops interview questions", "devops interview questions and answers", "sre interview questions", "devops"]
+
+
+def seo_finalize(d: dict):
+    """Enforce the channel's US SEO rules on whatever the model wrote."""
+    yt = d.setdefault("youtube", {})
+    title = EMOJI.sub("", yt.get("title") or f"{d['title']} {d.get('title_highlight','')}")
+    title = re.sub(r"#\w+|\bQ\d+\b|\|", "", title); title = re.sub(r"\s+", " ", title).strip(" -:")
+    if len(title) > 50:
+        title = title[:50].rsplit(" ", 1)[0].rstrip(" ,:-")
+    yt["title"] = title + " #shorts"
+    desc = EMOJI.sub("", yt.get("description", "")).strip()
+    desc = re.sub(r"(?m)^\s*#.*$", "", desc).strip()
+    if "subscribe" not in desc.lower():
+        desc += "\nSubscribe for a new DevOps interview question every day."
+    tags_h = [re.sub(r"[^a-z0-9]", "", h.lower()) for h in yt.get("hashtags", [])][:2]
+    hashtags = ["shorts"] + [h for h in tags_h if h] + ["devopsinterview", "devops"]
+    seen = []; [seen.append(h) for h in hashtags if h not in seen]
+    yt["description"] = desc + "\n\n" + " ".join("#" + h for h in seen[:5])
+    tags = [yt.get("keyword", "")] + yt.get("secondary", []) + yt.get("tags", []) + BASE_TAGS
+    out, total = [], 0
+    for t in tags:
+        t = EMOJI.sub("", str(t)).strip().lower().lstrip("#")
+        if t and t not in out and total + len(t) < 450 and len(out) < 15:
+            out.append(t); total += len(t) + 1
+    yt["tags"] = out
+
+
 def main():
     topics = [t.strip() for t in (HERE / "topics.txt").read_text(encoding="utf-8").splitlines() if t.strip() and not t.startswith("#")]
     state = HERE / "state" / "done.txt"; state.parent.mkdir(exist_ok=True)
@@ -143,6 +176,7 @@ def main():
     else:
         raise SystemExit("Gemini output failed validation 3 times")
     d["handle"] = "@devopsgeniuszone"
+    seo_finalize(d)
     if "--dry" in sys.argv:  # smoke test: show the script, don't save anything
         print(json.dumps(d, indent=2, ensure_ascii=False)[:3000]); print(f"[dry] OK — topic: {topic}"); return
     slug = re.sub(r"[^a-z0-9_]+", "_", d.get("slug", "short").lower()).strip("_")[:40]
