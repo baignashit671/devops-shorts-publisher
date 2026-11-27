@@ -1,0 +1,163 @@
+{
+  "slug": "q002_k8s_probes_mixup",
+  "tag": "K8S · INTERVIEW Q2",
+  "title": "Probe Cascade",
+  "title_highlight": "Killer Probes?",
+  "steps": [
+    "Probe Logic",
+    "The Mixup",
+    "Safe Config"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Your payment gateway is in a crash loop because kubernetes liveness probes kill pods before the database connection even initializes. How do you fix it?",
+      "label": "Interview question",
+      "text": "Kubernetes liveness probes are killing pods before the DB connects. How do you fix the crash loop?",
+      "highlight": [
+        "liveness",
+        "probes"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Probe Lifecycle",
+        "meta": "ns: payments",
+        "chart_label": "RESTARTS",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We utilize three probes. Startup handles the heavy lifting, liveness checks if the process is dead, and readiness controls traffic flow during runtime.",
+      "label": "Probe Types",
+      "label_icon": "layers",
+      "items": [
+        {
+          "icon": "rocket",
+          "tone": "info",
+          "title": "Startup",
+          "sub": "Handles slow boots",
+          "cue": "Startup"
+        },
+        {
+          "icon": "bolt",
+          "tone": "bad",
+          "title": "Liveness",
+          "sub": "Triggers restarts",
+          "cue": "liveness"
+        },
+        {
+          "icon": "eye",
+          "tone": "good",
+          "title": "Readiness",
+          "sub": "Routes traffic",
+          "cue": "readiness"
+        },
+        {
+          "icon": "clock",
+          "tone": "neutral",
+          "title": "Delay",
+          "sub": "Initial delay seconds",
+          "cue": "runtime"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I examine the events to confirm liveness failures during boot. Then I implement a startupProbe with a high failureThreshold to grant the app time.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ kubectl describe pod payment-gw",
+        "  Liveness probe failed: HTTP probe failed with statuscode: 503",
+        "! Killing container payment-app",
+        "$ kubectl explain pod.spec.containers.startupProbe",
+        "+ startupProbe: failureThreshold: 30"
+      ],
+      "note": "Startup probes disable liveness until they pass successfully",
+      "note_highlight": [
+        "disable"
+      ],
+      "cues": [
+        "events",
+        "startupProbe"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "The fix is adding a startupProbe. It suppresses liveness and readiness until it passes, preventing the container from being killed during its slow initialization phase.",
+      "label": "Strong answer",
+      "title": "Decouple Startup from Liveness",
+      "highlight": [
+        "suppresses"
+      ],
+      "points": [
+        "Startup probe protects long-running init tasks",
+        "Liveness should only check for deadlocked code",
+        "Readiness manages the actual endpoint traffic"
+      ],
+      "cues": [
+        "startupProbe",
+        "suppresses",
+        "initialization"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "If readiness fails but liveness passes, does the pod restart? Comment your answer and follow for a new DevOps interview question every day.",
+      "title": "Does readiness failure trigger a restart?",
+      "highlight": [
+        "restart"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q3 · Pod Running but 503 Error",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "kubernetes liveness probes",
+    "secondary": [
+      "startup probes",
+      "readiness probes",
+      "crashloopbackoff",
+      "kubernetes troubleshooting"
+    ],
+    "title": "Kubernetes Liveness Probes Crashing Your App #shorts",
+    "description": "Are kubernetes liveness probes causing a crash loop in your production environment? This often happens when probes start before the application is fully initialized. We solve this by implementing startup probes to handle slow boot times and decoupling liveness from external dependencies like databases. Subscribe for a new DevOps interview question every day.\n\n#shorts #kubernetes #k8s #devopsinterview #devops",
+    "hashtags": [
+      "kubernetes",
+      "k8s"
+    ],
+    "tags": [
+      "kubernetes liveness probes",
+      "startup probes",
+      "readiness probes",
+      "crashloopbackoff",
+      "kubernetes troubleshooting",
+      "how to fix crashloopbackoff",
+      "kubernetes tutorial",
+      "devops interview questions",
+      "senior devops engineer",
+      "k8s probes",
+      "liveness vs readiness",
+      "cloud native",
+      "site reliability engineering",
+      "devops interview questions and answers",
+      "sre interview questions"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}

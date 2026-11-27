@@ -1,0 +1,1 @@
+Kubernetes liveness vs readiness vs startup probes, and what breaks when you mix them up
