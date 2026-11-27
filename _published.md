@@ -17,3 +17,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-26 | Falling into a black hole / spaghettification vs supermassive 12.8 s (NASA sim) | deep-dive | What If You Fell Into a Black Hole? #shorts | https://www.youtube.com/watch?v=B4I-AmA69hw
 - 2026-11-27 | Licking a frozen metal pole / why tongues stick (metal vs wood) | deep-dive | What If You Lick a Frozen Pole? #shorts | https://www.youtube.com/watch?v=T5KKJGvplpU
 - 2026-11-27 | K8S · INTERVIEW Q2 — Probe Cascade Killer Probes? | interview | Kubernetes Liveness Probes Crashing Your App #shorts | https://www.youtube.com/watch?v=K6Gj3-pIyPI
+- 2026-11-27 | What if the Earth stopped spinning / 1,000 mph, North Pole twist, 1 day = 1 year | deep-dive | What If the Earth Stopped Spinning? #shorts | https://www.youtube.com/watch?v=978Y6HbSIYg
