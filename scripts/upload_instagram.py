@@ -80,17 +80,25 @@ print('instagram account:', me.get('username'), me.get('id'))
 if want and me.get('username', '').lower() != want.lower():
     sys.exit(f"Refusing to post: token is for {me.get('username')}, expected {want}")
 
-# 1) Create a resumable Reel container.
-cont = call('POST', f'{GRAPH}/{IG_USER}/media', {
-    'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption_for(meta), 'share_to_feed': 'true'})
-cid, upload_uri = cont['id'], cont['uri']
-print('container', cid)
-
-# 2) Upload the bytes straight to Meta (the repo is private, so no public video_url is needed).
+# 1+2) Create a resumable Reel container and upload the bytes straight to Meta (the repo is private, so no public
+# video_url is needed). Meta's upload host sometimes answers "ProcessingFailedError" for a good file: then start over
+# with a fresh container (up to 3 tries).
 with open(video, 'rb') as f:
     blob = f.read()
-up = call('POST', upload_uri, data=blob, timeout=600, headers={
-    'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size), 'Content-Type': 'application/octet-stream'})
+caption = caption_for(meta)
+for attempt in range(3):
+    cont = call('POST', f'{GRAPH}/{IG_USER}/media', {
+        'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true'})
+    cid, upload_uri = cont['id'], cont['uri']
+    print('container', cid)
+    try:
+        up = call('POST', upload_uri, data=blob, timeout=600, headers={
+            'Authorization': f'OAuth {TOKEN}', 'offset': '0', 'file_size': str(size), 'Content-Type': 'application/octet-stream'})
+        break
+    except SystemExit as e:
+        if 'ProcessingFailedError' in str(e) and attempt < 2:
+            print(f'upload attempt {attempt + 1} failed ({e}); retrying with a new container in 30 s'); time.sleep(30); continue
+        raise
 print(f'uploaded {size} bytes:', up)
 
 # 3) Wait for Instagram to process the video.
