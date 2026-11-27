@@ -219,7 +219,10 @@ def build(script_path: Path, outdir: Path, tts: str, rate: str, music: str | Non
         "ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
         "-i", str(wav), "-map", "0:v", "-map", "1:a",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS),
-        "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(mp4)], stdin=subprocess.PIPE)
+        "-profile:v", "high", "-level", "4.1", "-g", str(FPS * 2),
+        # Instagram Reels reject 24 kHz mono audio: always 48 kHz stereo AAC, 128 kbps
+        "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
+        "-shortest", "-movflags", "+faststart", str(mp4)], stdin=subprocess.PIPE)
     with sync_playwright() as p:
         br = p.chromium.launch(args=["--disable-gpu", "--font-render-hinting=none"])
         pg = br.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
