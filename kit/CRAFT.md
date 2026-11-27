@@ -70,3 +70,9 @@ Every Deep Dive 3D Short uses the SAME host, "Max": `cp REPO/kit/host.js <projec
 He is a normal Human (pose, walk, head, eyes, lids). Never change his look (short side-parted hair, trimmed beard, purple
 hoodie with lime drawstrings). Extras / crowds may stay `new Human({...})` in other colours. Face close-ups: camera ≥ 0.6 m
 from the face. Reference look: kit/host_sheet.jpg.
+
+## Instagram: tech only (added 2026-11-27)
+In `video/metadata.json` always add `"series"` and `"instagram"`:
+- TECH slot (DevOps / tech / internet Shorts): `"series": "tech", "instagram": true` → also posted as an Instagram Reel on @devopsgeniuszone.
+- SCIENCE slot (science, body, space, history, survival): `"series": "science", "instagram": false` → YouTube only, never Instagram.
+The publish workflow posts to Instagram only when `"instagram": true` (missing = not posted). Interview Shorts are always posted (their own workflow).

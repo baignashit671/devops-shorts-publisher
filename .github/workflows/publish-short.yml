@@ -47,6 +47,9 @@ jobs:
             echo "Already published:"; cat "main/results/$name.json"; echo "skip=true" >> "$GITHUB_OUTPUT"
           else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
           ls -la pub; test -f pub/metadata.json; ls pub/*.mp4
+          # Instagram only for DevOps/tech Shorts: metadata "instagram": true (or "series": "tech"). Science Shorts stay YouTube-only.
+          ig=$(python3 -c "import json;m=json.load(open('pub/metadata.json'));print('true' if m.get('instagram') is True or m.get('series')=='tech' else 'false')")
+          echo "instagram=$ig" >> "$GITHUB_OUTPUT"; echo "instagram=$ig"
 
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.skip == 'false'
@@ -64,9 +67,9 @@ jobs:
           pip install -q google-api-python-client google-auth
           python main/scripts/upload_youtube.py pub
 
-      # Instagram Reel: public videos only. If it fails, YouTube is unaffected and the result is still recorded.
-      - name: Post Reel to Instagram
-        if: steps.guard.outputs.skip == 'false' && steps.yt.outcome == 'success'
+      # Instagram Reel: public TECH videos only (see the guard step). If it fails, YouTube is unaffected and the result is still recorded.
+      - name: Post Reel to Instagram (tech Shorts only)
+        if: steps.guard.outputs.skip == 'false' && steps.guard.outputs.instagram == 'true' && steps.yt.outcome == 'success'
         id: ig
         continue-on-error: true
         env:
