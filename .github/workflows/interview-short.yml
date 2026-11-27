@@ -37,16 +37,17 @@ jobs:
       - name: Settings
         id: cfg
         run: |
-          SCRIPT=next; PRIVACY=public; GTEST=0
+          SCRIPT=next; PRIVACY=public; GTEST=0; IGONLY=0
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             SCRIPT="${{ inputs.script }}"; PRIVACY="${{ inputs.privacy }}"
           elif [ "${{ github.event_name }}" = "push" ]; then
             v() { grep -E "^$1=" interview_shorts/run.txt | tail -1 | cut -d= -f2- | tr -d '[:space:]'; }
-            SCRIPT=$(v script); PRIVACY=$(v privacy); GTEST=$(v gemini_test)
+            SCRIPT=$(v script); PRIVACY=$(v privacy); GTEST=$(v gemini_test); IGONLY=$(v instagram_only)
           fi
           echo "script=${SCRIPT:-next}"   >> "$GITHUB_OUTPUT"
           echo "privacy=${PRIVACY:-public}" >> "$GITHUB_OUTPUT"
           echo "gtest=${GTEST:-0}"        >> "$GITHUB_OUTPUT"
+          echo "igonly=${IGONLY:-0}"      >> "$GITHUB_OUTPUT"
           echo "script=${SCRIPT:-next} privacy=${PRIVACY:-public} gemini_test=${GTEST:-0}"
 
       - uses: actions/setup-python@v5
@@ -89,7 +90,11 @@ jobs:
           test -f "$S"
           name=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$S")
           echo "path=$S" >> "$GITHUB_OUTPUT"; echo "name=$name" >> "$GITHUB_OUTPUT"
-          if [ -f "results/$name.json" ]; then echo "Already published:"; cat "results/$name.json"; exit 1; fi
+          if [ "${{ steps.cfg.outputs.igonly }}" = "1" ]; then
+            # Instagram-only re-post of a Short that is already on YouTube
+            test -f "results/$name.json" || { echo "results/$name.json missing: publish it on YouTube first"; exit 1; }
+            if grep -q instagram_url "results/$name.json"; then echo "Already on Instagram:"; cat "results/$name.json"; exit 1; fi
+          elif [ -f "results/$name.json" ]; then echo "Already published:"; cat "results/$name.json"; exit 1; fi
 
       - name: Render
         if: steps.pick.outputs.skip != 'true'
@@ -125,7 +130,7 @@ jobs:
           retention-days: 14
 
       - name: Upload to YouTube
-        if: steps.pick.outputs.skip != 'true'
+        if: steps.pick.outputs.skip != 'true' && steps.cfg.outputs.igonly != '1'
         id: yt
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -136,7 +141,7 @@ jobs:
 
       - name: Post Reel to Instagram (public only)
         id: ig
-        if: steps.pick.outputs.skip != 'true' && steps.yt.outcome == 'success'
+        if: steps.pick.outputs.skip != 'true' && (steps.yt.outcome == 'success' || steps.cfg.outputs.igonly == '1')
         continue-on-error: true
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -150,10 +155,15 @@ jobs:
           NAME: ${{ steps.pick.outputs.name }}
           URL: ${{ steps.yt.outputs.url }}
           IG_URL: ${{ steps.ig.outputs.ig_url }}
+          IGONLY: ${{ steps.cfg.outputs.igonly }}
         run: |
           python - <<'PY'
           import json, os, datetime
           m = json.load(open('pub/metadata.json')); name, url = os.environ['NAME'], os.environ['URL']
+          if os.environ.get('IGONLY') == '1':
+              p = f'results/{name}.json'; res = json.load(open(p))
+              if os.environ.get('IG_URL'): res['instagram_url'] = os.environ['IG_URL']
+              json.dump(res, open(p, 'w'), indent=1); raise SystemExit(0)
           d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
           res = {'name': name, 'url': url, 'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'interview'}
           if os.environ.get('IG_URL'): res['instagram_url'] = os.environ['IG_URL']
@@ -163,5 +173,6 @@ jobs:
           PY
           git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
           git add results _published.md interview_shorts/scripts interview_shorts/state
-          git commit -m "published (interview): $NAME $URL"
+          git diff --cached --quiet && { echo "nothing to record"; exit 0; }
+          git commit -m "published (interview): $NAME ${URL:-instagram} $IG_URL"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
