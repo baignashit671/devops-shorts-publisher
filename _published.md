@@ -15,3 +15,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-26 | Can your stomach burst from overeating / 20-minute fullness delay | deep-dive | Can Your Stomach Burst on Thanksgiving? #shorts | https://www.youtube.com/watch?v=den1ReEpyD0
 - 2026-11-26 | K8S · INTERVIEW Q1 — Pod stuck in CrashLoopBackOff? | interview | Pod stuck in CrashLoopBackOff? 🔥 DevOps Interview Q1 #shorts | https://www.youtube.com/watch?v=ZtdFF335_20
 - 2026-11-26 | Falling into a black hole / spaghettification vs supermassive 12.8 s (NASA sim) | deep-dive | What If You Fell Into a Black Hole? #shorts | https://www.youtube.com/watch?v=B4I-AmA69hw
+- 2026-11-27 | Licking a frozen metal pole / why tongues stick (metal vs wood) | deep-dive | What If You Lick a Frozen Pole? #shorts | https://www.youtube.com/watch?v=T5KKJGvplpU
