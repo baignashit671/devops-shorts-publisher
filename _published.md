@@ -20,3 +20,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-27 | What if the Earth stopped spinning / 1,000 mph, North Pole twist, 1 day = 1 year | deep-dive | What If the Earth Stopped Spinning? #shorts | https://www.youtube.com/watch?v=978Y6HbSIYg
 - 2026-11-27 | Solar storm vs the internet / Carrington Event 1859 and 2012 near miss | deep-dive | What If a Solar Storm Hit the Internet? #shorts | https://www.youtube.com/watch?v=S6U6qE4xuVI
 - 2026-11-27 | How long can you go without sleep / Randy Gardner 11 days, 24 h = drunk, microsleeps, Guinness stopped the record | deep-dive | How Long Can You Go Without Sleep? #shorts | https://www.youtube.com/watch?v=Ygs_f9NoXYM
+- 2026-11-27 | Quicksand: twice as dense as you, sink only to the waist, car-force to pull a leg, Arches hiker | deep-dive | What If You Stepped in Quicksand? #shorts | https://www.youtube.com/watch?v=55of2mJESEk
