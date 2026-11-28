@@ -22,3 +22,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-27 | How long can you go without sleep / Randy Gardner 11 days, 24 h = drunk, microsleeps, Guinness stopped the record | deep-dive | How Long Can You Go Without Sleep? #shorts | https://www.youtube.com/watch?v=Ygs_f9NoXYM
 - 2026-11-27 | Quicksand: twice as dense as you, sink only to the waist, car-force to pull a leg, Arches hiker | deep-dive | What If You Stepped in Quicksand? #shorts | https://www.youtube.com/watch?v=55of2mJESEk
 - 2026-11-28 | K8S · INTERVIEW Q3 — Pods Running But Why 503 Error? | interview | Kubernetes Pod 503 Error But Pods Running? #shorts | https://www.youtube.com/watch?v=GwwAR83VZ74
+- 2026-11-28 | How long you can survive without water / 3 days, thick blood, kidneys, Mihavecz 18 days licking condensation | deep-dive | How Long Can You Survive Without Water? #shorts | https://www.youtube.com/watch?v=jN77v703HEI
