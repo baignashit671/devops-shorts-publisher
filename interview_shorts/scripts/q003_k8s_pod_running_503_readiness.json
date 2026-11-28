@@ -1,0 +1,161 @@
+{
+  "slug": "q003_k8s_pod_running_503_readiness",
+  "tag": "K8S · INTERVIEW Q3",
+  "title": "Pods Running But",
+  "title_highlight": "Why 503 Error?",
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Production just crashed at midnight. Your payment pods show running status, but Ingress throws a kubernetes pod 503 error. What failed?",
+      "label": "Interview question",
+      "text": "Pods are running, but ingress returns 503 errors. How do you debug?",
+      "highlight": [
+        "503 errors"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Readiness Probes",
+        "meta": "ns: payments-prod",
+        "chart_label": "HTTP 503 RATIO",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I systematically verify ingress rules, active endpoints, readiness probe failures, and application logs to locate the missing endpoint target.",
+      "label": "Debug path",
+      "label_icon": "gear",
+      "items": [
+        {
+          "icon": "cloud",
+          "tone": "info",
+          "title": "Ingress Rules",
+          "sub": "Check service port",
+          "cue": "ingress"
+        },
+        {
+          "icon": "alert",
+          "tone": "warn",
+          "title": "Service Endpoints",
+          "sub": "Verify target IPs",
+          "cue": "endpoints"
+        },
+        {
+          "icon": "bug",
+          "tone": "bad",
+          "title": "Readiness Probe",
+          "sub": "Validate HTTP path",
+          "cue": "readiness"
+        },
+        {
+          "icon": "terminal",
+          "tone": "good",
+          "title": "App Logs",
+          "sub": "Check startup status",
+          "cue": "logs"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Checking service endpoints reveals no target IPs, while pod events show the readiness probe HTTP check failing with 404.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ kubectl get endpoints payment-svc",
+        "  NAME          ENDPOINTS   AGE",
+        "! payment-svc   <none>      14m",
+        "$ kubectl describe pod payment-7d9f-x82 | grep -i readiness",
+        "+ Warning Unhealthy Readiness probe failed: 404 Not Found"
+      ],
+      "note": "Empty endpoints mean failed readiness probes detach pods",
+      "note_highlight": [
+        "readiness"
+      ],
+      "cues": [
+        "endpoints"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Correct the readiness probe HTTP path to match the real health endpoint, ensuring Kubernetes routes live traffic safely.",
+      "label": "Strong answer",
+      "title": "Fix Readiness Health Check Path",
+      "highlight": [
+        "Readiness"
+      ],
+      "points": [
+        "Update readinessProbe path in deployment YAML",
+        "Decouple heavy database checks from readiness",
+        "Verify service endpoints population after rollout"
+      ],
+      "cues": [
+        "readiness",
+        "Kubernetes",
+        "traffic"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Should readiness probes depend on external database health? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Probe Database Dependencies?",
+      "highlight": [
+        "Database"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q4 · Topology Spread Constraints",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "kubernetes pod 503 error",
+    "secondary": [
+      "k8s readiness probe",
+      "kubectl get endpoints",
+      "kubernetes 503 service unavailable",
+      "devops interview questions"
+    ],
+    "title": "Kubernetes Pod 503 Error But Pods Running? #shorts",
+    "description": "Why do you get a kubernetes pod 503 error when pods are in Running status? When pods pass liveness checks but fail k8s readiness probe endpoints, Kubernetes removes them from service routing. Learn how to debug missing endpoints using kubectl get endpoints and fix failing readiness paths. Subscribe for a new DevOps interview question every day.\n\n#shorts #kubernetes #k8s #devopsinterview #devops",
+    "hashtags": [
+      "kubernetes",
+      "k8s"
+    ],
+    "tags": [
+      "kubernetes pod 503 error",
+      "k8s readiness probe",
+      "kubectl get endpoints",
+      "kubernetes 503 service unavailable",
+      "devops interview questions",
+      "how to fix kubernetes 503",
+      "k8s pod running but 503",
+      "kubernetes troubleshooting",
+      "k8s interview prep",
+      "kubernetes readiness probe path",
+      "devops genius zone",
+      "k8s debugging",
+      "devops interview questions and answers",
+      "sre interview questions",
+      "devops"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
