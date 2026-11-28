@@ -24,3 +24,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-28 | K8S · INTERVIEW Q3 — Pods Running But Why 503 Error? | interview | Kubernetes Pod 503 Error But Pods Running? #shorts | https://www.youtube.com/watch?v=GwwAR83VZ74
 - 2026-11-28 | How long you can survive without water / 3 days, thick blood, kidneys, Mihavecz 18 days licking condensation | deep-dive | How Long Can You Survive Without Water? #shorts | https://www.youtube.com/watch?v=jN77v703HEI
 - 2026-11-28 | What if GPS stopped working / atomic clocks, $1B/day outage, relativity 38 microseconds/day, 6 miles/day drift | deep-dive | What If GPS Stopped Working? #shorts | https://www.youtube.com/watch?v=tR27WU0CKao
+- 2026-11-28 | Swallowed by a whale / Cape Cod diver Michael Packard in a humpback's mouth, fist-sized throat, only sperm whales could | deep-dive | What If a Whale Swallowed You? #shorts | https://www.youtube.com/watch?v=fO6MZjfjV-8
