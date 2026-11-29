@@ -28,3 +28,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-28 | What if the Moon disappeared: darker nights, tides 1/3, tilt up to 85 deg, Moon drifts 1.5 in/yr | deep-dive | What If the Moon Disappeared? #shorts | https://www.youtube.com/watch?v=AHXhN4YmHQg
 - 2026-11-29 | K8S · INTERVIEW Q4 — All Pods Died Single Zone Down? | interview | Kubernetes Topology Spread Constraints Fix #shorts | https://www.youtube.com/watch?v=-1sWTsgY4yU
 - 2026-11-29 | Buried in an avalanche / 80 mph, snow sets like concrete, 15 min = 9 in 10 survive, breath ice mask | deep-dive | What If an Avalanche Buried You? #shorts | https://www.youtube.com/watch?v=lv8LsXi_Xog
+- 2026-11-29 | Phone lithium battery fire on a plane / thermal runaway 572F / phone crushed between seats | deep-dive | What If Your Phone Caught Fire on a Plane? #shorts | https://www.youtube.com/watch?v=T1f_49gns6s
