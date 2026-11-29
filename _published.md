@@ -29,3 +29,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-29 | K8S · INTERVIEW Q4 — All Pods Died Single Zone Down? | interview | Kubernetes Topology Spread Constraints Fix #shorts | https://www.youtube.com/watch?v=-1sWTsgY4yU
 - 2026-11-29 | Buried in an avalanche / 80 mph, snow sets like concrete, 15 min = 9 in 10 survive, breath ice mask | deep-dive | What If an Avalanche Buried You? #shorts | https://www.youtube.com/watch?v=lv8LsXi_Xog
 - 2026-11-29 | Phone lithium battery fire on a plane / thermal runaway 572F / phone crushed between seats | deep-dive | What If Your Phone Caught Fire on a Plane? #shorts | https://www.youtube.com/watch?v=T1f_49gns6s
+- 2026-11-29 | Holding in a sneeze / pressure hits the throat, Scotland man tore his windpipe (2023), sneeze blasts 20+ ft | deep-dive | What Happens If You Hold In a Sneeze? #shorts | https://www.youtube.com/watch?v=AjcOdS1IO6Q
