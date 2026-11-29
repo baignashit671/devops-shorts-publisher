@@ -1,2 +1,3 @@
 Kubernetes liveness vs readiness vs startup probes, and what breaks when you mix them up
 Kubernetes pod running but app returns 503 — the readiness probe path
+Kubernetes affinity spread — topologySpreadConstraints for high availability

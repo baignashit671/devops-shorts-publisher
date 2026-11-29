@@ -1,0 +1,162 @@
+{
+  "slug": "q004_k8s_topology_spread_constraints_intervie",
+  "tag": "K8S · INTERVIEW Q4",
+  "title": "All Pods Died",
+  "title_highlight": "Single Zone Down?",
+  "steps": [
+    "Unbalanced",
+    "Topology",
+    "Constraint"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "AWS lost us-east-1a, taking down all replica pods at once. How do kubernetes topology spread constraints fix this?",
+      "label": "Interview question",
+      "text": "US-East-1A node crash wiped out all replicas. How do topology spread constraints prevent single-zone outages?",
+      "highlight": [
+        "topology spread"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Pod Topology",
+        "meta": "ns: production",
+        "chart_label": "AVAILABILITY",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We define topologyKey kubernetes.io/zone, set maxSkew to one, select target pods with labelSelector, and enforce DoNotSchedule for strict placement rules.",
+      "label": "Spread Rules",
+      "label_icon": "layers",
+      "items": [
+        {
+          "icon": "cloud",
+          "tone": "info",
+          "title": "topologyKey",
+          "sub": "kubernetes.io/zone",
+          "cue": "topologyKey"
+        },
+        {
+          "icon": "chart",
+          "tone": "good",
+          "title": "maxSkew",
+          "sub": "Max pod imbalance: 1",
+          "cue": "maxSkew"
+        },
+        {
+          "icon": "eye",
+          "tone": "neutral",
+          "title": "labelSelector",
+          "sub": "Matches workload pods",
+          "cue": "labelSelector"
+        },
+        {
+          "icon": "shield",
+          "tone": "warn",
+          "title": "whenUnsatisfiable",
+          "sub": "DoNotSchedule enforced",
+          "cue": "DoNotSchedule"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Checking cluster nodes shows three availability zones, but kubectl inspect reveals all five application pods landed inside a single zone.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ kubectl get nodes -L topology.kubernetes.io/zone",
+        "  NODE-1   us-east-1a   Ready",
+        "! pod/api-7d9f-x1 zone:us-east-1a (5/5 pods in 1 zone)",
+        "$ kubectl apply -f topology-spread.yaml",
+        "+ deployment.apps/api-service updated (spread across 3 zones)"
+      ],
+      "note": "maxSkew balances pods evenly across all failure domains",
+      "note_highlight": [
+        "maxSkew"
+      ],
+      "cues": [
+        "nodes",
+        "pods"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Using nodeAffinity groups pods poorly. Topology spread constraints actively balance replicas across zones, preventing massive downtime when a single cloud zone goes dark unexpectedly.",
+      "label": "Strong answer",
+      "title": "Multi-Zone High Availability",
+      "highlight": [
+        "Topology"
+      ],
+      "points": [
+        "Set topologyKey to kubernetes.io/zone",
+        "Set maxSkew to 1 to force equal pod distribution",
+        "Use DoNotSchedule to block unbalanced scheduling"
+      ],
+      "cues": [
+        "nodeAffinity",
+        "Topology",
+        "downtime"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "What if a zone runs out of capacity? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "What happens when zone fills up?",
+      "highlight": [
+        "capacity"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q5 · Speed Up 40-Min Pipelines",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "kubernetes topology spread constraints",
+    "secondary": [
+      "k8s high availability",
+      "topology spread constraints",
+      "pod anti affinity",
+      "kubectl topology spread"
+    ],
+    "title": "Kubernetes Topology Spread Constraints Fix #shorts",
+    "description": "How do kubernetes topology spread constraints protect production clusters from zone failures? When an entire availability zone crashes, poorly distributed pods cause total downtime. By configuring k8s high availability rules and topology spread constraints, Kubernetes automatically balances replicas across failure domains. Learn how to replace legacy pod anti affinity with modern scheduling rules. Subscribe for a new DevOps interview question every day.\n\n#shorts #kubernetes #k8s #devopsinterview #devops",
+    "hashtags": [
+      "kubernetes",
+      "k8s"
+    ],
+    "tags": [
+      "kubernetes topology spread constraints",
+      "k8s high availability",
+      "topology spread constraints",
+      "pod anti affinity",
+      "kubectl topology spread",
+      "how to use topology spread constraints",
+      "kubernetes scheduling rules",
+      "k8s multi zone deployment",
+      "kubernetes node affinity",
+      "devops interview questions",
+      "kubernetes interview questions",
+      "k8s cluster architecture",
+      "devops genius zone",
+      "devops interview questions and answers",
+      "sre interview questions"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}

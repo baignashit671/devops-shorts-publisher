@@ -26,3 +26,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-28 | What if GPS stopped working / atomic clocks, $1B/day outage, relativity 38 microseconds/day, 6 miles/day drift | deep-dive | What If GPS Stopped Working? #shorts | https://www.youtube.com/watch?v=tR27WU0CKao
 - 2026-11-28 | Swallowed by a whale / Cape Cod diver Michael Packard in a humpback's mouth, fist-sized throat, only sperm whales could | deep-dive | What If a Whale Swallowed You? #shorts | https://www.youtube.com/watch?v=fO6MZjfjV-8
 - 2026-11-28 | What if the Moon disappeared: darker nights, tides 1/3, tilt up to 85 deg, Moon drifts 1.5 in/yr | deep-dive | What If the Moon Disappeared? #shorts | https://www.youtube.com/watch?v=AHXhN4YmHQg
+- 2026-11-29 | K8S · INTERVIEW Q4 — All Pods Died Single Zone Down? | interview | Kubernetes Topology Spread Constraints Fix #shorts | https://www.youtube.com/watch?v=-1sWTsgY4yU
