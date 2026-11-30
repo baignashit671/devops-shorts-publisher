@@ -42,15 +42,30 @@ def call(method, url, params=None, data=None, headers=None, timeout=60):
             sys.exit(f'Network error: {e}')
 
 
+IG_MAX_HASHTAGS = 5  # Instagram's hard limit since Dec 2025; more makes the API reject the caption
+
+
+def limit_hashtags(text, n=IG_MAX_HASHTAGS):
+    """Keep the first n distinct hashtags, drop the rest (and tidy the spaces they leave)."""
+    seen = []
+    def keep(m):
+        h = m.group(0).lower()
+        if h in seen: return ''
+        if len(seen) >= n: return ''
+        seen.append(h); return m.group(0)
+    text = re.sub(r'#\w+', keep, text)
+    return re.sub(r'[ \t]{2,}', ' ', re.sub(r'[ \t]+\n', '\n', text)).strip()
+
+
 def caption_for(meta):
     if meta.get('instagram_caption'):
-        return meta['instagram_caption'][:2200]
+        return limit_hashtags(meta['instagram_caption'])[:2200]
     tags = []
     for t in meta.get('tags', []):
         h = re.sub(r'[^0-9A-Za-z_]', '', str(t).replace(' ', ''))
         if h and h.lower() not in (x.lower() for x in tags):
             tags.append(h)
-    hashtags = ' '.join('#' + h for h in tags[:15])
+    hashtags = ' '.join('#' + h for h in tags[:IG_MAX_HASHTAGS])
     # Links aren't clickable on IG: drop them, and drop a label left dangling ("More:", "Watch here ->").
     desc = re.sub(r'https?://\S+', '', meta.get('description', ''))
     desc = '\n'.join(re.sub(r'\s*[^.!?\n]{0,30}(:|->|→|–|-)\s*$', '', l.rstrip()) for l in desc.splitlines())
@@ -61,7 +76,7 @@ def caption_for(meta):
     if re.search(r'#\w', desc):  # description already carries hashtags: don't add a second set
         hashtags = ''
     parts = [yt_only(meta['title']).strip(), desc, hashtags]
-    return '\n\n'.join(p for p in parts if p)[:2200]
+    return limit_hashtags('\n\n'.join(p for p in parts if p))[:2200]
 
 
 d = sys.argv[1]
