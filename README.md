@@ -7,7 +7,7 @@ then deletes the publish branch.
 
 - `scripts/align.py` word-timing helper the Claude run uses (Whisper is blocked in its workspace)
 - `scripts/upload_youtube.py` the uploader (refuses to upload if the token belongs to another channel)
-- Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (scopes: youtube.upload + youtube.readonly + youtube.force-ssl; make a new one with `scripts/get_youtube_token.py`). **Update Shorts SEO** workflow: edits title/description/tags of published Shorts from `seo/updates.json` (runs when that file changes, or by hand)
+- Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (scopes: youtube.upload + youtube.readonly + youtube.force-ssl; make a new one with `scripts/get_youtube_token.py`). **Update Shorts SEO** workflow: edits title/description/tags of published Shorts from `seo/updates.json` (runs when that file changes, or by hand). `seo/build_us_seo.py` writes that file (US-audience rules, validated limits) plus `seo/instagram_captions.md` (Reel captions to paste in the app: the Instagram API can't edit published captions). Instagram allows max 5 hashtags: the uploader enforces it
 - Re-run by hand: Actions → Publish Short to YouTube → Run workflow → branch `publish/<name>` (skips if already published)
 - `scripts/upload_instagram.py` posts the same video as an Instagram Reel on @devopsgeniuszone right after the YouTube upload
   (public videos only; skip one with `"instagram": false`, override the caption with `"instagram_caption"`).
