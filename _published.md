@@ -35,3 +35,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-30 | Cracking your knuckles / gas bubble pops in joint fluid, 20 min to recrack, Unger left hand 60 years no arthritis | deep-dive | What Happens When You Crack Your Knuckles? #shorts | https://www.youtube.com/watch?v=ubvtVpDDSMQ
 - 2026-11-30 | Wet phone in rice myth / Apple warns rice bits damage the port, cat litter better, tap-airflow-30 min | deep-dive | Wet Phone in Rice? Apple Says Don't #shorts | https://www.youtube.com/watch?v=p9tCAz8X39E
 - 2026-11-30 | Falling into lava / lava 3x denser so you don't sink, stay on top; 2,100F, sulfur gas, Kilauea | deep-dive | What Happens If You Fall Into Lava? #shorts | https://www.youtube.com/watch?v=ckS4Zzf5hz4
+- 2026-11-30 | Rattlesnake bite / venom, 8,000 US bites 5 deaths, severed head bit Texas man 2018, 26 doses antivenom | deep-dive | What If a Rattlesnake Bites You? #shorts | https://www.youtube.com/watch?v=4d3Hj2PNDtA
