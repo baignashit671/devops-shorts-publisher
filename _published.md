@@ -31,3 +31,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-29 | Phone lithium battery fire on a plane / thermal runaway 572F / phone crushed between seats | deep-dive | What If Your Phone Caught Fire on a Plane? #shorts | https://www.youtube.com/watch?v=T1f_49gns6s
 - 2026-11-29 | Holding in a sneeze / pressure hits the throat, Scotland man tore his windpipe (2023), sneeze blasts 20+ ft | deep-dive | What Happens If You Hold In a Sneeze? #shorts | https://www.youtube.com/watch?v=AjcOdS1IO6Q
 - 2026-11-30 | Crying in space / tears form a ball on the eye, Feustel 2011 soap in eye on spacewalk, foam pad | deep-dive | Can You Cry in Space? Your Tears Won't Fall #shorts | https://www.youtube.com/watch?v=Fye9dN0zNq8
+- 2026-11-30 | CI/CD · INTERVIEW Q5 — Pipeline stuck at 40 Minutes? | interview | How to Speed Up GitHub Actions Pipeline #shorts | https://www.youtube.com/watch?v=z2uPoy91OCY

@@ -1,3 +1,4 @@
 Kubernetes liveness vs readiness vs startup probes, and what breaks when you mix them up
 Kubernetes pod running but app returns 503 — the readiness probe path
 Kubernetes affinity spread — topologySpreadConstraints for high availability
+Jenkins or GitHub Actions pipeline takes 40 minutes — how to speed it up

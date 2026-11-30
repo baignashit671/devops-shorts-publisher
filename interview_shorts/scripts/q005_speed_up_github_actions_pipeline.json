@@ -1,0 +1,162 @@
+{
+  "slug": "q005_speed_up_github_actions_pipeline",
+  "tag": "CI/CD · INTERVIEW Q5",
+  "title": "Pipeline stuck at",
+  "title_highlight": "40 Minutes?",
+  "steps": [
+    "Diagnostic",
+    "Optimization",
+    "Result"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Deployments are blocked and builds take 40 minutes. How do you speed up github actions under pressure?",
+      "label": "Interview question",
+      "text": "Builds take 40 minutes and block prod hotfixes. How to fix it?",
+      "highlight": [
+        "40 minutes"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "CI Speedup",
+        "meta": "runner: ubuntu-latest",
+        "chart_label": "BUILD TIME",
+        "trend": "down"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I target four areas: cache dependencies first, enable Docker buildkit layer caching, parallelize testing across matrix runners, and eliminate redundant build artifacts.",
+      "label": "Optimization Plan",
+      "label_icon": "rocket",
+      "items": [
+        {
+          "icon": "clock",
+          "tone": "good",
+          "title": "Dependency Cache",
+          "sub": "Save package downloads",
+          "cue": "cache"
+        },
+        {
+          "icon": "layers",
+          "tone": "good",
+          "title": "Docker Layer Cache",
+          "sub": "Use type=gha exporter",
+          "cue": "Docker"
+        },
+        {
+          "icon": "branch",
+          "tone": "info",
+          "title": "Matrix Testing",
+          "sub": "Parallel execution",
+          "cue": "matrix"
+        },
+        {
+          "icon": "box",
+          "tone": "neutral",
+          "title": "Artifact Pruning",
+          "sub": "Skip unused outputs",
+          "cue": "artifacts"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We add GitHub Actions cache backends to Docker buildx using type gha so compiled layers persist across pipeline runs automatically.",
+      "window": "bash — runner-pod",
+      "lines": [
+        "$ docker buildx build --cache-from=type=gha --cache-to=type=gha,mode=max .",
+        "  #12 [auth] sharing credentials...",
+        "! layer cache miss: node_modules [14m]",
+        "$ gh cache list --repo devops/api",
+        "+ 2.4 GB cached via type=gha (hit ratio 92%)"
+      ],
+      "note": "Use gha cache export to persist intermediate layers",
+      "note_highlight": [
+        "gha"
+      ],
+      "cues": [
+        "Docker",
+        "gha"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Combining GitHub buildx caching with test sharding drops build time from forty minutes down to four, keeping deployment pipelines blazing fast.",
+      "label": "Strong answer",
+      "title": "Slash CI Build Times",
+      "highlight": [
+        "caching"
+      ],
+      "points": [
+        "Use Docker buildx type=gha for layer reuse",
+        "Shard test suites across matrix runner nodes",
+        "Persist dependency lockfiles via actions/cache"
+      ],
+      "cues": [
+        "caching",
+        "sharding",
+        "pipelines"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Do you prefer Docker inline caching or GitHub Actions native cache? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Inline or Native Cache?",
+      "highlight": [
+        "Native"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q6 · CMD vs ENTRYPOINT in 45s",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "speed up github actions",
+    "secondary": [
+      "github actions caching",
+      "docker buildkit cache",
+      "ci cd pipeline optimization",
+      "github actions matrix"
+    ],
+    "title": "How to Speed Up GitHub Actions Pipeline #shorts",
+    "description": "How do you speed up github actions when builds take forty minutes and block production? Start by enabling Docker buildkit layer caching using the gha exporter and caching dependency lockfiles. Then parallelize unit tests across matrix nodes to cut runtime by ninety percent. Subscribe for a new DevOps interview question every day.\n\n#shorts #githubactions #cicd #devopsinterview #devops",
+    "hashtags": [
+      "githubactions",
+      "cicd"
+    ],
+    "tags": [
+      "speed up github actions",
+      "github actions caching",
+      "docker buildkit cache",
+      "ci cd pipeline optimization",
+      "github actions matrix",
+      "how to speed up github actions build",
+      "slow github actions pipeline fix",
+      "devops interview questions",
+      "github actions performance tutorial",
+      "docker buildx cache gha",
+      "jenkins vs github actions speed",
+      "devops short",
+      "devops interview questions and answers",
+      "sre interview questions",
+      "devops"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
