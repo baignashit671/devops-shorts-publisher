@@ -37,3 +37,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-11-30 | Falling into lava / lava 3x denser so you don't sink, stay on top; 2,100F, sulfur gas, Kilauea | deep-dive | What Happens If You Fall Into Lava? #shorts | https://www.youtube.com/watch?v=ckS4Zzf5hz4
 - 2026-11-30 | Rattlesnake bite / venom, 8,000 US bites 5 deaths, severed head bit Texas man 2018, 26 doses antivenom | deep-dive | What If a Rattlesnake Bites You? #shorts | https://www.youtube.com/watch?v=4d3Hj2PNDtA
 - 2026-12-01 | Hoover Dam breaking / 660 ft thick, 125 years to cool, 582 miles of cooling pipe, still getting stronger | deep-dive | What If Hoover Dam Broke? #shorts | https://www.youtube.com/watch?v=mAhSkj5y0eA
+- 2026-12-01 | Can you burp in space / wet burp: gas, food and acid mix in microgravity; push-off-the-wall trick | deep-dive | Can You Burp in Space? It Comes Up Wet #shorts | https://www.youtube.com/watch?v=hEBh8o_AACs
