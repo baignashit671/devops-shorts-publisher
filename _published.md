@@ -40,3 +40,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-01 | Can you burp in space / wet burp: gas, food and acid mix in microgravity; push-off-the-wall trick | deep-dive | Can You Burp in Space? It Comes Up Wet #shorts | https://www.youtube.com/watch?v=hEBh8o_AACs
 - 2026-12-01 | Swallowing gum / 7-year myth, gum base not digested, passes in days, 1998 boy taffy-like gum ball | deep-dive | What Happens If You Swallow Gum? #shorts | https://www.youtube.com/watch?v=TeNSzH-WP-0
 - 2026-12-01 | DOCKER · INTERVIEW Q6 — Container startup failed CMD vs ENTRYPOINT? | interview | CMD vs ENTRYPOINT: Why Your Container Crashes #shorts | https://www.youtube.com/watch?v=zX9Amqrqoi8
+- 2026-12-01 | Can you outrun a bear / grizzly 35 mph vs Bolt 27.8, racehorse uphill and downhill, don't run | deep-dive | Can You Outrun a Bear? Not Even Close #shorts | https://www.youtube.com/watch?v=AKEo51X3w2s
