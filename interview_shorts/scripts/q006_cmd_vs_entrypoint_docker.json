@@ -1,0 +1,162 @@
+{
+  "slug": "q006_cmd_vs_entrypoint_docker",
+  "tag": "DOCKER · INTERVIEW Q6",
+  "title": "Container startup failed",
+  "title_highlight": "CMD vs ENTRYPOINT?",
+  "steps": [
+    "The Conflict",
+    "The Override",
+    "Best Practice"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Most candidates get this wrong: explain the functional difference between CMD and ENTRYPOINT when your container fails to handle signals correctly.",
+      "label": "Interview question",
+      "text": "Explain CMD vs ENTRYPOINT for signal handling and overrides",
+      "highlight": [
+        "CMD",
+        "ENTRYPOINT"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Container Entry",
+        "meta": "ns: runtime",
+        "chart_label": "SIGNAL LATENCY",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We evaluate CMD as the default argument, ENTRYPOINT as the fixed executable, shell form which breaks signals, and exec form for stability.",
+      "label": "Startup options",
+      "label_icon": "layers",
+      "items": [
+        {
+          "icon": "info",
+          "tone": "neutral",
+          "title": "CMD",
+          "sub": "Default arguments",
+          "cue": "CMD"
+        },
+        {
+          "icon": "terminal",
+          "tone": "info",
+          "title": "ENTRYPOINT",
+          "sub": "Fixed executable",
+          "cue": "ENTRYPOINT"
+        },
+        {
+          "icon": "alert",
+          "tone": "bad",
+          "title": "Shell Form",
+          "sub": "No signal forwarding",
+          "cue": "shell"
+        },
+        {
+          "icon": "check",
+          "tone": "good",
+          "title": "Exec Form",
+          "sub": "JSON syntax required",
+          "cue": "exec"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "If I run this image with an extra argument, CMD is completely ignored while ENTRYPOINT treats that argument as a direct parameter.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ docker run my-app --debug",
+        "  /usr/bin/entrypoint --debug",
+        "! Error: CMD was overridden",
+        "$ docker inspect my-app",
+        "+ Config: [\"/usr/bin/app\"]"
+      ],
+      "note": "Exec form ensures SIGTERM reaches the application",
+      "note_highlight": [
+        "SIGTERM"
+      ],
+      "cues": [
+        "argument"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Use ENTRYPOINT for the binary and CMD for default flags. Always use the JSON array syntax to ensure your app receives SIGTERM from Kubernetes.",
+      "label": "Strong answer",
+      "title": "Define binary with ENTRYPOINT defaults",
+      "highlight": [
+        "SIGTERM"
+      ],
+      "points": [
+        "Use ENTRYPOINT for the main executable",
+        "CMD provides overridable defaults",
+        "Always use JSON exec form syntax"
+      ],
+      "cues": [
+        "binary",
+        "flags",
+        "Kubernetes"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "What happens to the command if you define both ENTRYPOINT and CMD in one Dockerfile? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "What if both are defined?",
+      "highlight": [
+        "both"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q7 · AWS EC2 unreachable over SSH",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "cmd vs entrypoint",
+    "secondary": [
+      "dockerfile best practices",
+      "container signal handling",
+      "kubernetes pod lifecycle",
+      "docker exec form"
+    ],
+    "title": "CMD vs ENTRYPOINT: Why Your Container Crashes #shorts",
+    "description": "Do you know the real difference between CMD vs ENTRYPOINT in a production environment? Using the wrong one can prevent your containers from handling termination signals, leading to zombie processes in Kubernetes. Learn when to use the exec form versus the shell form for better reliability. Subscribe for a new DevOps interview question every day.\n\n#shorts #docker #kubernetes #devopsinterview #devops",
+    "hashtags": [
+      "docker",
+      "kubernetes"
+    ],
+    "tags": [
+      "cmd vs entrypoint",
+      "dockerfile best practices",
+      "container signal handling",
+      "kubernetes pod lifecycle",
+      "docker exec form",
+      "how to fix container signals",
+      "docker tutorial for devops",
+      "kubernetes pod termination",
+      "docker interview questions",
+      "devops interview questions",
+      "docker",
+      "kubernetes",
+      "containers",
+      "devops interview questions and answers",
+      "sre interview questions"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
