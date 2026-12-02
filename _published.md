@@ -42,3 +42,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-01 | DOCKER · INTERVIEW Q6 — Container startup failed CMD vs ENTRYPOINT? | interview | CMD vs ENTRYPOINT: Why Your Container Crashes #shorts | https://www.youtube.com/watch?v=zX9Amqrqoi8
 - 2026-12-01 | Can you outrun a bear / grizzly 35 mph vs Bolt 27.8, racehorse uphill and downhill, don't run | deep-dive | Can You Outrun a Bear? Not Even Close #shorts | https://www.youtube.com/watch?v=AKEo51X3w2s
 - 2026-12-01 | Falling out of a plane / pass out at 35,000 ft, wake up, 120 mph, 3 min; Alan Magee 1943 fell 22,000 ft through a glass station roof | deep-dive | What If You Fell Out of a Plane? #shorts | https://www.youtube.com/watch?v=g9uNkF66dPk
+- 2026-12-02 | Kola Superdeep Borehole, deepest hole in the world | deep-dive | The Deepest Hole in the World Is 9 Inches Wide #shorts | https://www.youtube.com/watch?v=pM36Of0u_mU
