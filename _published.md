@@ -43,3 +43,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-01 | Can you outrun a bear / grizzly 35 mph vs Bolt 27.8, racehorse uphill and downhill, don't run | deep-dive | Can You Outrun a Bear? Not Even Close #shorts | https://www.youtube.com/watch?v=AKEo51X3w2s
 - 2026-12-01 | Falling out of a plane / pass out at 35,000 ft, wake up, 120 mph, 3 min; Alan Magee 1943 fell 22,000 ft through a glass station roof | deep-dive | What If You Fell Out of a Plane? #shorts | https://www.youtube.com/watch?v=g9uNkF66dPk
 - 2026-12-02 | Kola Superdeep Borehole, deepest hole in the world | deep-dive | The Deepest Hole in the World Is 9 Inches Wide #shorts | https://www.youtube.com/watch?v=pM36Of0u_mU
+- 2026-12-02 | Do you get taller in space / spinal discs swell in zero g, up to 2 in (3%), half an inch taller every morning | deep-dive | Do You Get Taller in Space? Yes, 2 Inches #shorts | https://www.youtube.com/watch?v=RJJWb_gU3Fc
