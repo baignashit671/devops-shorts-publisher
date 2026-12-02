@@ -45,3 +45,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-02 | Kola Superdeep Borehole, deepest hole in the world | deep-dive | The Deepest Hole in the World Is 9 Inches Wide #shorts | https://www.youtube.com/watch?v=pM36Of0u_mU
 - 2026-12-02 | Do you get taller in space / spinal discs swell in zero g, up to 2 in (3%), half an inch taller every morning | deep-dive | Do You Get Taller in Space? Yes, 2 Inches #shorts | https://www.youtube.com/watch?v=RJJWb_gU3Fc
 - 2026-12-02 | Alligator bite: 2,980 lb bite force (small car), death roll, but tiny jaw-opening muscles so trappers tape jaws shut | deep-dive | What If an Alligator Bit Your Arm? #shorts | https://www.youtube.com/watch?v=-msUzQhsplc
+- 2026-12-02 | CrowdStrike outage 2024: one file, 21 vs 20 inputs, 8.5M PCs | deep-dive | CrowdStrike Outage: How One File Crashed 8.5M PCs #shorts | https://www.youtube.com/watch?v=FLTQiHoE5u8
