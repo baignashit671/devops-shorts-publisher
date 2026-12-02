@@ -1,13 +1,10 @@
 # Daily "mock interview" DevOps Short (interview_shorts/): topics.txt -> Gemini script -> render -> YouTube + Instagram Reel.
-# Runs on the cron below, by hand (Run workflow), or when interview_shorts/run.txt is edited on main.
+# Daily cron REMOVED 2026-12-02: the channel's Shorts are science-only now (interview Shorts got ~40 views vs
+# ~1,000-20,000 for science). Still runs by hand (Run workflow), or when interview_shorts/run.txt is edited on main.
 # Reuses scripts/upload_youtube.py + scripts/upload_instagram.py and records results/<name>.json + _published.md like publish-short.yml.
 name: DevOps Interview Short
 
 on:
-  schedule:
-    # 01:17 UTC = 8:17 PM ET (EST) / 7:17 PM CT / 5:17 PM PT = 6:47 AM IST. Live ~8:25-8:35 PM ET, the US evening slot
-    # after the 7:15 PM science Short (other DGZ slots: ~9:15 AM science, ~12:45 PM tech, ~4:15 PM science).
-    - cron: "17 1 * * *"
   push:
     branches: [main]
     paths: ["interview_shorts/run.txt"]

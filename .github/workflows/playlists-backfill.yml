@@ -1,0 +1,32 @@
+# One-off (safe to re-run): put every published science Short into its topic playlist
+# (Space / Human Body / Survival / Animals & Nature / Engineering & History). Creates the playlists if missing.
+# Run it once from the Actions tab. Adding is idempotent; if the daily API quota runs out it stops and you re-run tomorrow.
+name: Science playlists backfill
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print which playlist each Short goes to"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Backfill
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python scripts/playlists.py backfill ${{ inputs.dry_run && '--dry-run' || '' }}

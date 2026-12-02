@@ -55,6 +55,12 @@ jobs:
         if: steps.guard.outputs.skip == 'false'
         with: { python-version: "3.12" }
 
+      # US SEO guard: fixes the safe things in metadata.json (#shorts, hashtag line, tags, en-US, category 28,
+      # playlist key) and prints warnings for the rest. Never blocks the upload.
+      - name: SEO check (US audience)
+        if: steps.guard.outputs.skip == 'false'
+        run: python main/scripts/seo_check.py pub && cat pub/metadata.json
+
       - name: Upload to YouTube
         if: steps.guard.outputs.skip == 'false'
         id: yt
@@ -66,6 +72,21 @@ jobs:
         run: |
           pip install -q google-api-python-client google-auth
           python main/scripts/upload_youtube.py pub
+
+      # Science Shorts go into their topic playlist (space / body / survival / nature / engineering). If it fails, the upload is unaffected.
+      - name: Add to topic playlist (science Shorts)
+        if: steps.guard.outputs.skip == 'false' && steps.yt.outcome == 'success'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          URL: ${{ steps.yt.outputs.url }}
+        run: |
+          key=$(python3 -c "import json;print(json.load(open('pub/metadata.json')).get('playlist',''))")
+          priv=$(python3 -c "import json;print(json.load(open('pub/metadata.json')).get('privacy','public'))")
+          if [ -z "$key" ] || [ "$priv" != "public" ]; then echo "no playlist (tech/interview or not public)"; exit 0; fi
+          python main/scripts/playlists.py add "${URL##*v=}" "$key"
 
       # Instagram Reel: public TECH videos only (see the guard step). If it fails, YouTube is unaffected and the result is still recorded.
       - name: Post Reel to Instagram (tech Shorts only)

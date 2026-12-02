@@ -1,6 +1,17 @@
-# DevOps Genius Zone — daily Shorts publisher
+# DevOps Genius Zone — daily Shorts publisher (US audience, science-only Shorts)
 
-A Claude scheduled task makes a faceless Short every evening (faceless-shorts skill, rendered in Claude's cloud)
+**Schedule (US Eastern, science only):** 5 Shorts a day, live ~9:15 AM, 12:15 PM, 3:15 PM, 6:15 PM and 9:15 PM ET
+(Claude scheduled task fires at :43 the hour before). Topics rotate space / human body / survival "what if" /
+animals & nature / engineering & history. The tech Short task and the interview cron are switched off (2026-12-02):
+science gets ~1,000-20,000 views per Short, tech/interview ~40-250.
+
+**SEO on every upload:** `scripts/seo_check.py` runs before the upload and fixes metadata.json for US search
+(title ends in #shorts, one hashtag line with #shorts first and 3-5 tags, ≤15 tags under 480 chars with the main keyword
+first, category 28, en-US) and warns about the rest. After the upload `scripts/playlists.py` puts the Short in its topic
+playlist (created automatically): Space Facts · Human Body Facts · What If? Survival Science · Animals & Nature ·
+Engineering Marvels & History. **Science playlists backfill** workflow (manual) files all older Shorts into them.
+
+A Claude scheduled task makes each faceless Short (faceless-shorts skill, rendered in Claude's cloud)
 and pushes a branch `publish/<name>` here holding `<name>.mp4` + `metadata.json`. The **Publish Short to YouTube** workflow
 uploads it with the YouTube Data API, writes `results/<name>.json` (with the link) and a `_published.md` line on `main`,
 then deletes the publish branch.
