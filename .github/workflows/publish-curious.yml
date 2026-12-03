@@ -1,0 +1,99 @@
+# Publishes a science Short to the CURIOUS UNIVERSE channel (UCn0yhDpf0yy_wtlcQUqtZyw) when the daily Claude run
+# pushes a branch named curious/<name>. Separate from publish-short.yml (DevOps Genius Zone): own token secret,
+# own log (curious/_published.md) and own results folder (curious/results/).
+# The branch is made FROM main and adds video/<anything>.mp4 + video/metadata.json
+#   { "title", "description", "tags": [...], "category_id", "privacy", "topic", "style", "keyword", "hook" }
+# Secrets: YT_CLIENT_ID + YT_CLIENT_SECRET (shared OAuth client) and CU_YT_REFRESH_TOKEN
+# (made with scripts/get_youtube_token.py while signed in as the Curious Universe channel).
+name: Publish Short to Curious Universe
+
+on:
+  push:
+    branches: ["curious/**"]
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "curious/<name> branch to (re)publish"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curious-${{ github.ref_name || inputs.branch }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BRANCH: ${{ inputs.branch || github.ref_name }}
+    steps:
+      - name: Check out main (scripts + log)
+        uses: actions/checkout@v4
+        with: { ref: main, path: main }
+
+      - name: Check out the curious branch (video)
+        uses: actions/checkout@v4
+        with: { ref: "${{ env.BRANCH }}", path: branch }
+
+      - name: Link the video folder
+        run: ln -s branch/video pub
+
+      - name: Name + skip if already published
+        id: guard
+        run: |
+          name="${BRANCH#curious/}"; echo "name=$name" >> "$GITHUB_OUTPUT"
+          if [ -f "main/curious/results/$name.json" ]; then
+            echo "Already published:"; cat "main/curious/results/$name.json"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+          ls -la pub; test -f pub/metadata.json; ls pub/*.mp4
+
+      - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip == 'false'
+        with: { python-version: "3.12" }
+
+      - name: SEO check (US audience)
+        if: steps.guard.outputs.skip == 'false'
+        run: python main/scripts/seo_check.py pub && cat pub/metadata.json
+
+      - name: Upload to YouTube (Curious Universe)
+        if: steps.guard.outputs.skip == 'false'
+        id: yt
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCn0yhDpf0yy_wtlcQUqtZyw
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::error::Secret CU_YT_REFRESH_TOKEN is missing"; exit 1; fi
+          pip install -q google-api-python-client google-auth
+          python main/scripts/upload_youtube.py pub
+
+      - name: Record the result on main
+        if: steps.guard.outputs.skip == 'false'
+        env:
+          NAME: ${{ steps.guard.outputs.name }}
+          URL: ${{ steps.yt.outputs.url }}
+        run: |
+          cd main
+          mkdir -p curious/results
+          python - <<'PY'
+          import json, os, datetime
+          m = json.load(open('../pub/metadata.json'))
+          name, url = os.environ['NAME'], os.environ['URL']
+          d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          res = {'name': name, 'url': url, 'title': m['title'], 'privacy': m.get('privacy', 'public'), 'date': d,
+                 'keyword': m.get('keyword', ''), 'hook': m.get('hook', '')}
+          json.dump(res, open(f'curious/results/{name}.json', 'w'), indent=1)
+          if m.get('privacy', 'public') == 'public':
+              open('curious/_published.md', 'a').write(f"- {d} | {m.get('topic','')} | {m.get('style','')} | {m['title']} | {url}\n")
+          PY
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A curious && git commit -m "curious published: $NAME $URL"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+
+      - name: Delete the curious branch
+        if: always() && steps.guard.outcome == 'success'
+        run: git -C main push origin --delete "$BRANCH" || true
