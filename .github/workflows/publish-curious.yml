@@ -71,6 +71,22 @@ jobs:
           pip install -q google-api-python-client google-auth
           python main/scripts/upload_youtube.py pub
 
+      # Topic playlist (Space / Human Body / What If / Animals & Nature / Engineering & History) on the CURIOUS channel.
+      # playlists.py creates the playlist on this token's channel the first time it is needed. Never blocks the upload.
+      - name: Add to topic playlist
+        if: steps.guard.outputs.skip == 'false' && steps.yt.outcome == 'success'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
+          URL: ${{ steps.yt.outputs.url }}
+        run: |
+          key=$(python3 -c "import json;print(json.load(open('pub/metadata.json')).get('playlist',''))")
+          priv=$(python3 -c "import json;print(json.load(open('pub/metadata.json')).get('privacy','public'))")
+          if [ -z "$key" ] || [ "$priv" != "public" ]; then echo "no playlist (not public)"; exit 0; fi
+          python main/scripts/playlists.py add "${URL##*v=}" "$key"
+
       - name: Record the result on main
         if: steps.guard.outputs.skip == 'false'
         env:
