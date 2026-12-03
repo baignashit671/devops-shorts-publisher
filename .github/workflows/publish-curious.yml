@@ -3,7 +3,7 @@
 # own log (curious/_published.md) and own results folder (curious/results/).
 # The branch is made FROM main and adds video/<anything>.mp4 + video/metadata.json
 #   { "title", "description", "tags": [...], "category_id", "privacy", "topic", "style", "keyword", "hook" }
-# Secrets: YT_CLIENT_ID + YT_CLIENT_SECRET (shared OAuth client) and CU_YT_REFRESH_TOKEN
+# Secrets: CU_YT_CLIENT_SECRET (secret of the "DevOps Genius Zone" desktop client) and CU_YT_REFRESH_TOKEN
 # (made with scripts/get_youtube_token.py while signed in as the Curious Universe channel).
 name: Publish Short to Curious Universe
 
@@ -62,12 +62,12 @@ jobs:
         if: steps.guard.outputs.skip == 'false'
         id: yt
         env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com  # DevOpsBot project, "DevOps Genius Zone" desktop client (the one the Curious token was made with)
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
           EXPECTED_CHANNEL_ID: UCn0yhDpf0yy_wtlcQUqtZyw
         run: |
-          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "::error::Secret CU_YT_REFRESH_TOKEN is missing"; exit 1; fi
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_SECRET" ]; then echo "::error::Secret CU_YT_REFRESH_TOKEN or CU_YT_CLIENT_SECRET is missing"; exit 1; fi
           pip install -q google-api-python-client google-auth
           python main/scripts/upload_youtube.py pub
 

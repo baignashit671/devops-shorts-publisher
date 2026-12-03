@@ -24,11 +24,11 @@ jobs:
         with: { python-version: "3.12" }
       - name: Snapshot
         env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com  # DevOpsBot project, "DevOps Genius Zone" desktop client (the one the Curious token was made with)
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
         run: |
-          if [ -z "$YT_REFRESH_TOKEN" ]; then echo "CU_YT_REFRESH_TOKEN not set yet, skipping"; exit 0; fi
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_SECRET" ]; then echo "::error::CU_YT_REFRESH_TOKEN / CU_YT_CLIENT_SECRET not set"; exit 1; fi
           pip install -q google-api-python-client google-auth
           cd curious && python ../scripts/channel_stats.py
       - name: Commit

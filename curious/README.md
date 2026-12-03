@@ -18,5 +18,5 @@ python scripts/get_youtube_token.py <YT_CLIENT_ID> <YT_CLIENT_SECRET>
 ```
 Sign in with the Google account that owns Curious Universe and pick the **Curious Universe** channel.
 Copy the printed token into a new repo secret **CU_YT_REFRESH_TOKEN** (Settings → Secrets and variables → Actions).
-YT_CLIENT_ID / YT_CLIENT_SECRET are shared with the DevOps pipeline. If Google shows "access blocked / app not verified",
+Client = "DevOps Genius Zone" desktop client in the DevOpsBot project (ID is in the workflows); its secret goes in the repo secret CU_YT_CLIENT_SECRET. Token = CU_YT_REFRESH_TOKEN (made with naushin1804@gmail.com). If Google shows "access blocked / app not verified",
 add that Google account as a Test user in the OAuth consent screen of the same Google Cloud project.
