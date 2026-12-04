@@ -1,9 +1,26 @@
 {
- "updated": "2026-12-03T18:29Z",
+ "updated": "2026-12-04T09:59Z",
  "channel": {
   "viewCount": 0,
-  "subscriberCount": 0,
-  "videoCount": 0
+  "subscriberCount": 3,
+  "videoCount": 1
  },
- "videos": []
+ "videos": [
+  {
+   "id": "ftoJ2njgidM",
+   "url": "https://www.youtube.com/watch?v=ftoJ2njgidM",
+   "title": "What If a Mountain Lion Attacked You? #shorts",
+   "published": "2026-12-03T21:38:34Z",
+   "duration": "PT28S",
+   "category_id": "28",
+   "views": 1201,
+   "likes": 15,
+   "comments": 0,
+   "hours_live": 12.4,
+   "views_per_hour": 97.2,
+   "date": "2026-12-03",
+   "topic": "Mountain lion attack: ambush from behind, 40 ft leap, don't run, look big, fight back; cougars can't roar, they purr",
+   "style": "deep-dive"
+  }
+ ]
 }
