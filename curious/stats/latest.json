@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-04T09:59Z",
+ "updated": "2026-12-05T02:05Z",
  "channel": {
-  "viewCount": 0,
+  "viewCount": 1296,
   "subscriberCount": 3,
-  "videoCount": 1
+  "videoCount": 2
  },
  "videos": [
+  {
+   "id": "jQZab9XzE4k",
+   "url": "https://www.youtube.com/watch?v=jQZab9XzE4k",
+   "title": "Can You Burp in Space? There's a Trick #shorts",
+   "published": "2026-12-04T21:39:03Z",
+   "duration": "PT28S",
+   "category_id": "28",
+   "views": 1298,
+   "likes": 14,
+   "comments": 0,
+   "hours_live": 4.4,
+   "views_per_hour": 292.0,
+   "date": "2026-12-04",
+   "topic": "Burping in space / gas can't rise in zero g so food comes up, Hadfield chunky bubbles, Jim Newman push-off-a-wall trick",
+   "style": "deep-dive"
+  },
   {
    "id": "ftoJ2njgidM",
    "url": "https://www.youtube.com/watch?v=ftoJ2njgidM",
@@ -13,11 +29,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1201,
-   "likes": 15,
+   "views": 2108,
+   "likes": 17,
    "comments": 0,
-   "hours_live": 12.4,
-   "views_per_hour": 97.2,
+   "hours_live": 28.5,
+   "views_per_hour": 74.1,
    "date": "2026-12-03",
    "topic": "Mountain lion attack: ambush from behind, 40 ft leap, don't run, look big, fight back; cougars can't roar, they purr",
    "style": "deep-dive"
