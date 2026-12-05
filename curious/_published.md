@@ -3,3 +3,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 
 - 2026-12-03 | Mountain lion attack: ambush from behind, 40 ft leap, don't run, look big, fight back; cougars can't roar, they purr | deep-dive | What If a Mountain Lion Attacked You? #shorts | https://www.youtube.com/watch?v=ftoJ2njgidM
 - 2026-12-04 | Burping in space / gas can't rise in zero g so food comes up, Hadfield chunky bubbles, Jim Newman push-off-a-wall trick | deep-dive | Can You Burp in Space? There's a Trick #shorts | https://www.youtube.com/watch?v=jQZab9XzE4k
+- 2026-12-05 | Hoover Dam concrete cooling: 125 years if poured at once, built in blocks with 582 miles of pipe and an ice plant | deep-dive | Hoover Dam Concrete Needed 125 Years to Cool #shorts | https://www.youtube.com/watch?v=ADB_CuWmBEk
