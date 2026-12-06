@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-05T02:05Z",
+ "updated": "2026-12-06T01:15Z",
  "channel": {
-  "viewCount": 1296,
-  "subscriberCount": 3,
-  "videoCount": 2
+  "viewCount": 4050,
+  "subscriberCount": 4,
+  "videoCount": 3
  },
  "videos": [
+  {
+   "id": "ADB_CuWmBEk",
+   "url": "https://www.youtube.com/watch?v=ADB_CuWmBEk",
+   "title": "Hoover Dam Concrete Needed 125 Years to Cool #shorts",
+   "published": "2026-12-05T21:31:49Z",
+   "duration": "PT30S",
+   "category_id": "28",
+   "views": 790,
+   "likes": 20,
+   "comments": 0,
+   "hours_live": 3.7,
+   "views_per_hour": 211.5,
+   "date": "2026-12-05",
+   "topic": "Hoover Dam concrete cooling: 125 years if poured at once, built in blocks with 582 miles of pipe and an ice plant",
+   "style": "deep-dive"
+  },
   {
    "id": "jQZab9XzE4k",
    "url": "https://www.youtube.com/watch?v=jQZab9XzE4k",
@@ -13,11 +29,11 @@
    "published": "2026-12-04T21:39:03Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1298,
-   "likes": 14,
+   "views": 1356,
+   "likes": 15,
    "comments": 0,
-   "hours_live": 4.4,
-   "views_per_hour": 292.0,
+   "hours_live": 27.6,
+   "views_per_hour": 49.1,
    "date": "2026-12-04",
    "topic": "Burping in space / gas can't rise in zero g so food comes up, Hadfield chunky bubbles, Jim Newman push-off-a-wall trick",
    "style": "deep-dive"
@@ -29,11 +45,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 2108,
-   "likes": 17,
+   "views": 3038,
+   "likes": 21,
    "comments": 0,
-   "hours_live": 28.5,
-   "views_per_hour": 74.1,
+   "hours_live": 51.6,
+   "views_per_hour": 58.9,
    "date": "2026-12-03",
    "topic": "Mountain lion attack: ambush from behind, 40 ft leap, don't run, look big, fight back; cougars can't roar, they purr",
    "style": "deep-dive"
