@@ -5,3 +5,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-04 | Burping in space / gas can't rise in zero g so food comes up, Hadfield chunky bubbles, Jim Newman push-off-a-wall trick | deep-dive | Can You Burp in Space? There's a Trick #shorts | https://www.youtube.com/watch?v=jQZab9XzE4k
 - 2026-12-05 | Hoover Dam concrete cooling: 125 years if poured at once, built in blocks with 582 miles of pipe and an ice plant | deep-dive | Hoover Dam Concrete Needed 125 Years to Cool #shorts | https://www.youtube.com/watch?v=ADB_CuWmBEk
 - 2026-12-06 | Licking a frozen pole / tongue sticks, A Christmas Story suction tube | deep-dive | What If You Licked a Frozen Pole? #shorts | https://www.youtube.com/watch?v=YT3XhYSKK2Q
+- 2026-12-07 | Falling into Jupiter / Galileo probe | deep-dive | What If You Fell Into Jupiter? NASA Tried It #shorts | https://www.youtube.com/watch?v=IhXQjJehPpI
