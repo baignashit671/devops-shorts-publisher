@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-06T01:15Z",
+ "updated": "2026-12-07T01:29Z",
  "channel": {
-  "viewCount": 4050,
-  "subscriberCount": 4,
-  "videoCount": 3
+  "viewCount": 5626,
+  "subscriberCount": 6,
+  "videoCount": 4
  },
  "videos": [
+  {
+   "id": "YT3XhYSKK2Q",
+   "url": "https://www.youtube.com/watch?v=YT3XhYSKK2Q",
+   "title": "What If You Licked a Frozen Pole? #shorts",
+   "published": "2026-12-06T21:35:18Z",
+   "duration": "PT26S",
+   "category_id": "28",
+   "views": 842,
+   "likes": 10,
+   "comments": 0,
+   "hours_live": 3.9,
+   "views_per_hour": 215.5,
+   "date": "2026-12-06",
+   "topic": "Licking a frozen pole / tongue sticks, A Christmas Story suction tube",
+   "style": "deep-dive"
+  },
   {
    "id": "ADB_CuWmBEk",
    "url": "https://www.youtube.com/watch?v=ADB_CuWmBEk",
@@ -13,11 +29,11 @@
    "published": "2026-12-05T21:31:49Z",
    "duration": "PT30S",
    "category_id": "28",
-   "views": 790,
-   "likes": 20,
+   "views": 1138,
+   "likes": 24,
    "comments": 0,
-   "hours_live": 3.7,
-   "views_per_hour": 211.5,
+   "hours_live": 28.0,
+   "views_per_hour": 40.7,
    "date": "2026-12-05",
    "topic": "Hoover Dam concrete cooling: 125 years if poured at once, built in blocks with 582 miles of pipe and an ice plant",
    "style": "deep-dive"
@@ -29,11 +45,11 @@
    "published": "2026-12-04T21:39:03Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 1356,
+   "views": 1369,
    "likes": 15,
    "comments": 0,
-   "hours_live": 27.6,
-   "views_per_hour": 49.1,
+   "hours_live": 51.8,
+   "views_per_hour": 26.4,
    "date": "2026-12-04",
    "topic": "Burping in space / gas can't rise in zero g so food comes up, Hadfield chunky bubbles, Jim Newman push-off-a-wall trick",
    "style": "deep-dive"
@@ -45,11 +61,11 @@
    "published": "2026-12-03T21:38:34Z",
    "duration": "PT28S",
    "category_id": "28",
-   "views": 3038,
-   "likes": 21,
+   "views": 3301,
+   "likes": 22,
    "comments": 0,
-   "hours_live": 51.6,
-   "views_per_hour": 58.9,
+   "hours_live": 75.9,
+   "views_per_hour": 43.5,
    "date": "2026-12-03",
    "topic": "Mountain lion attack: ambush from behind, 40 ft leap, don't run, look big, fight back; cougars can't roar, they purr",
    "style": "deep-dive"
