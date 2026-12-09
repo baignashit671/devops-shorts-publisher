@@ -80,3 +80,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-08 | Falling into a Yellowstone hot spring | deep-dive | Yellowstone Hot Spring: What If You Fell In? #shorts | https://www.youtube.com/watch?v=kevHZBGfeFg
 - 2026-12-09 | Eyes in space / SANS: fluid shift flattens eyeballs, John Phillips 20/20 to 20/100, 7 in 10 ISS astronauts | deep-dive | What Happens to Your Eyes in Space? #shorts | https://www.youtube.com/watch?v=9t9zcU9DqCI
 - 2026-12-09 | Killer bee attack: run, cover face, never jump in water | deep-dive | What If Killer Bees Chased You? #shorts | https://www.youtube.com/watch?v=owPWX-snP6I
+- 2026-12-09 | why school buses are yellow (Frank Cyr 1939, 50 shades, red/green cones, peripheral vision) | deep-dive | Why Are School Buses Yellow? It's Your Eyes #shorts | https://www.youtube.com/watch?v=z7S4q-CuL84
