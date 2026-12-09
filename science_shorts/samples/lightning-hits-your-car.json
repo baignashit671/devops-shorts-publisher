@@ -1,0 +1,19 @@
+{
+ "topic": "What happens if lightning strikes your car?",
+ "category": "survival",
+ "slug": "sample-lightning-hits-your-car",
+ "theme": "ember",
+ "scenes": [
+  {"type":"hook","line":"What happens if lightning strikes your car while you're driving?","key":"lightning","emoji":"🚗","text":"Lightning hits your car?"},
+  {"type":"stat","line":"A single bolt carries about three hundred million volts.","key":"volts","emoji":"⚡","value":"300","unit":"MILLION VOLTS","label":"one lightning bolt","cue":"million"},
+  {"type":"myth","line":"Most people think the rubber tires save you. That's a myth.","key":"myth","myth":"Rubber tires protect you","fact":"The metal body does"},
+  {"type":"zoom","line":"Well, the metal shell works like a cage around you,","key":"cage","emoji":"🚗","inner":"⚡","label":"current stays outside"},
+  {"type":"journey","line":"so the current races across the outside and jumps into the ground.","key":"ground","from":"⚡","to":"🌎","label":"into the ground"},
+  {"type":"steps","line":"So pull over, keep your hands in your lap, and don't touch the doors.","key":"hands","items":[{"emoji":"🛑","text":"Pull over"},{"emoji":"🙌","text":"Hands in lap"},{"emoji":"🚪","text":"Don't touch metal"}],"cues":["pull","hands","touch"]},
+  {"type":"compare","line":"The bolt heats the air to fifty thousand degrees, hotter than the Sun's surface.","key":"hotter","a":{"emoji":"☀️","label":"Sun surface","value":10000},"b":{"emoji":"⚡","label":"Lightning","value":50000},"unit":"°F"},
+  {"type":"reveal","line":"But the craziest part? A convertible gives you almost no protection at all.","key":"convertible","emoji":"🏎️","text":"Convertibles don't protect you"},
+  {"type":"cta","line":"So next storm, would you stay in the car, or run for it?","key":"storm","emoji":"🤔","text":"Would you stay inside?"}
+ ],
+ "sources": ["NOAA National Weather Service lightning safety", "NWS: Lightning and vehicles"],
+ "youtube": {"keyword":"lightning strikes car","title":"What If Lightning Strikes Your Car? #shorts","description":"test","tags":["lightning strikes car"]}
+}

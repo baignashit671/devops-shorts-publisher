@@ -1,6 +1,6 @@
 # DevOps Genius Zone — daily Shorts publisher (US audience, science-only Shorts)
 
-**Schedule (US Eastern, science only):** 5 Shorts a day, live ~9:15 AM, 12:15 PM, 3:15 PM, 6:15 PM and 9:15 PM ET
+**Schedule (US Eastern, science only):** 5 Claude-made Shorts a day + up to 10 GitHub-made ones (`science_shorts/`, see its README; ramp 3 → 7 → 10 a day from 10 Dec 2026). The 5 Claude-made Shorts, live ~9:15 AM, 12:15 PM, 3:15 PM, 6:15 PM and 9:15 PM ET
 (Claude scheduled task fires at :43 the hour before). Topics rotate space / human body / survival "what if" /
 animals & nature / engineering & history. The tech Short task and the interview cron are switched off (2026-12-02):
 science gets ~1,000-20,000 views per Short, tech/interview ~40-250.

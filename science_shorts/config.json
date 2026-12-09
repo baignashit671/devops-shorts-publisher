@@ -1,0 +1,7 @@
+{
+ "_help": "How many of the 10 GitHub-made science Shorts run per day. 'ramp' = [days since start, slots allowed]; slots run in rank order (1 = best US time). The 5 Claude-made Shorts are separate. Set paused=true to stop all scheduled runs.",
+ "start": "2026-12-10",
+ "ramp": [[0, 3], [7, 7], [14, 10]],
+ "paused": false,
+ "privacy": "public"
+}

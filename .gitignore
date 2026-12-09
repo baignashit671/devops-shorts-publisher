@@ -1,1 +1,6 @@
 __pycache__/
+science_shorts/models/
+science_shorts/assets/
+science_shorts/fluent_local
+out/
+pub/
