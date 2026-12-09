@@ -1,0 +1,209 @@
+# GitHub-made science Shorts for CURIOUS UNIVERSE (UCn0yhDpf0yy_wtlcQUqtZyw), same pipeline as science-shorts.yml
+# (science_shorts/generate.py --channel curious + render.py), own token, own log (curious/), own ramp (curious/config.json).
+# The 1 Claude-made Short a day (publish-curious.yml, ~4:13 PM ET) keeps running. Topics never repeat across either channel.
+# Slots (UTC) in rank order; ET = UTC-5 in winter.
+name: Curious Universe Shorts (GitHub-made)
+
+on:
+  schedule:
+    - cron: "5 0 * * *"     # rank 1 ~7:30 PM ET
+    - cron: "40 16 * * *"   # rank 2 ~12:05 PM ET
+    - cron: "20 2 * * *"    # rank 3 ~9:45 PM ET
+    - cron: "55 13 * * *"   # rank 4 ~9:20 AM ET
+  workflow_dispatch:
+    inputs:
+      category:
+        description: "space | body | survival | nature | engineering | auto"
+        default: "auto"
+      topic:
+        description: "Optional exact topic (empty = Gemini picks a fresh one)"
+        default: ""
+      privacy:
+        description: "public | unlisted | private"
+        default: "private"
+      upload:
+        description: "Upload to YouTube? (false = render only, video kept as an artifact)"
+        default: "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curious-short-${{ github.event.schedule || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gate (slot rank + ramp)
+        id: gate
+        env:
+          SCHED: ${{ github.event.schedule }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          ranks = ["5 0 * * *", "40 16 * * *", "20 2 * * *", "55 13 * * *"]
+          cfg = json.load(open("curious/config.json"))
+          out = open(os.environ["GITHUB_OUTPUT"], "a")
+          today = datetime.datetime.utcnow().date()
+          cats = ["space", "body", "survival", "nature", "engineering"]
+          if os.environ["EVENT"] != "schedule":
+              out.write("run=true\nrank=0\ncategory=auto\nprivacy=private\n"); raise SystemExit
+          rank = ranks.index(os.environ["SCHED"]) + 1
+          days = (today - datetime.date.fromisoformat(cfg["start"])).days
+          allowed = 0
+          for d, n in cfg["ramp"]:
+              if days >= d: allowed = n
+          run = (not cfg.get("paused")) and days >= 0 and rank <= allowed
+          cat = cats[(rank + 2 + today.toordinal()) % 5]
+          print(f"rank {rank}, day {days}, allowed {allowed} -> run={run}, category={cat}")
+          out.write(f"run={'true' if run else 'false'}\nrank={rank}\ncategory={cat}\nprivacy={cfg.get('privacy','public')}\n")
+          PY
+
+      - name: Settings
+        if: steps.gate.outputs.run == 'true'
+        id: cfg
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "category=${{ inputs.category }}" >> "$GITHUB_OUTPUT"
+            echo "privacy=${{ inputs.privacy }}"   >> "$GITHUB_OUTPUT"
+            echo "upload=${{ inputs.upload }}"     >> "$GITHUB_OUTPUT"
+          else
+            echo "category=${{ steps.gate.outputs.category }}" >> "$GITHUB_OUTPUT"
+            echo "privacy=${{ steps.gate.outputs.privacy }}"   >> "$GITHUB_OUTPUT"
+            echo "upload=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with: { python-version: "3.12" }
+
+      - name: System deps (ffmpeg + fonts)
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter fonts-noto-color-emoji fonts-dejavu-core >/dev/null
+          fc-cache -f >/dev/null
+
+      - name: Python deps + Chromium
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          pip install -q -r science_shorts/requirements.txt
+          python -m playwright install --with-deps chromium >/dev/null
+
+      - name: Cache voice model + 3D emoji
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            science_shorts/models
+            science_shorts/assets/fluent
+          key: science-assets-kokoro1.0-fluent3d-1.1.0
+
+      - name: Download voice model + 3D emoji (first run only)
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          mkdir -p science_shorts/models science_shorts/assets
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f science_shorts/models/kokoro-v1.0.onnx ] || curl -sSL -o science_shorts/models/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -f science_shorts/models/voices-v1.0.bin ]  || curl -sSL -o science_shorts/models/voices-v1.0.bin  $base/voices-v1.0.bin
+          if [ ! -d science_shorts/assets/fluent ]; then
+            # Microsoft Fluent Emoji 3D (MIT licence), packaged on npm
+            cd /tmp && npm pack @lobehub/fluent-emoji-3d@1.1.0 -q && mkdir -p f3d && tar xzf lobehub-fluent-emoji-3d-1.1.0.tgz -C f3d
+            mv f3d/package/assets "$GITHUB_WORKSPACE/science_shorts/assets/fluent"
+          fi
+          ls science_shorts/assets/fluent | wc -l
+
+      - name: Write the script (Gemini + fact-check + SEO)
+        if: steps.gate.outputs.run == 'true'
+        id: gen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TOPIC: ${{ inputs.topic }}
+          CATEGORY: ${{ steps.cfg.outputs.category }}
+          SLOT: ${{ steps.gate.outputs.rank }}-${{ github.run_id }}
+        run: |
+          p=$(python science_shorts/generate.py --channel curious --category "$CATEGORY" --topic "$TOPIC" --slot "CU$SLOT" | tail -1)
+          p=${p#"$PWD/"}; test -f "$p"
+          echo "path=$p" >> "$GITHUB_OUTPUT"
+          echo "name=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['slug'])" "$p")" >> "$GITHUB_OUTPUT"
+          python -c "import json,sys;d=json.load(open(sys.argv[1]));print(d['youtube']['title']);print(d.get('factcheck',''));[print('-',s['type'],'|',s['line']) for s in d['scenes']]" "$p"
+
+      - name: Render
+        if: steps.gate.outputs.run == 'true'
+        run: python science_shorts/render.py "${{ steps.gen.outputs.path }}" -o out --tts kokoro
+
+      - name: Package for the uploader (pub/ = mp4 + metadata.json)
+        if: steps.gate.outputs.run == 'true'
+        env:
+          NAME: ${{ steps.gen.outputs.name }}
+          SCRIPT: ${{ steps.gen.outputs.path }}
+          PRIVACY: ${{ steps.cfg.outputs.privacy }}
+        run: |
+          mkdir -p pub && cp "out/$NAME.mp4" pub/
+          python - <<'PY'
+          import json, os
+          s = json.load(open(os.environ['SCRIPT'])); yt = s['youtube']
+          json.dump({'title': yt['title'], 'description': yt['description'], 'tags': yt['tags'], 'keyword': yt.get('keyword', ''),
+                     'category_id': '28', 'privacy': os.environ['PRIVACY'], 'style': 'gh-template', 'language': 'en-US',
+                     'playlist': s.get('category', ''), 'topic': s.get('topic', '')},
+                    open('pub/metadata.json', 'w'), indent=1, ensure_ascii=False)
+          PY
+          python scripts/seo_check.py pub && cat pub/metadata.json
+
+      - uses: actions/upload-artifact@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          name: ${{ steps.gen.outputs.name }}
+          path: |
+            out/*.mp4
+            out/*.jpg
+            pub/metadata.json
+          retention-days: 7
+
+      - name: Upload to YouTube
+        if: steps.gate.outputs.run == 'true' && steps.cfg.outputs.upload == 'true'
+        id: yt
+        env:
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCn0yhDpf0yy_wtlcQUqtZyw
+        run: python scripts/upload_youtube.py pub
+
+      - name: Add to topic playlist
+        if: steps.yt.outcome == 'success' && steps.cfg.outputs.privacy == 'public'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
+          URL: ${{ steps.yt.outputs.url }}
+        run: |
+          key=$(python3 -c "import json;print(json.load(open('pub/metadata.json')).get('playlist',''))")
+          [ -n "$key" ] && python scripts/playlists.py add "${URL##*v=}" "$key"
+
+      - name: Record the result on main
+        if: steps.yt.outcome == 'success'
+        env:
+          NAME: ${{ steps.gen.outputs.name }}
+          URL: ${{ steps.yt.outputs.url }}
+        run: |
+          python - <<'PY'
+          import json, os, datetime
+          m = json.load(open('pub/metadata.json')); name, url = os.environ['NAME'], os.environ['URL']
+          d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          json.dump({'name': name, 'url': url, 'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'gh-template'},
+                    open(f'curious/results/{name}.json', 'w'), indent=1)
+          if m['privacy'] == 'public':
+              open('curious/_published.md', 'a').write(f"- {d} | {m['topic']} | gh-template | {m['title']} | {url}\n")
+          PY
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git add curious/results curious/_published.md curious/scripts
+          git commit -m "curious published (gh): $NAME $URL"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((RANDOM % 10 + 5)); done

@@ -19,6 +19,11 @@ ROOT = HERE.parent
 API = "https://generativelanguage.googleapis.com/v1beta"
 PREFERRED = [m for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()]
 CATS = ["space", "body", "survival", "nature", "engineering"]
+CHANNELS = {
+    "htr": {"name": "How Things Run", "dir": ROOT, "scripts": HERE / "scripts", "other": ROOT / "curious"},
+    "curious": {"name": "Curious Universe", "dir": ROOT / "curious", "scripts": ROOT / "curious" / "scripts", "other": ROOT},
+}
+CH = CHANNELS["htr"]
 TYPES = ["hook", "stat", "compare", "zoom", "steps", "myth", "meter", "journey", "reveal", "cta"]
 
 CAT_BRIEF = {
@@ -77,18 +82,9 @@ def ask_gemini(prompt: str, temperature=0.9) -> dict:
 # ---------------------------------------------------------------- what the channel already did
 def published_titles():
     seen = []
-    for p in glob.glob(str(ROOT / "results" / "*.json")):
-        try:
-            seen.append(json.load(open(p))["title"].replace(" #shorts", ""))
-        except Exception:
-            pass
-    pub = ROOT / "_published.md"
-    if pub.exists():
-        for line in pub.read_text(encoding="utf-8").splitlines():
-            parts = [x.strip() for x in line.split("|")]
-            if len(parts) >= 4:
-                seen.append(parts[1][:80]); seen.append(parts[3].replace(" #shorts", ""))
-    for p in glob.glob(str(HERE / "scripts" / "*.json")):  # scripts written but maybe not uploaded yet
+    for base in (CH["dir"], CH["other"]):
+        seen += _titles(base)
+    for p in glob.glob(str(CH["scripts"] / "*.json")):  # scripts written but maybe not uploaded yet
         try:
             seen.append(json.load(open(p))["youtube"]["title"].replace(" #shorts", ""))
         except Exception:
@@ -100,9 +96,25 @@ def published_titles():
     return out
 
 
+def _titles(base):
+    seen = []
+    for p in glob.glob(str(base / "results" / "*.json")):
+        try:
+            seen.append(json.load(open(p))["title"].replace(" #shorts", ""))
+        except Exception:
+            pass
+    pub = base / "_published.md"
+    if pub.exists():
+        for line in pub.read_text(encoding="utf-8").splitlines():
+            parts = [x.strip() for x in line.split("|")]
+            if len(parts) >= 4:
+                seen.append(parts[1][:80]); seen.append(parts[3].replace(" #shorts", ""))
+    return seen
+
+
 def top_performers(n=10):
     try:
-        v = json.load(open(ROOT / "stats" / "latest.json"))["videos"]
+        v = json.load(open(CH["dir"] / "stats" / "latest.json"))["videos"]
     except Exception:
         return []
     v = [x for x in v if x.get("style") != "interview" and x.get("hours_live", 0) >= 24]
@@ -136,7 +148,7 @@ Return ONLY JSON (no markdown) with this shape:
  "youtube": {
    "keyword": "<main search phrase, 2-6 words, exactly how a US viewer would type it>",
    "title": "<MAX 55 chars, Title Case, curiosity hook phrased as the question people search ('What If...', 'What Happens If...', 'Can You...', 'Why...'), may add a 2-4 word teaser after it like the top performers; no emoji, no hashtags>",
-   "description": "<70-120 words, no hashtags. Line 1 = the title question containing the keyword. Then 2-3 plain sentences with the answer and the surprising fact, using 2-3 related search phrases naturally. Then 'Sources: <short source names>'. Last line: 'Subscribe to How Things Run for a new science Short every day.'>",
+   "description": "<70-120 words, no hashtags. Line 1 = the title question containing the keyword. Then 2-3 plain sentences with the answer and the surprising fact, using 2-3 related search phrases naturally. Then 'Sources: <short source names>'. Last line: 'Subscribe to CHANNEL for a new science Short every day.'>",
    "hashtags": ["<3 specific topic hashtags without #, lowercase, e.g. space, astronaut, nasa>"],
    "tags": ["<12-15 tags: the keyword exactly, 4-5 long-tail US search phrases, related topic words, 'science shorts', 'what if'>"]
  }
@@ -155,7 +167,7 @@ RULES
 
 def build_prompt(cat, topic, avoid, tops, seed):
     today = datetime.date.today().strftime("%B %d, %Y")
-    p = (f"You write viral 30-40 second YouTube Shorts for 'How Things Run', a science channel for a US audience (adults 18-44). "
+    p = (f"You write viral 30-40 second YouTube Shorts for '{CH["name"]}', a science channel for a US audience (adults 18-44). "
          f"Today is {today}. Goal: maximum swipe-stop, retention to the end, rewatches (loop), comments and shares.\n")
     if topic:
         p += f"Topic (given): {topic}\n"
@@ -218,15 +230,15 @@ def seo(d, cat):
     if len(title) > 58:
         title = title[:58].rsplit(" ", 1)[0].rstrip(" ,:-")
     yt["title"] = title + " #shorts"
-    desc = EMOJI_RX.sub("", yt.get("description", "")).strip()
+    desc = EMOJI_RX.sub("", yt.get("description", "")).strip().replace("CHANNEL", CH["name"])
     desc = re.sub(r"(?m)^\s*#.*$", "", desc).strip()
     if "subscribe" not in desc.lower():
-        desc += "\n\nSubscribe to How Things Run for a new science Short every day."
+        desc += f"\n\nSubscribe to {CH['name']} for a new science Short every day."
     hs = ["shorts"] + [re.sub(r"[^a-z0-9]", "", h.lower()) for h in yt.get("hashtags", [])][:3] + ["science"]
     seen = []
     [seen.append(h) for h in hs if h and h not in seen]
     yt["description"] = desc + "\n\n" + " ".join("#" + h for h in seen[:5])
-    base = ["science shorts", "what if", "science facts", "how things run"]
+    base = ["science shorts", "what if", "science facts", CH["name"].lower()]
     out, total = [], 0
     for t in [yt.get("keyword", "")] + yt.get("tags", []) + base:
         t = re.sub(r"[<>#]", "", EMOJI_RX.sub("", str(t))).strip().lower()
@@ -247,8 +259,11 @@ def main():
     ap.add_argument("--category", default="auto")
     ap.add_argument("--topic", default="")
     ap.add_argument("--slot", default="")
+    ap.add_argument("--channel", choices=list(CHANNELS), default="htr")
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
+    global CH
+    CH = CHANNELS[a.channel]
     today = datetime.datetime.utcnow()
     cat = a.category if a.category in CATS else CATS[(today.timetuple().tm_yday * 7 + int(hashlib.md5(a.slot.encode()).hexdigest(), 16)) % 5]
     avoid, tops = published_titles(), top_performers()
@@ -279,13 +294,13 @@ def main():
     seo(d, cat)
     slug = re.sub(r"[^a-z0-9-]+", "-", d.get("slug", "science-short").lower()).strip("-")[:50]
     d["slug"] = f"{today:%Y-%m-%d}-{slug}"
-    d["handle"] = "@HowThingsRun"
+    d["brand"] = CH["name"].upper()
     if a.dry:
         print(json.dumps(d, indent=1, ensure_ascii=False)); return
-    out = HERE / "scripts" / f"{d['slug']}.json"
+    out = CH["scripts"] / f"{d['slug']}.json"
     out.parent.mkdir(exist_ok=True)
-    if out.exists() or (ROOT / "results" / f"{d['slug']}.json").exists():
-        d["slug"] += "-" + seed[:4]; out = HERE / "scripts" / f"{d['slug']}.json"
+    if out.exists() or (CH["dir"] / "results" / f"{d['slug']}.json").exists():
+        d["slug"] += "-" + seed[:4]; out = CH["scripts"] / f"{d['slug']}.json"
     out.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
     print(out)
 

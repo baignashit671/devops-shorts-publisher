@@ -268,7 +268,7 @@ function captions(t) {
 function hud(t) {
   ctx.fillStyle = 'rgba(255,255,255,.14)'; rr(60, 96, W - 120, 10, 5); ctx.fill();
   ctx.fillStyle = T.a; rr(60, 96, (W - 120) * clamp(t / D.duration), 10, 5); ctx.fill();
-  text('HOW THINGS RUN', 60, 168, 34, 'rgba(255,255,255,.85)', { weight: 900, align: 'left', ls: 4 });
+  text(D.brand || 'HOW THINGS RUN', 60, 168, 34, 'rgba(255,255,255,.85)', { weight: 900, align: 'left', ls: 4 });
   const cat = { space: 'SPACE', body: 'HUMAN BODY', survival: 'SURVIVAL', nature: 'NATURE', engineering: 'ENGINEERING' }[D.category] || 'SCIENCE';
   ctx.save(); ctx.font = `900 30px ${FONT}`; const w = ctx.measureText(cat).width + 44; ctx.restore();
   pill(cat, W - 60 - w / 2, 168, T.a, '#071016', 30);

@@ -1,0 +1,7 @@
+{
+ "_help": "GitHub-made science Shorts for Curious Universe (the 1 Claude-made Short a day is separate). 'ramp' = [days since start, slots allowed], max 4 slots. paused=true stops the scheduled runs.",
+ "start": "2026-12-10",
+ "ramp": [[0, 2], [7, 3], [14, 4]],
+ "paused": false,
+ "privacy": "public"
+}

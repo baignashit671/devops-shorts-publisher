@@ -4,6 +4,11 @@ Channel: Curious Universe (@CuriousUniverse786), ID `UCn0yhDpf0yy_wtlcQUqtZyw`, 
 Same 3D faceless-shorts style and craft kit (`../kit/`) as the DevOps Genius Zone science Shorts, but a separate channel,
 separate token, separate log.
 
+## GitHub-made Shorts (extra, up to 4 a day)
+`.github/workflows/curious-science-shorts.yml` makes extra Shorts with the same no-Claude pipeline as How Things Run
+(`science_shorts/`, `--channel curious`). Ramp in `curious/config.json`: 2 a day from 10 Dec 2026, 3 from 17 Dec, 4 from 24 Dec
+(+ the 1 Claude Short = 3 → 4 → 5 a day). Topics are never repeated across the two channels.
+
 ## Flow
 1. A Claude scheduled task (daily, 4:13 PM US Eastern) makes one science Short and pushes a branch `curious/<YYYY-MM-DD>-<slug>`
    from main with `video/<slug>.mp4` + `video/metadata.json`.
