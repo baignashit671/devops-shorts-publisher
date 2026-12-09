@@ -291,8 +291,8 @@ window.seek = (t) => {
   ctx.globalAlpha = i ? clamp(0.25 + enter) : 1;
   (S[sc.type] || S.hook)(sc, lt, d, cue);
   ctx.restore();
-  if (i && lt < 0.18) { ctx.fillStyle = `rgba(255,255,255,${0.16 * (1 - lt / 0.18)})`; ctx.fillRect(0, 0, W, H); }  // whip flash
-  if (sc.type === 'reveal' && lt < 0.3) { ctx.fillStyle = `rgba(255,255,255,${0.32 * (1 - lt / 0.3)})`; ctx.fillRect(0, 0, W, H); }
+  if (i && lt < 0.18 && sc.type !== "reveal") { ctx.fillStyle = `rgba(255,255,255,${0.16 * (1 - lt / 0.18)})`; ctx.fillRect(0, 0, W, H); }  // whip flash
+  if (sc.type === 'reveal' && lt < 0.3) { ctx.fillStyle = `rgba(255,255,255,${0.2 * (1 - lt / 0.3)})`; ctx.fillRect(0, 0, W, H); }
   vignette(); hud(t); captions(t);
 };
 document.fonts.ready.then(loadImgs).then(() => { window.seek(0); window.READY = true; });
