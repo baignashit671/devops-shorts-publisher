@@ -1,0 +1,126 @@
+{
+ "topic": "What happens to an astronaut's feet in space?",
+ "category": "space",
+ "slug": "2026-12-09-what-happens-to-your-feet-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧦",
+   "text": "WHAT HAPPENS TO YOUR FEET IN SPACE?",
+   "line": "What happens if you pull off your socks after a month in space?",
+   "key": "socks"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "👟",
+    "label": "EARTH STEPS",
+    "value": 10000
+   },
+   "b": {
+    "emoji": "🛸",
+    "label": "SPACE STEPS",
+    "value": 0
+   },
+   "unit": "steps",
+   "line": "On Earth, walking builds thick calluses on your soles to protect your feet.",
+   "key": "calluses"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦶",
+   "inner": "🧼",
+   "label": "DEAD SKIN SHEDDING",
+   "line": "But in microgravity, you never walk, so your body sheds those useless calluses.",
+   "key": "sheds"
+  },
+  {
+   "type": "stat",
+   "emoji": "🗓️",
+   "value": "14",
+   "unit": "DAYS",
+   "label": "TIME TO PEEL",
+   "cue": "weeks",
+   "line": "Within two weeks, the entire bottom layer of skin peels off in giant sheets.",
+   "key": "peels"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🧦",
+     "text": "SLIP OFF SOCK"
+    },
+    {
+     "emoji": "🌀",
+     "text": "HOLD NEAR VENT"
+    },
+    {
+     "emoji": "🗑️",
+     "text": "SEAL IN TRASH"
+    }
+   ],
+   "cues": [
+    "peel",
+    "suction",
+    "vent"
+   ],
+   "line": "Astronauts must carefully peel their socks right beside an air suction vent.",
+   "key": "suction"
+  },
+  {
+   "type": "meter",
+   "emoji": "☣️",
+   "label": "FLOATING DUST RISK",
+   "value": 0.85,
+   "line": "Floating skin flakes can easily clog space station filters or drift into someone's eyes.",
+   "key": "drift"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🦶",
+   "text": "TOPS OF FEET GROW CALLUSES",
+   "line": "The craziest part? The tops of your feet grow brand new calluses from hooking under foot rails.",
+   "key": "tops"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚀",
+   "text": "WOULD YOU BRAVE SPACE FEET?",
+   "line": "Would you let your feet peel off for a trip to space?",
+   "key": "peel"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "European Space Agency (ESA)",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "feet in space",
+  "title": "What Happens to Your Feet in Space? They Shed #shorts",
+  "description": "What happens to your feet in space after weeks in microgravity? Without gravity pressing your soles against the floor, your body stops maintaining dead skin on the bottom of your feet. Astronauts experience space feet shedding, where whole calluses peel off inside their socks. Floating skin flakes pose a biohazard to air vents and eyes, while new calluses grow on top of their feet instead. Sources: NASA, ESA, Smithsonian. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "feet in space",
+   "what happens to your feet in space",
+   "space feet astronaut",
+   "astronaut foot peeling",
+   "microgravity skin shedding",
+   "living on the iss",
+   "nasa space facts",
+   "weird human body facts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "ok",
+ "handle": "@HowThingsRun"
+}
