@@ -1,0 +1,135 @@
+{
+ "topic": "What Happens If a Box Jellyfish Stings You?",
+ "category": "nature",
+ "slug": "2026-12-09-what-happens-if-a-box-jellyfish-stings-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "line": "What happens if a box jellyfish stings you?",
+   "key": "stings",
+   "emoji": "🪼",
+   "text": "WHAT IF A BOX JELLYFISH STINGS YOU?"
+  },
+  {
+   "type": "stat",
+   "line": "These ocean phantoms carry enough venom to kill sixty humans.",
+   "key": "sixty",
+   "emoji": "💀",
+   "value": "60",
+   "unit": "people",
+   "label": "lethal venom load",
+   "cue": "sixty"
+  },
+  {
+   "type": "zoom",
+   "line": "Tentacles pack millions of microscopic harpoons that inject venom instantly.",
+   "key": "harpoons",
+   "emoji": "🪼",
+   "inner": "🔬",
+   "label": "microscopic harpoons"
+  },
+  {
+   "type": "compare",
+   "line": "A rattlesnake takes hours, but jellyfish venom attacks in two minutes.",
+   "key": "minutes",
+   "a": {
+    "emoji": "🐍",
+    "label": "rattlesnake",
+    "value": 120
+   },
+   "b": {
+    "emoji": "🪼",
+    "label": "box jellyfish",
+    "value": 2
+   },
+   "unit": "minutes to collapse"
+  },
+  {
+   "type": "myth",
+   "line": "Peeing on it is a myth that triggers unfired venom sacs to explode.",
+   "key": "explode",
+   "myth": "pee on jellyfish stings",
+   "fact": "vinegar stops venom cells"
+  },
+  {
+   "type": "steps",
+   "line": "Instead, douse it in vinegar, pluck the tentacles, and get antivenom fast.",
+   "key": "vinegar",
+   "items": [
+    {
+     "emoji": "🍾",
+     "text": "douse in vinegar"
+    },
+    {
+     "emoji": "🥢",
+     "text": "pluck tentacles"
+    },
+    {
+     "emoji": "🏥",
+     "text": "get antivenom"
+    }
+   ],
+   "cues": [
+    "vinegar",
+    "pluck",
+    "antivenom"
+   ]
+  },
+  {
+   "type": "meter",
+   "line": "Toxins punch holes in blood cells, raising heart danger to maximum.",
+   "key": "holes",
+   "emoji": "🫀",
+   "label": "CARDIAC ARREST RISK",
+   "value": 0.98
+  },
+  {
+   "type": "reveal",
+   "line": "The craziest part? They have no brain, yet twenty-four eyes hunt prey.",
+   "key": "twenty-four",
+   "emoji": "👁️",
+   "text": "NO BRAIN YET 24 EYES"
+  },
+  {
+   "type": "cta",
+   "line": "Would you ever risk swimming near a box jellyfish?",
+   "key": "swimming",
+   "emoji": "🌊",
+   "text": "WOULD YOU SWIM NEAR THEM?"
+  }
+ ],
+ "sources": [
+  "NOAA National Ocean Service",
+  "NIH / MedlinePlus Toxicology",
+  "Australian Institute of Marine Science"
+ ],
+ "youtube": {
+  "keyword": "box jellyfish sting",
+  "title": "What Happens If a Box Jellyfish Stings You? #shorts",
+  "description": "What Happens If a Box Jellyfish Stings You? A box jellyfish sting is widely considered the most painful and deadly ocean sting on Earth. Their venom punches microscopic holes in red blood cells, causing extreme pain and heart failure in under three minutes. Learn why ocean safety experts advise against old myths like peeing on stings and why vinegar is the true first aid response for dangerous marine life stings.\n\nSources: NOAA, NIH MedlinePlus, Australian Institute of Marine Science.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #boxjellyfish #oceancreatures #venomous #science",
+  "hashtags": [
+   "boxjellyfish",
+   "oceancreatures",
+   "venomous"
+  ],
+  "tags": [
+   "box jellyfish sting",
+   "box jellyfish attack",
+   "most venomous jellyfish",
+   "jellyfish sting myth",
+   "pee on jellyfish sting myth",
+   "jellyfish sting vinegar",
+   "dangerous sea creatures",
+   "deadliest marine animal",
+   "ocean wildlife danger",
+   "wildlife survival tips",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Changed 'hunt you' to 'hunt prey' (box jellyfish do not targetedly hunt humans) and fixed 'bites' to 'stings' in the description.",
+ "brand": "CURIOUS UNIVERSE"
+}
