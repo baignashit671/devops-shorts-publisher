@@ -7,3 +7,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-06 | Licking a frozen pole / tongue sticks, A Christmas Story suction tube | deep-dive | What If You Licked a Frozen Pole? #shorts | https://www.youtube.com/watch?v=YT3XhYSKK2Q
 - 2026-12-07 | Falling into Jupiter / Galileo probe | deep-dive | What If You Fell Into Jupiter? NASA Tried It #shorts | https://www.youtube.com/watch?v=IhXQjJehPpI
 - 2026-12-08 | Roy Sullivan struck by lightning 7 times / 90% survive / Lichtenberg figures | deep-dive | Struck by Lightning 7 Times and Lived. How? #shorts | https://www.youtube.com/watch?v=gDImZH2lhvs
+- 2026-12-09 | falling through ice / 1-10-1 rule | deep-dive | What If You Fell Through Ice? 1-10-1 Rule #shorts | https://www.youtube.com/watch?v=S_4J6RpRdQY
