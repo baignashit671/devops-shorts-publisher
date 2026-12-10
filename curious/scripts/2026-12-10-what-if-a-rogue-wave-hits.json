@@ -1,0 +1,135 @@
+{
+ "topic": "What Happens If a Rogue Wave Hits Your Ship?",
+ "category": "survival",
+ "slug": "2026-12-10-what-if-a-rogue-wave-hits",
+ "theme": "deep",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌊",
+   "text": "WHAT IF A ROGUE WAVE HITS?",
+   "line": "What if a hundred-foot wall of water hit your ship out of nowhere?",
+   "key": "hundred-foot"
+  },
+  {
+   "type": "stat",
+   "emoji": "💥",
+   "value": "100",
+   "unit": "tons/m²",
+   "label": "STRIKE FORCE",
+   "cue": "tons",
+   "line": "Rogue waves strike with one hundred tons of pressure per square meter.",
+   "key": "pressure"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚚",
+    "label": "Semi Truck",
+    "value": 40
+   },
+   "b": {
+    "emoji": "🚢",
+    "label": "Rogue Wave",
+    "value": 100
+   },
+   "unit": "tons force",
+   "line": "That force beats a heavy truck slamming directly into your hull.",
+   "key": "hull"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌊",
+   "inner": "⚡",
+   "label": "WAVE ENERGY FUSION",
+   "line": "Deep in storms, smaller waves merge, stacking energy into one giant wall.",
+   "key": "stacking"
+  },
+  {
+   "type": "myth",
+   "myth": "ROGUE WAVES ARE JUST MYTHS",
+   "fact": "THEY ARE REAL AND FREQUENT",
+   "line": "For centuries, scientists claimed rogue waves were just exaggerated sailor tales.",
+   "key": "tales"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🧭",
+     "text": "Turn Head-On"
+    },
+    {
+     "emoji": "🧗",
+     "text": "Climb Face"
+    },
+    {
+     "emoji": "🛟",
+     "text": "Survive Drop"
+    }
+   ],
+   "cues": [
+    "head-on",
+    "climb",
+    "survive"
+   ],
+   "line": "Captains must turn head-on, climb the face, and survive the drop.",
+   "key": "climb"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "CAPSIZE DANGER",
+   "value": 0.95,
+   "line": "If struck sideways, your capsizing danger instantly shoots to maximum.",
+   "key": "sideways"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛰️",
+   "text": "ROGUE WAVES HAPPEN EVERY DAY",
+   "line": "But ocean satellites proved rogue waves strike open seas every single day.",
+   "key": "satellites"
+  },
+  {
+   "type": "cta",
+   "emoji": "⛵",
+   "text": "WOULD YOU SAIL OPEN SEAS?",
+   "line": "Would you sail open oceans knowing a hundred-foot wall of water...",
+   "key": "oceans"
+  }
+ ],
+ "sources": [
+  "NOAA National Ocean Service",
+  "European Space Agency (ESA Project MaxWave)",
+  "Smithsonian Ocean Institute"
+ ],
+ "youtube": {
+  "keyword": "rogue wave hits ship",
+  "title": "What Happens If a Rogue Wave Hits Your Ship? #shorts",
+  "description": "What Happens If a Rogue Wave Hits Your Ship? Rogue waves are massive walls of water up to one hundred feet tall that appear unpredictably in open ocean waters. These freak waves strike ships with over one hundred tons of pressure per square meter, easily damaging heavy ocean vessels. Satellite radar measurements have revealed these ocean monsters occur across the globe every day. Sources: NOAA, ESA, Smithsonian Ocean. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #roguewave #ocean #storm #science",
+  "hashtags": [
+   "roguewave",
+   "ocean",
+   "storm"
+  ],
+  "tags": [
+   "rogue wave hits ship",
+   "rogue waves",
+   "what is a rogue wave",
+   "freak wave ocean",
+   "monster wave",
+   "ocean storm danger",
+   "ship vs wave",
+   "deep ocean mysteries",
+   "how rogue waves form",
+   "ocean science",
+   "survival at sea",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "brand": "CURIOUS UNIVERSE"
+}
