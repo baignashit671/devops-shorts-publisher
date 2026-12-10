@@ -1,0 +1,135 @@
+{
+ "topic": "What happens if an electric eel shocks you?",
+ "category": "nature",
+ "slug": "2026-12-10-what-if-an-electric-eel-shocks-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "⚡",
+   "text": "WHAT IF AN ELECTRIC EEL SHOCKS?",
+   "line": "What actually happens if an electric eel zaps you in murky water?",
+   "key": "zaps"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "860",
+   "unit": "VOLTS",
+   "label": "MAX SHOCK VOLTAGE",
+   "cue": "volts",
+   "line": "A giant eel can unleash eight hundred sixty volts of pure electricity.",
+   "key": "volts"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🐟",
+   "inner": "🔋",
+   "label": "STACKED BIOLOGICAL BATTERIES",
+   "line": "Its body packs thousands of specialized electrocytes, stacked up like living batteries.",
+   "key": "batteries"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🔌",
+    "label": "WALL OUTLET",
+    "value": 120
+   },
+   "b": {
+    "emoji": "⚡",
+    "label": "ELECTRIC EEL",
+    "value": 860
+   },
+   "unit": "V",
+   "line": "That is over seven times the punch of a standard wall outlet.",
+   "key": "seven"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⚡",
+     "text": "HIJACKS MOTOR NERVES"
+    },
+    {
+     "emoji": "✊",
+     "text": "CLAMPS EVERY MUSCLE"
+    },
+    {
+     "emoji": "🌊",
+     "text": "CANNOT SWIM"
+    }
+   ],
+   "cues": [
+    "hijacks",
+    "freezing",
+    "sink"
+   ],
+   "line": "The current hijacks your motor nerves, instantly freezing every muscle so you sink.",
+   "key": "freezing"
+  },
+  {
+   "type": "myth",
+   "myth": "WATER FULLY PROTECTS YOU",
+   "fact": "THEY LEAP TO SHOCK",
+   "line": "Water weakens the blast, but attacking eels actually leap out to press directly.",
+   "key": "leap"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "DROWNING DANGER",
+   "value": 0.85,
+   "line": "While the jolt rarely kills alone, that full-body paralysis rapidly triggers drowning.",
+   "key": "drowning"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🐟",
+   "text": "THEY ARE ACTUALLY KNIFEFISH",
+   "line": "The craziest part? Electric eels are not even eels; they are giant knifefish.",
+   "key": "knifefish"
+  },
+  {
+   "type": "cta",
+   "emoji": "⚡",
+   "text": "WOULD YOU SWIM WITH ONE?",
+   "line": "So be careful where you wade, wondering...",
+   "key": "wade"
+  }
+ ],
+ "sources": [
+  "Smithsonian National Museum of Natural History (de Santana et al., 2019)",
+  "Vanderbilt University (Catania, 2016)",
+  "Nature Communications"
+ ],
+ "youtube": {
+  "keyword": "what happens if an electric eel shocks you",
+  "title": "What If an Electric Eel Shocks You? 860 Volts #shorts",
+  "description": "What happens if an electric eel shocks you in the water? A full-grown electric eel can unleash up to eight hundred sixty volts of electricity, more than seven times the punch of an American household wall outlet. Instead of simply causing pain, the electric eel shock hijacks your motor nervous system, violently locking your muscles so you cannot swim. While the jolt alone rarely stops a healthy heart, sudden full-body paralysis makes drowning the real killer. And surprisingly, they are not even true eels, but giant freshwater knifefish.\n\nSources: Smithsonian Institution, Vanderbilt University, Nature Communications.\n\nSubscribe to How Things Run for a new science Short every day.\n\n#shorts #electriceel #wildlife #science",
+  "hashtags": [
+   "electriceel",
+   "wildlife",
+   "science"
+  ],
+  "tags": [
+   "what happens if an electric eel shocks you",
+   "electric eel shock",
+   "can an electric eel kill you",
+   "electric eel vs human",
+   "how electric eels shock",
+   "electric eel volts",
+   "amazon river wildlife",
+   "dangerous animals",
+   "wildlife facts",
+   "animal science",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "HOW THINGS RUN"
+}
