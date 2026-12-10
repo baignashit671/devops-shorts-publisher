@@ -87,3 +87,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-10 | What happens if an electric eel shocks you? | gh-template | What If an Electric Eel Shocks You? 860 Volts #shorts | https://www.youtube.com/watch?v=J_WbR1xxQAo
 - 2026-12-10 | What If You Fall Into a Tree Well? | gh-template | What If You Fall Into a Tree Well? #shorts | https://www.youtube.com/watch?v=x8zW5sTjkuA
 - 2026-12-10 | Bottom of the Mariana Trench / ~7 miles, Everest still 1.3 mi under, ~8 tons per sq inch, 35F, plastic bag at 35,754 ft in old dive footage | deep-dive | What's at the Bottom of the Mariana Trench? #shorts | https://www.youtube.com/watch?v=7x-DDW8oINY
+- 2026-12-10 | Why Do Skyscrapers Have Giant Pendulums Inside? | gh-template | Why Skyscrapers Have Giant Pendulums Inside #shorts | https://www.youtube.com/watch?v=bv1enfnphb4

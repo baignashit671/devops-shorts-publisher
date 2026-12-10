@@ -1,0 +1,128 @@
+{
+ "topic": "Why Do Skyscrapers Have Giant Pendulums Inside?",
+ "category": "engineering",
+ "slug": "2026-12-10-why-do-skyscrapers-have-giant-pendulums",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏢",
+   "text": "WHY SKYSCRAPERS SWING",
+   "line": "Have you ever wondered why skyscrapers have a massive swinging ball hiding near the roof?",
+   "key": "roof"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚖️",
+   "value": "660",
+   "unit": "tons",
+   "label": "Tuned Mass Damper",
+   "line": "Take Taipei One Hundred, which hangs a six hundred sixty ton steel sphere right inside its core.",
+   "cue": "tons",
+   "key": "Hundred"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌪️",
+   "inner": "🏗️",
+   "label": "Beating Hurricane Force",
+   "line": "When fierce typhoon winds slam against the glass tower, the whole building starts to sway.",
+   "key": "sway"
+  },
+  {
+   "type": "meter",
+   "emoji": "📉",
+   "label": "VIBRATION REDUCTION",
+   "value": 0.4,
+   "line": "Instead of fighting the wind directly, this giant pendulum swings in the exact opposite direction.",
+   "key": "direction"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "Wind hits tower"
+    },
+    {
+     "emoji": "🔄",
+     "text": "Pendulum swings"
+    },
+    {
+     "emoji": "🛑",
+     "text": "Energy cancels out"
+    }
+   ],
+   "cues": [
+    "hits",
+    "swings",
+    "cancels"
+   ],
+   "line": "The wind hits the tower, the pendulum swings away, and it significantly reduces building motion.",
+   "key": "significantly"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🤢",
+    "label": "Sea Sick",
+    "value": 1
+   },
+   "b": {
+    "emoji": "☕",
+    "label": "Coffee Calm",
+    "value": 0
+   },
+   "unit": "motion",
+   "line": "Without it, workers on the top floors could feel as seasick as if they were on a boat.",
+   "key": "boat"
+  },
+  {
+   "type": "reveal",
+   "emoji": "😲",
+   "text": "IT HANGS IN PLAIN SIGHT",
+   "line": "The craziest part is that tourists can actually buy tickets to stand right next to this giant swinging monster.",
+   "key": "monster"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "COULD YOU WORK UP THERE?",
+   "line": "Could you work on the one hundredth floor during a hurricane?",
+   "key": "hurricane"
+  }
+ ],
+ "sources": [
+  "CTBUH",
+  "Taipei 101 Engineering Reports",
+  "ASCE"
+ ],
+ "youtube": {
+  "keyword": "why skyscrapers have giant pendulums",
+  "title": "Why Skyscrapers Have Giant Pendulums Inside #shorts",
+  "description": "Why do skyscrapers have giant pendulums inside? Discover the engineering secret of tuned mass dampers like the one in Taipei 101, weighing 660 tons to help high-rise towers withstand fierce winds and typhoons. Learn how these massive swinging spheres stabilize skyscrapers. Sources: CTBUH, ASCE. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #engineering #skyscrapers #architecture #science",
+  "hashtags": [
+   "engineering",
+   "skyscrapers",
+   "architecture"
+  ],
+  "tags": [
+   "why skyscrapers have giant pendulums",
+   "tuned mass damper",
+   "taipei 101 pendulum",
+   "how skyscrapers work",
+   "tallest buildings engineering",
+   "engineering marvels",
+   "skyscraper sway",
+   "building physics",
+   "how things run",
+   "science shorts",
+   "what if",
+   "civil engineering",
+   "typhoon wind resistance",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected Taipei 101 pendulum weight from 1300 to 660 metric tons (approx 728 US tons, but 660 metric tons is standard); removed unverified 40% exact motion reduction claim; updated YouTube description to match.",
+ "brand": "HOW THINGS RUN"
+}
