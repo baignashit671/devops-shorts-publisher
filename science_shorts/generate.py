@@ -13,6 +13,8 @@ env: GEMINI_API_KEY (required), GEMINI_MODELS (optional comma list to try first)
 """
 import argparse, datetime, glob, hashlib, json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import gemini_client
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -53,30 +55,7 @@ def list_models(key):
 
 
 def ask_gemini(prompt: str, temperature=0.9) -> dict:
-    key = os.environ["GEMINI_API_KEY"]
-    models = PREFERRED + [m for m in list_models(key) if m not in PREFERRED] or ["gemini-flash-latest", "gemini-2.5-flash"]
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
-                       "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}).encode()
-    last = None
-    plan = models[:6] + ["__pause__"] + models[:6]
-    for m in plan:
-        if m == "__pause__":
-            time.sleep(45); continue
-        try:
-            req = urllib.request.Request(f"{API}/models/{m}:generateContent?key={key}", data=body,
-                                         headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                out = json.loads(r.read())
-            txt = out["candidates"][0]["content"]["parts"][0]["text"]
-            txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
-            print(f"[gemini] {m} ok", file=sys.stderr)
-            return json.loads(txt)
-        except urllib.error.HTTPError as e:
-            last = f"{e.code} {e.read()[:200].decode('utf-8', 'replace')}"
-        except Exception as e:
-            last = e
-        print(f"[gemini] {m}: {last}", file=sys.stderr); time.sleep(2)
-    raise SystemExit(f"Gemini failed: {last}")
+    return gemini_client.ask_gemini(prompt, temperature)
 
 
 # ---------------------------------------------------------------- what the channel already did

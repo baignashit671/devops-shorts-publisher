@@ -7,6 +7,8 @@ env: GEMINI_API_KEY (required), GEMINI_MODELS (optional, comma list)
 """
 import json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import gemini_client
 
 HERE = Path(__file__).resolve().parent
 API = "https://generativelanguage.googleapis.com/v1beta"
@@ -75,35 +77,7 @@ Total spoken words across all lines: 95-120 (about 40-45 seconds).
 
 
 def ask_gemini(prompt: str) -> dict:
-    key = os.environ["GEMINI_API_KEY"]
-    models = PREFERRED + [m for m in list_models(key) if m not in PREFERRED]
-    if not models:
-        models = ["gemini-flash-latest", "gemini-2.5-flash"]
-    print(f"[gemini] candidates: {models[:5]}", file=sys.stderr)
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
-                       "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"}}).encode()
-    last = None
-    # busy (503/429) -> move to the next model right away; two rounds over the list before giving up
-    plan = [(m, 0) for m in models[:6]] + [("__pause__", 0)] + [(m, 1) for m in models[:6]]
-    for m, attempt in plan:
-        if m == "__pause__":
-            time.sleep(45); continue
-        url = f"{API}/models/{m.strip()}:generateContent?key={key}"
-        for _ in range(1):
-            try:
-                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=90) as r:
-                    out = json.loads(r.read())
-                txt = out["candidates"][0]["content"]["parts"][0]["text"]
-                txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
-                return json.loads(txt)
-            except urllib.error.HTTPError as e:
-                detail = e.read()[:300].decode("utf-8", "replace")
-                last = f"{e.code} {detail}"; print(f"[gemini] {m} attempt {attempt+1}: {last}", file=sys.stderr)
-                time.sleep(2)
-            except Exception as e:
-                last = e; print(f"[gemini] {m} attempt {attempt+1}: {e}", file=sys.stderr); time.sleep(3)
-    raise SystemExit(f"Gemini failed: {last}")
+    return gemini_client.ask_gemini(prompt, 0.7)
 
 
 def validate(d: dict):
