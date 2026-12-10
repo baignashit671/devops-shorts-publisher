@@ -135,6 +135,7 @@ Return ONLY JSON (no markdown) with this shape:
 RULES
 - Every scene type except hook/cta at most twice; use at least 5 different types; 'reveal' exactly once.
 - Pictures: use common, clearly drawable emojis (animals, body parts, planets, weather, tools, people, objects). No flags, no text emojis, no skin-tone modifiers.
+- EVERY scene object MUST have a non-empty "line" (the spoken narration for that scene), including stat, compare, meter, steps and cta scenes.
 - Total spoken words 80-105 (30-40 seconds). Numbers in "line" are written the way they are said ("two thousand nine hundred eighty").
 - Write how an American talks to a friend: flowing, vivid, second person ("you"), with connecting words ("Well,", "so", "but", "which means").
 - Beat sheet: HOOK (the danger or the counter-intuitive question, under 2 s) -> escalation (each line raises the stakes or adds a step) ->
@@ -172,6 +173,10 @@ JSON:
 EMOJI_RX = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍\U0001F3FB-\U0001F3FF]")
 
 
+REPAIR = ("This JSON script for a YouTube Short has scenes with no \"line\" key (the spoken narration). Add a \"line\" to "
+          "EVERY scene that lacks one: 8-14 natural spoken words that match that scene's visuals (numbers written as words), "
+          "keeping the story flowing from the previous scene to the next. Total spoken words across all scenes: 80-105. "
+          "Change nothing else. Return ONLY the full corrected JSON.\n\n")
 LINE_ALIASES = ("line", "spoken", "narration", "voiceover", "voice_over", "vo", "speech", "script", "say", "dialogue", "text")
 
 
@@ -274,6 +279,12 @@ def main():
     d = None
     for attempt in range(4):
         cand = normalize(ask_gemini(build_prompt(cat, a.topic, avoid, tops, seed + str(attempt))))
+        if isinstance(cand, dict) and any(isinstance(x, dict) and not str(x.get("line") or "").strip() for x in cand.get("scenes", [])):
+            try:  # lighter models drop the narration on some scenes: ask once to fill it in
+                print("[repair] scenes without 'line' - asking the model to add them", file=sys.stderr)
+                cand = normalize(ask_gemini(REPAIR + json.dumps(cand, ensure_ascii=False), temperature=0.3))
+            except SystemExit as e:
+                print(f"[repair] failed: {e}", file=sys.stderr)
         try:
             validate(cand)
         except (AssertionError, KeyError, ValueError, TypeError) as e:
