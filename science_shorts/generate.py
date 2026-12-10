@@ -208,7 +208,7 @@ def validate(d):
     assert sum(s["type"] == "reveal" for s in sc) == 1, "one reveal"
     assert len({s["type"] for s in sc}) >= 5, "variety"
     words = sum(len(s["line"].split()) for s in sc)
-    assert 70 <= words <= 120, f"{words} words"
+    assert 70 <= words <= 140, f"{words} words"  # Flash-Lite runs long; 140 words is about 50 s, still a Short
     for s in sc:
         t = s["type"]
         if t in ("hook", "stat", "zoom", "meter", "reveal", "cta"):
