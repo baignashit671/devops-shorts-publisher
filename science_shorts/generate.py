@@ -172,6 +172,29 @@ JSON:
 EMOJI_RX = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍\U0001F3FB-\U0001F3FF]")
 
 
+LINE_ALIASES = ("line", "spoken", "narration", "voiceover", "voice_over", "vo", "speech", "script", "say", "dialogue", "text")
+
+
+def normalize(d):
+    """Lighter models (Flash-Lite) sometimes rename keys; map them back to what the renderer expects."""
+    if isinstance(d, list):
+        d = {"scenes": d}
+    if "scenes" not in d:
+        for k in ("script", "short", "video"):
+            if isinstance(d.get(k), dict) and "scenes" in d[k]:
+                d.update(d.pop(k)); break
+    for s in d.get("scenes", []):
+        if not isinstance(s, dict):
+            continue
+        if not str(s.get("line") or "").strip():
+            for k in LINE_ALIASES[1:]:
+                if isinstance(s.get(k), str) and s[k].strip():
+                    s["line"] = s[k].strip(); break
+        if isinstance(s.get("type"), str):
+            s["type"] = s["type"].strip().lower()
+    return d
+
+
 def validate(d):
     sc = d["scenes"]
     assert 7 <= len(sc) <= 11, f"{len(sc)} scenes"
@@ -250,11 +273,12 @@ def main():
 
     d = None
     for attempt in range(4):
-        cand = ask_gemini(build_prompt(cat, a.topic, avoid, tops, seed + str(attempt)))
+        cand = normalize(ask_gemini(build_prompt(cat, a.topic, avoid, tops, seed + str(attempt))))
         try:
             validate(cand)
         except (AssertionError, KeyError, ValueError, TypeError) as e:
-            print(f"[validate] {e} - retrying", file=sys.stderr); continue
+            keys = [sorted(x) if isinstance(x, dict) else type(x).__name__ for x in cand.get("scenes", [])[:2]] if isinstance(cand, dict) else type(cand).__name__
+            print(f"[validate] {type(e).__name__}: {e} - scene keys {keys} - retrying", file=sys.stderr); continue
         t = cand.get("youtube", {}).get("title", cand.get("topic", ""))
         if not a.topic and any(similar(t, x) for x in avoid):
             print(f"[dedup] '{t}' too close to a published Short - retrying", file=sys.stderr)
@@ -264,7 +288,7 @@ def main():
         raise SystemExit("no valid script after 4 tries")
 
     try:  # second pass: fact-check (keeps the first draft if the checker breaks the shape)
-        fixed = ask_gemini(CHECK + json.dumps(d, ensure_ascii=False), temperature=0.2)
+        fixed = normalize(ask_gemini(CHECK + json.dumps(d, ensure_ascii=False), temperature=0.2))
         validate(fixed); d = fixed
         print(f"[factcheck] {d.get('factcheck', 'ok')}", file=sys.stderr)
     except (AssertionError, KeyError, ValueError, TypeError, SystemExit) as e:
