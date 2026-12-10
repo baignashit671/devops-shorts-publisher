@@ -10,3 +10,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-09 | falling through ice / 1-10-1 rule | deep-dive | What If You Fell Through Ice? 1-10-1 Rule #shorts | https://www.youtube.com/watch?v=S_4J6RpRdQY
 - 2026-12-10 | Why are New York City rooftop water tanks still made of wood? | gh-template | Why Are NYC Water Tanks Made of Wood? #shorts | https://www.youtube.com/watch?v=kx0I33yOsBw
 - 2026-12-10 | What Happens If a Rogue Wave Hits Your Ship? | gh-template | What Happens If a Rogue Wave Hits Your Ship? #shorts | https://www.youtube.com/watch?v=MOTp2YWzbkk
+- 2026-12-10 | Outrunning a hippo / 19 mph, can't swim, gallop on river bottom, flip boats | deep-dive | Can You Outrun a Hippo? Don't Jump In #shorts | https://www.youtube.com/watch?v=0Dhel9nCvzg
