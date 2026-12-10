@@ -1,0 +1,134 @@
+{
+ "topic": "What If You Fall Into a Tree Well?",
+ "category": "survival",
+ "slug": "2026-12-10-what-if-you-fall-into-a-tree-well",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "line": "What if you fell headfirst into a tree well while skiing?",
+   "key": "headfirst",
+   "emoji": "⛷️",
+   "text": "WHAT IF YOU FALL IN TREE WELL?"
+  },
+  {
+   "type": "stat",
+   "line": "Hidden under pine branches, loose snow pockets cause twenty percent of ski resort deaths.",
+   "key": "twenty",
+   "emoji": "🌲",
+   "value": "20",
+   "unit": "%",
+   "label": "SKI RESORT FATALITIES",
+   "cue": "twenty"
+  },
+  {
+   "type": "zoom",
+   "line": "Gravity flips you upside down, while loose powder instantly buries your breathing air.",
+   "key": "powder",
+   "emoji": "⛷️",
+   "inner": "🫁",
+   "label": "POWDER CHOKES AIRWAY"
+  },
+  {
+   "type": "compare",
+   "line": "Struggling burns oxygen fast, cutting your survival time down to four minutes.",
+   "key": "four",
+   "a": {
+    "emoji": "⏱️",
+    "label": "Normal Air",
+    "value": 15
+   },
+   "b": {
+    "emoji": "🫁",
+    "label": "Tree Well",
+    "value": 4
+   },
+   "unit": "min"
+  },
+  {
+   "type": "myth",
+   "line": "You might think kicking your legs helps, but it only sinks you deeper.",
+   "key": "sinks",
+   "myth": "Kick legs to push upward",
+   "fact": "Struggling sinks you deeper"
+  },
+  {
+   "type": "steps",
+   "line": "Instead, hug the trunk, shield your mouth, and rock yourself side to side.",
+   "key": "hug",
+   "items": [
+    {
+     "emoji": "🌲",
+     "text": "Hug tree trunk"
+    },
+    {
+     "emoji": "😮",
+     "text": "Shield your mouth"
+    },
+    {
+     "emoji": "↔️",
+     "text": "Rock side to side"
+    }
+   ],
+   "cues": [
+    "hug",
+    "shield",
+    "rock"
+   ]
+  },
+  {
+   "type": "meter",
+   "line": "Panicking spikes your heart rate, draining your tiny oxygen pocket in seconds.",
+   "key": "panicking",
+   "emoji": "😱",
+   "label": "PANIC LEVEL",
+   "value": 0.95
+  },
+  {
+   "type": "reveal",
+   "line": "But ninety percent of victims cannot escape without a skiing partner digging them out.",
+   "key": "partner",
+   "emoji": "👥",
+   "text": "90% NEED A PARTNER TO DIG OUT"
+  },
+  {
+   "type": "cta",
+   "line": "Would you ever ski deep powder in the trees alone?",
+   "key": "alone",
+   "emoji": "⛷️",
+   "text": "WOULD YOU SKI ALONE OFF TRAIL?"
+  }
+ ],
+ "sources": [
+  "National Ski Areas Association",
+  "US Forest Service",
+  "Avalanche Canada",
+  "Journal of Trauma and Acute Care Surgery"
+ ],
+ "youtube": {
+  "keyword": "fall into a tree well",
+  "title": "What If You Fall Into a Tree Well? #shorts",
+  "description": "What if you fall into a tree well while skiing or snowboarding? Tree wells are hidden pockets of loose snow around evergreen trunks that account for roughly 20 percent of all ski area deaths. Falling in headfirst traps your limbs while loose snow fills your airway, giving you less than four minutes of oxygen. Struggling only packs snow tighter around you. Knowing deep snow safety and riding with a buddy is critical to survival. Sources: NSAA, US Forest Service, Avalanche Canada. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #skiing #snowboarding #survival #science",
+  "hashtags": [
+   "skiing",
+   "snowboarding",
+   "survival"
+  ],
+  "tags": [
+   "fall into a tree well",
+   "tree well survival",
+   "skiing tree well danger",
+   "snowboarding safety tips",
+   "deep snow suffocation",
+   "winter survival science",
+   "how to survive a tree well",
+   "ski resort safety",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "HOW THINGS RUN"
+}

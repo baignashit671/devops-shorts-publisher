@@ -85,3 +85,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-09 | Seffner Florida sinkhole swallowed Jeff Bush in his bed (2013), never found, reopened 2015; limestone dissolved by rainwater | deep-dive | What If a Sinkhole Opened Under Your Bed? #shorts | https://www.youtube.com/watch?v=I4lDh_DVnKI
 - 2026-12-10 | Heart shrinks in space / Scott Kelly 340 days, exercised 6 days a week, heart shrank ~0.74 g/week; swimmer Benoit Lecomte 159 days Pacific same; still works fine | deep-dive | What Happens to Your Heart in Space? #shorts | https://www.youtube.com/watch?v=qv20sXcWn3o
 - 2026-12-10 | What happens if an electric eel shocks you? | gh-template | What If an Electric Eel Shocks You? 860 Volts #shorts | https://www.youtube.com/watch?v=J_WbR1xxQAo
+- 2026-12-10 | What If You Fall Into a Tree Well? | gh-template | What If You Fall Into a Tree Well? #shorts | https://www.youtube.com/watch?v=x8zW5sTjkuA
