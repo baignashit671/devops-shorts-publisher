@@ -1,0 +1,135 @@
+{
+ "topic": "Why are New York City rooftop water tanks still made of wood?",
+ "category": "engineering",
+ "slug": "2026-12-10-why-are-nyc-water-towers-wood",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏙️",
+   "text": "WHY ARE NYC ROOFTOP TANKS WOOD?",
+   "line": "Why does a luxury Manhattan skyscraper still use a wooden barrel on its roof?",
+   "key": "skyscraper"
+  },
+  {
+   "type": "stat",
+   "emoji": "🚰",
+   "value": "6",
+   "unit": "floors",
+   "label": "CITY PRESSURE LIMIT",
+   "cue": "sixth",
+   "line": "Well, city water pressure only pushes tap water up to the sixth floor.",
+   "key": "pressure"
+  },
+  {
+   "type": "journey",
+   "from": "🚰",
+   "to": "🏗️",
+   "label": "PUMPED TO ROOFTOP",
+   "line": "So taller buildings must pump water straight to the roof for gravity pressure.",
+   "key": "pump"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🪵",
+    "label": "WOOD TANK",
+    "value": 1
+   },
+   "b": {
+    "emoji": "⚙️",
+    "label": "STEEL TANK",
+    "value": 4
+   },
+   "unit": "x cost",
+   "line": "Steel tanks cost up to four times more and can freeze during bitter winters.",
+   "key": "freeze"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🪵",
+   "inner": "❄️",
+   "label": "NATURAL WOOD INSULATION",
+   "line": "Cedar wood acts like a giant thermos, naturally insulating water without electricity.",
+   "key": "thermos"
+  },
+  {
+   "type": "myth",
+   "myth": "LINED WITH CHEMICAL COATINGS",
+   "fact": "ONE HUNDRED PERCENT RAW WOOD",
+   "line": "You might expect chemical coatings, but there are zero glues inside.",
+   "key": "coatings"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🪵",
+     "text": "STAND WOOD PLANKS"
+    },
+    {
+     "emoji": "🧰",
+     "text": "TIGHTEN STEEL HOOPS"
+    },
+    {
+     "emoji": "💧",
+     "text": "FILL WITH WATER"
+    }
+   ],
+   "cues": [
+    "planks",
+    "hoops",
+    "fill"
+   ],
+   "line": "Workers simply tighten steel hoops around bare wood planks and fill it up.",
+   "key": "hoops"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💧",
+   "text": "WET WOOD SEALS ITSELF",
+   "line": "The craziest part? Wet wood swells, locking every seam completely watertight.",
+   "key": "swells"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "WOULD YOU DRINK IT?",
+   "line": "Would you drink water straight from a rooftop barrel?",
+   "key": "barrel"
+  }
+ ],
+ "sources": [
+  "NYC Department of Environmental Protection",
+  "Smithsonian Magazine",
+  "American Society of Civil Engineers"
+ ],
+ "youtube": {
+  "keyword": "nyc wooden water tanks",
+  "title": "Why Are NYC Water Tanks Made of Wood? #shorts",
+  "description": "Why are NYC water tanks made of wood? If you look at the Manhattan skyline, over ten thousand wooden barrels sit on top of multi-million dollar high-rises. New York City water pressure only reaches the sixth floor, so taller buildings must pump water to the roof. Cedar wood acts as a natural insulator to stop freezing in subzero winter temperatures, costs a fraction of steel, and naturally swells when filled with water to seal every seam without any chemical glue.\nSources: NYC Department of Environmental Protection, Smithsonian Magazine, American Society of Civil Engineers.\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #newyorkcity #architecture #science",
+  "hashtags": [
+   "engineering",
+   "newyorkcity",
+   "architecture"
+  ],
+  "tags": [
+   "nyc wooden water tanks",
+   "why are water towers made of wood",
+   "new york city water towers",
+   "how nyc water towers work",
+   "nyc rooftop water tanks",
+   "manhattan water towers",
+   "why nyc has water tanks",
+   "engineering marvels",
+   "how skyscrapers get water",
+   "urban engineering",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Qualified steel tank claims to note they cost 'up to' four times more and 'can freeze' rather than 'freeze solid', maintaining scientific precision.",
+ "brand": "CURIOUS UNIVERSE"
+}
