@@ -1,0 +1,127 @@
+{
+ "topic": "Why does the Empire State Building have a spire?",
+ "category": "engineering",
+ "slug": "2026-12-11-why-empire-state-building-has-a-spire",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏙️",
+   "text": "WHY DOES IT HAVE A SPIRE?",
+   "line": "Ever wonder why the Empire State Building has that giant needle on top?",
+   "key": "needle"
+  },
+  {
+   "type": "myth",
+   "myth": "BUILT FOR RADIO ANTENNAS",
+   "fact": "AIRSHIP DOCKING STATION",
+   "line": "You probably assume it was always meant to be a broadcast antenna.",
+   "key": "antenna"
+  },
+  {
+   "type": "journey",
+   "from": "☁️",
+   "to": "🏙️",
+   "label": "AIRSHIP COMMUTE",
+   "line": "In nineteen twenty-nine, engineers actually designed it to dock giant transatlantic zeppelins.",
+   "key": "zeppelins"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⚓",
+     "text": "Tether nose"
+    },
+    {
+     "emoji": "🪜",
+     "text": "Lower gangplank"
+    },
+    {
+     "emoji": "🧳",
+     "text": "Walk inside"
+    }
+   ],
+   "cues": [
+    "tether",
+    "gangplank",
+    "inside"
+   ],
+   "line": "Zeppelins would tether to the spire, lower a gangplank, and let passengers walk inside.",
+   "key": "gangplank"
+  },
+  {
+   "type": "stat",
+   "emoji": "💨",
+   "value": "40",
+   "unit": "mph",
+   "label": "TOP FLOOR WINDS",
+   "cue": "forty",
+   "line": "But twelve hundred feet up, winds blasted past at forty miles an hour.",
+   "key": "forty"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "COLLISION DANGER",
+   "value": 0.95,
+   "line": "With no ground crew to hold the tail, the airship swung out of control.",
+   "key": "control"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🏙️",
+   "inner": "⚓",
+   "label": "MOORING MAST",
+   "line": "In nineteen thirty-one, a blimp managed to dock for just three terrifying minutes.",
+   "key": "minutes"
+  },
+  {
+   "type": "reveal",
+   "emoji": "📡",
+   "text": "SCRAPPED AFTER BRIEF TESTS",
+   "line": "So the sky dock was abandoned, and later repurposed into a broadcast tower.",
+   "key": "abandoned"
+  },
+  {
+   "type": "cta",
+   "emoji": "😨",
+   "text": "WOULD YOU WALK THE PLANK?",
+   "line": "Would you dare walk an open gangplank twelve hundred feet in the air?",
+   "key": "gangplank"
+  }
+ ],
+ "sources": [
+  "Smithsonian Institution",
+  "Library of Congress",
+  "National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "Empire State Building spire",
+  "title": "Why the Empire State Building Has a Spire #shorts",
+  "description": "Why does the Empire State Building have a spire? Most people assume the famous two-hundred-foot tower was built for broadcast antennas. But in 1929, architects designed the tip as a mooring mast for transatlantic passenger zeppelins. Powerful skyscraper winds and severe updrafts made docking passenger airships nearly suicidal, leading developers to scrap the plan after brief tests. Sources: Smithsonian Institution, Library of Congress, National Air and Space Museum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #empirestatebuilding #engineering #aviationhistory #science",
+  "hashtags": [
+   "empirestatebuilding",
+   "engineering",
+   "aviationhistory"
+  ],
+  "tags": [
+   "empire state building spire",
+   "why does the empire state building have a spire",
+   "empire state building zeppelin dock",
+   "empire state building airship mooring mast",
+   "empire state building architecture",
+   "history of the empire state building",
+   "engineering marvels",
+   "new york city history",
+   "blimp docking empire state",
+   "famous us structures",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected 'navy blimp' to commercial 'blimp' for the 3-minute 1931 mooring, clarified airship terminology, and corrected the timeline of the antenna repurposing and test trials.",
+ "brand": "CURIOUS UNIVERSE"
+}
