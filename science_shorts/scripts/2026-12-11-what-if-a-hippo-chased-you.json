@@ -1,0 +1,136 @@
+{
+ "topic": "What If a Hippo Chased You?",
+ "category": "survival",
+ "slug": "2026-12-11-what-if-a-hippo-chased-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦛",
+   "text": "CAN YOU OUTRUN A HIPPO?",
+   "line": "CAN YOU OUTRUN A HIPPO?",
+   "key": "OUTRUN"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "19",
+   "unit": "mph",
+   "label": "Top Hippo Speed",
+   "cue": "nineteen",
+   "line": "You might think you can easily outrun a hippopotamus, but they charge at nineteen miles per hour.",
+   "key": "hippopotamus"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🏃",
+    "label": "You",
+    "value": 15
+   },
+   "b": {
+    "emoji": "🦛",
+    "label": "Hippo",
+    "value": 19
+   },
+   "unit": "mph",
+   "line": "Comparing speeds, humans only reach fifteen miles per hour while these beasts are much faster.",
+   "key": "Comparing"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌳",
+     "text": "Climb trees"
+    },
+    {
+     "emoji": "🏃",
+     "text": "Zig zag"
+    },
+    {
+     "emoji": "💧",
+     "text": "Jump water"
+    }
+   ],
+   "cues": [
+    "trees",
+    "zigzag",
+    "water"
+   ],
+   "line": "So climbing trees is useless, trying to zigzag won't save you, and jumping in the water is even worse.",
+   "key": "climbing"
+  },
+  {
+   "type": "myth",
+   "myth": "Hippos are slow and clumsy",
+   "fact": "They outrun humans and flip boats",
+   "line": "Many believe hippos are slow and clumsy, but they easily outrun humans and flip boats.",
+   "key": "believe"
+  },
+  {
+   "type": "meter",
+   "emoji": "💀",
+   "label": "BITE FORCE",
+   "value": 1.0,
+   "line": "Their massive jaws deliver over one thousand eight hundred pounds of bite force, easily crushing bone.",
+   "key": "thousand"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌊",
+   "inner": "river bottom",
+   "label": "Can't Swim",
+   "line": "Even when you think you are safe beneath the surface, they actually walk or bound along the bottom.",
+   "key": "beneath"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚀",
+   "text": "They gallop along river bottoms",
+   "line": "They gallop along river bottoms",
+   "key": "bottoms"
+  },
+  {
+   "type": "cta",
+   "emoji": "🦛",
+   "text": "Could you outrun one?",
+   "line": "Could you outrun one?",
+   "key": "outrun"
+  }
+ ],
+ "sources": [
+  "San Diego Zoo",
+  "National Geographic",
+  "African Wildlife Foundation"
+ ],
+ "youtube": {
+  "keyword": "what if a hippo chased you",
+  "title": "What If a Hippo Chased You? Can You Outrun It? #shorts",
+  "description": "What if a hippo chased you? Discover if you can outrun a hippopotamus in a footrace. Hippos can charge at 19 mph, outrunning most humans on land and even galloping along river bottoms. Learn how to survive a hippo attack and why these heavy animals are so surprisingly fast. Sources: San Diego Zoo, National Geographic, African Wildlife Foundation. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #hippo #animals #survival #science",
+  "hashtags": [
+   "hippo",
+   "animals",
+   "survival"
+  ],
+  "tags": [
+   "what if a hippo chased you",
+   "hippo attack",
+   "can you outrun a hippo",
+   "hippo speed",
+   "dangerous animals",
+   "wildlife encounters",
+   "african animals",
+   "hippo bite force",
+   "animal facts",
+   "survival tips",
+   "nature facts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Corrected bite force value from 0.95 to 1.8 (representing 1,800 lbs) and adjusted phrase about swimming for biological accuracy.",
+ "brand": "HOW THINGS RUN"
+}
