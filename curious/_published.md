@@ -11,3 +11,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-10 | Why are New York City rooftop water tanks still made of wood? | gh-template | Why Are NYC Water Tanks Made of Wood? #shorts | https://www.youtube.com/watch?v=kx0I33yOsBw
 - 2026-12-10 | What Happens If a Rogue Wave Hits Your Ship? | gh-template | What Happens If a Rogue Wave Hits Your Ship? #shorts | https://www.youtube.com/watch?v=MOTp2YWzbkk
 - 2026-12-10 | Outrunning a hippo / 19 mph, can't swim, gallop on river bottom, flip boats | deep-dive | Can You Outrun a Hippo? Don't Jump In #shorts | https://www.youtube.com/watch?v=0Dhel9nCvzg
+- 2026-12-11 | What happens if two pieces of metal touch in space? | gh-template | What If Two Metals Touch in Space? Cold Welding #shorts | https://www.youtube.com/watch?v=spoNXInIaXE

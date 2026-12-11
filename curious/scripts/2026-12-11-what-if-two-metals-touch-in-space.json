@@ -1,0 +1,119 @@
+{
+ "topic": "What happens if two pieces of metal touch in space?",
+ "category": "space",
+ "slug": "2026-12-11-what-if-two-metals-touch-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚀",
+   "text": "CAN METALS FUSE IN SPACE?",
+   "line": "If you touch two clean, bare pieces of metal together in space, something bizarre happens.",
+   "key": "bizarre"
+  },
+  {
+   "type": "myth",
+   "myth": "Welding requires extreme heat",
+   "fact": "Vacuum enables cold welding",
+   "line": "You do not need a torch or intense heat to weld them together.",
+   "key": "torch"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "0",
+   "unit": "SECONDS",
+   "label": "TIME TO FUSE",
+   "cue": "instantly",
+   "line": "The moment clean bare metals touch in a vacuum, they can fuse together instantly.",
+   "key": "fuse"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌍",
+    "label": "Earth metal",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🚀",
+    "label": "Space metal",
+    "value": 0
+   },
+   "unit": "OXIDE LAYER",
+   "line": "On Earth, oxygen coats every metal with a microscopic shield of oxide.",
+   "key": "oxygen"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🔩",
+   "inner": "⚛️",
+   "label": "SHARED ELECTRONS",
+   "line": "Without air, the atoms cannot tell they are separate pieces.",
+   "key": "atoms"
+  },
+  {
+   "type": "meter",
+   "emoji": "🛰️",
+   "label": "MISSION DANGER",
+   "value": 0.85,
+   "line": "This concerned NASA, because moving satellite parts could potentially lock up.",
+   "key": "potentially"
+  },
+  {
+   "type": "journey",
+   "from": "🛰️",
+   "to": "🪐",
+   "label": "GALILEO TO JUPITER",
+   "line": "In nineteen ninety-one, NASA's Galileo probe faced issues when its high gain antenna ribs stuck.",
+   "key": "antenna"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🪄",
+   "text": "A SINGLE SOLID PIECE",
+   "line": "The metals can literally merge into one continuous block of solid metal.",
+   "key": "continuous"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "WOULD YOU TRY THIS?",
+   "line": "So if you built a spaceship, what metals would you bring?",
+   "key": "spaceship"
+  }
+ ],
+ "sources": [
+  "NASA Jet Propulsion Laboratory",
+  "European Space Agency (ESA)",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "what happens if two metals touch in space",
+  "title": "What If Two Metals Touch in Space? Cold Welding #shorts",
+  "description": "What happens if two metals touch in space? If you place two clean, bare pieces of the same metal together in the vacuum of space, they can fuse into one solid piece through a phenomenon called cold welding. On Earth, oxygen creates a microscopic oxide layer that prevents atoms from bonding directly. In space, that barrier is missing, causing atoms to share electrons. This even affected the high-gain antenna on NASA's Galileo spacecraft in 1991.\n\nSources: NASA Jet Propulsion Laboratory, European Space Agency.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #nasa #science",
+  "hashtags": [
+   "space",
+   "nasa",
+   "science"
+  ],
+  "tags": [
+   "what happens if two metals touch in space",
+   "cold welding in space",
+   "cold welding",
+   "metals touch in space",
+   "what happens in space",
+   "space facts",
+   "nasa galileo antenna",
+   "space physics",
+   "vacuum of space",
+   "science shorts",
+   "what if space",
+   "curious universe",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Clarified conditions for cold welding and nuanced phrasing regarding Galileo antenna and permanent locking.",
+ "brand": "CURIOUS UNIVERSE"
+}
