@@ -1,0 +1,125 @@
+{
+ "topic": "What happens if a Komodo dragon bites you?",
+ "category": "nature",
+ "slug": "2026-12-12-what-if-a-komodo-dragon-bit-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦎",
+   "text": "WHAT IF A KOMODO DRAGON BITES?",
+   "line": "What would actually happen if a ten-foot Komodo dragon bit your leg?",
+   "key": "Komodo"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦎",
+    "label": "Dragon",
+    "value": 12
+   },
+   "b": {
+    "emoji": "🏃",
+    "label": "Jogger",
+    "value": 8
+   },
+   "unit": "mph",
+   "line": "First, you cannot easily outrun them, because these giant lizards sprint at twelve miles per hour.",
+   "key": "twelve"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🦷",
+     "text": "Serrated bite"
+    },
+    {
+     "emoji": "🩸",
+     "text": "Torn flesh"
+    },
+    {
+     "emoji": "🧪",
+     "text": "Venom flow"
+    }
+   ],
+   "cues": [
+    "teeth",
+    "flesh",
+    "venom"
+   ],
+   "line": "When sixty serrated teeth clamp down, they saw backward, ripping flesh as anticoagulant venom flows in.",
+   "key": "saw"
+  },
+  {
+   "type": "myth",
+   "myth": "Rotting mouth bacteria kills prey",
+   "fact": "Venom drops blood pressure rapidly",
+   "line": "For decades, people believed dirty bacteria caused the kill, but that is completely wrong.",
+   "key": "wrong"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦎",
+   "inner": "🧪",
+   "label": "Lower jaw venom glands",
+   "line": "Specialized glands in their lower jaw actually release toxins that stop your blood from clotting.",
+   "key": "clotting"
+  },
+  {
+   "type": "meter",
+   "emoji": "🩸",
+   "label": "BLOOD PRESSURE DROP",
+   "value": 0.95,
+   "line": "Well, your blood pressure plunges rapidly, sending your body straight into hypovolemic shock.",
+   "key": "plunges"
+  },
+  {
+   "type": "reveal",
+   "emoji": "☠️",
+   "text": "PREY DIES FROM BLOOD LOSS",
+   "line": "The craziest part? Victims do not die from poison, they simply bleed out within hours.",
+   "key": "bleed"
+  },
+  {
+   "type": "cta",
+   "emoji": "🏃",
+   "text": "COULD YOU ESCAPE IN TIME?",
+   "line": "If you saw one charging, which way would you run?",
+   "key": "charging"
+  }
+ ],
+ "sources": [
+  "Proceedings of the National Academy of Sciences (PNAS)",
+  "National Geographic",
+  "Smithsonian National Zoo"
+ ],
+ "youtube": {
+  "keyword": "komodo dragon bite",
+  "title": "What If a Komodo Dragon Bit You? It's Not Bacteria #shorts",
+  "description": "What If a Komodo Dragon Bit You? For decades, textbooks taught that Komodo dragons take down prey with filthy mouth bacteria, but modern research proved that is completely false. A Komodo dragon bite actually introduces a sophisticated anticoagulant venom that causes massive blood loss, plunging blood pressure, and shock within hours. Understanding how Komodo dragon venom works reveals one of nature's most lethal hunting strategies. Sources: PNAS, National Geographic, Smithsonian. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #komododragon #wildlife #biology #science",
+  "hashtags": [
+   "komododragon",
+   "wildlife",
+   "biology"
+  ],
+  "tags": [
+   "komodo dragon bite",
+   "what if a komodo dragon bit you",
+   "komodo dragon venom",
+   "are komodo dragons venomous",
+   "komodo dragon attack",
+   "deadliest lizards",
+   "komodo dragon vs human",
+   "how komodo dragons hunt",
+   "komodo dragon bacteria myth",
+   "science shorts",
+   "what if",
+   "animal facts",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Corrected 'hypothermic shock' to 'hypovolemic shock', refined venom mechanism to passive secretion/flow rather than pressurized injection, and changed 'instantly' to 'rapidly'.",
+ "brand": "HOW THINGS RUN"
+}
