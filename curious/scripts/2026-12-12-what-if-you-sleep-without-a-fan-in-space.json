@@ -1,0 +1,119 @@
+{
+ "topic": "Why do astronauts need a fan to sleep in space?",
+ "category": "space",
+ "slug": "2026-12-12-what-if-you-sleep-without-a-fan-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "line": "If you fall asleep in space without a fan, you might never wake up.",
+   "key": "never",
+   "emoji": "🧑‍🚀",
+   "text": "NEVER SLEEP WITHOUT A FAN"
+  },
+  {
+   "type": "zoom",
+   "line": "On Earth, the warm carbon dioxide you exhale floats up and away.",
+   "key": "exhale",
+   "emoji": "🌍",
+   "inner": "💨",
+   "label": "WARM AIR RISES"
+  },
+  {
+   "type": "myth",
+   "line": "People think air always circulates, but zero gravity kills natural convection.",
+   "key": "convection",
+   "myth": "WARM AIR RISES IN ZERO G",
+   "fact": "CONVECTION STOPS WITHOUT GRAVITY"
+  },
+  {
+   "type": "stat",
+   "line": "Without gravity, hot air will not rise at all, zero inches.",
+   "key": "rise",
+   "emoji": "🫧",
+   "value": "0",
+   "unit": "INCHES",
+   "label": "NATURAL AIRFLOW",
+   "cue": "zero"
+  },
+  {
+   "type": "steps",
+   "line": "So your own breath lingers, building an invisible toxic cloud around your nose.",
+   "key": "cloud",
+   "items": [
+    {
+     "emoji": "😮‍💨",
+     "text": "BREATHE OUT"
+    },
+    {
+     "emoji": "🫧",
+     "text": "GAS TRAPPED"
+    },
+    {
+     "emoji": "🫁",
+     "text": "OXYGEN DROPS"
+    }
+   ],
+   "cues": [
+    "breath",
+    "lingers",
+    "cloud"
+   ]
+  },
+  {
+   "type": "meter",
+   "line": "Within minutes, carbon dioxide spikes, causing pounding headaches and suffocation risk.",
+   "key": "suffocation",
+   "emoji": "⚠️",
+   "label": "CO2 POISONING RISK",
+   "value": 0.9
+  },
+  {
+   "type": "reveal",
+   "line": "The craziest part? Astronauts must strap their sleeping bags near continuous air vents.",
+   "key": "vents",
+   "emoji": "🌀",
+   "text": "FANS BLOW TOXIC BUBBLES AWAY"
+  },
+  {
+   "type": "cta",
+   "line": "Could you sleep strapped to a wall just to keep breathing?",
+   "key": "breathing",
+   "emoji": "🛌",
+   "text": "COULD YOU SLEEP LIKE THIS?"
+  }
+ ],
+ "sources": [
+  "NASA (Human Research Program / ISS Environmental Control)",
+  "Smithsonian National Air and Space Museum",
+  "European Space Agency (ESA)"
+ ],
+ "youtube": {
+  "keyword": "sleeping in space",
+  "title": "What If You Sleep in Space Without a Fan? #shorts",
+  "description": "What if you sleep in space without a fan? On Earth, natural convection sweeps warm exhaled breath away from your mouth. But in microgravity, exhaled carbon dioxide forms a stagnant, invisible bubble around your face that can quickly cause carbon dioxide poisoning and suffocation. To survive a night's rest, astronauts on the International Space Station must sleep strapped in front of constant ventilation fans. Sources: NASA, Smithsonian Air and Space Museum, ESA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "sleeping in space",
+   "sleep in space without a fan",
+   "what happens if you sleep in space",
+   "astronaut sleeping station",
+   "carbon dioxide in space",
+   "how do astronauts sleep",
+   "microgravity convection",
+   "international space station",
+   "space science",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "astronaut breathing",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected 'rushing air vents' to continuous airflow (ISS ventilation is gentle, ~0.1-0.2 m/s) and changed 'sudden suffocation' to suffocation risk.",
+ "brand": "CURIOUS UNIVERSE"
+}
