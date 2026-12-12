@@ -16,3 +16,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-11 | Teaspoon of neutron star on Earth | deep-dive | What If a Teaspoon of Neutron Star Hit Earth? #shorts | https://www.youtube.com/watch?v=Sp6_-wBHCZ8
 - 2026-12-12 | Why does your foot fall asleep? | gh-template | Why Does Your Foot Fall Asleep? It's Not Blood #shorts | https://www.youtube.com/watch?v=_iYkuosTzEc
 - 2026-12-12 | Why do astronauts need a fan to sleep in space? | gh-template | What If You Sleep in Space Without a Fan? #shorts | https://www.youtube.com/watch?v=WkdRVQTenLI
+- 2026-12-12 | Washington Monument two colors / construction halted 1850s (money, Civil War), ~20 years idle, new quarry marble aged differently, color line ~150 ft; 100-oz aluminum tip as pricey as silver in 1884 | deep-dive | Why Is the Washington Monument Two Colors? #shorts | https://www.youtube.com/watch?v=m_fr5gA5Z-Y
