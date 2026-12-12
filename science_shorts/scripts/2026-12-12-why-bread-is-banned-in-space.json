@@ -1,0 +1,119 @@
+{
+ "topic": "Why is bread banned in space?",
+ "category": "space",
+ "slug": "2026-12-12-why-bread-is-banned-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🍞",
+   "text": "WHY BREAD IS BANNED IN SPACE",
+   "line": "Why is normal sandwich bread generally avoided on spaceflight?",
+   "key": "spaceflight"
+  },
+  {
+   "type": "journey",
+   "from": "🥪",
+   "to": "🚀",
+   "label": "SMUGGLED TO ORBIT",
+   "line": "In nineteen sixty-five, an astronaut smuggled a corned beef sandwich into space.",
+   "key": "smuggled"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🥪",
+   "inner": "👀",
+   "label": "TINY CRUMB DANGER",
+   "line": "The moment he took a bite, tiny dry crumbs floated everywhere.",
+   "key": "crumbs"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "CABIN HAZARD",
+   "value": 0.85,
+   "line": "In zero gravity, crumbs don't settle; they can drift into astronauts' eyes.",
+   "key": "eyes"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🍞",
+    "label": "BREAD",
+    "value": 1000
+   },
+   "b": {
+    "emoji": "🌮",
+    "label": "TORTILLA",
+    "value": 0
+   },
+   "unit": "crumbs",
+   "line": "Worse, loose crumbs can get into equipment vents and electrical panels.",
+   "key": "electrical"
+  },
+  {
+   "type": "stat",
+   "emoji": "🏛️",
+   "value": "1965",
+   "unit": "YEAR",
+   "label": "NASA REVIEW",
+   "cue": "hearing",
+   "line": "NASA administrators reviewed the incident, leading to a shift in space food.",
+   "key": "administrators"
+  },
+  {
+   "type": "myth",
+   "myth": "NO SANDWICHES IN SPACE",
+   "fact": "TORTILLAS ARE APPROVED",
+   "line": "Most people think astronauts can't eat sandwiches, but they actually do.",
+   "key": "sandwiches"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌮",
+   "text": "NASA REPLACED BREAD WITH TORTILLAS",
+   "line": "The cool part? NASA uses flour tortillas because they produce far fewer crumbs.",
+   "key": "tortillas"
+  },
+  {
+   "type": "cta",
+   "emoji": "🥪",
+   "text": "COULD YOU GIVE UP BREAD?",
+   "line": "Could you survive months eating only tortillas, or would you miss fresh bread?",
+   "key": "bread"
+  }
+ ],
+ "sources": [
+  "NASA History Division",
+  "Smithsonian National Air and Space Museum",
+  "Space.com"
+ ],
+ "youtube": {
+  "keyword": "why is bread banned in space",
+  "title": "Why Bread Is Avoided in Space: Floating Crumbs #shorts",
+  "description": "Why is bread avoided in space? In 1965, astronaut John Young smuggled a corned beef sandwich aboard Gemini 3. In microgravity, loose bread crumbs float freely, posing hazards by irritating eyes and drifting into instruments. NASA subsequently turned to flour tortillas as a low-crumb space food alternative. Sources: NASA History Division, Smithsonian National Air and Space Museum. Subscribe for more science shorts.\n\n#shorts #space #nasa #astronaut #science",
+  "hashtags": [
+   "space",
+   "nasa",
+   "astronaut"
+  ],
+  "tags": [
+   "why is bread banned in space",
+   "bread in space",
+   "astronaut food",
+   "space food",
+   "gemini 3 corned beef sandwich",
+   "can you eat bread in space",
+   "nasa space food",
+   "why astronauts eat tortillas",
+   "microgravity hazards",
+   "space science",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Corrected exaggerated claims about congressional hearings and catastrophic fires to reflect accurate historical records and safety concerns.",
+ "brand": "HOW THINGS RUN"
+}
