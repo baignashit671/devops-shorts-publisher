@@ -1,0 +1,128 @@
+{
+ "topic": "Why did firefighters spray the Gateway Arch with cold water to finish it?",
+ "category": "engineering",
+ "slug": "2026-12-12-why-firefighters-sprayed-the-gateway-arch",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏗️",
+   "text": "HOW WAS THE ARCH FINISHED?",
+   "line": "How did builders fit the final piece of the Gateway Arch?",
+   "key": "final"
+  },
+  {
+   "type": "stat",
+   "emoji": "📐",
+   "value": "630",
+   "unit": "ft",
+   "label": "MONUMENT HEIGHT",
+   "cue": "six",
+   "line": "In nineteen sixty-five, two separate legs rose six hundred thirty feet into the sky.",
+   "key": "sixty-five"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "☀️",
+    "label": "HOT LEG",
+    "value": 5
+   },
+   "b": {
+    "emoji": "☁️",
+    "label": "GAP ERROR",
+    "value": 0
+   },
+   "unit": "in",
+   "line": "Well, the morning sun heated the south leg, expanding the steel by five whole inches.",
+   "key": "expanding"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "MISALIGNMENT RISK",
+   "value": 0.95,
+   "line": "That meant the gap was suddenly too narrow to slide the ten-ton keystone in.",
+   "key": "ten-ton"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🚒",
+     "text": "Call Firefighters"
+    },
+    {
+     "emoji": "🌊",
+     "text": "Pump Cold Water"
+    },
+    {
+     "emoji": "🔩",
+     "text": "Shrink Steel Gap"
+    }
+   ],
+   "cues": [
+    "firefighters",
+    "sprayed",
+    "shrank"
+   ],
+   "line": "So engineers called city firefighters, who sprayed thousands of gallons of water until the metal shrank.",
+   "key": "firefighters"
+  },
+  {
+   "type": "zoom",
+   "emoji": "📐",
+   "inner": "🔬",
+   "label": "THERMAL CONTRACTION",
+   "line": "Cooling the steel contracted the metal, widening the opening just enough for a flawless fit.",
+   "key": "contracted"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🏆",
+   "text": "A FLAWLESS FIT",
+   "line": "Once it slipped into position, workers bolted and welded the keystone, fusing both legs into a seamless arch.",
+   "key": "seamless"
+  },
+  {
+   "type": "cta",
+   "emoji": "👀",
+   "text": "WOULD YOU GO UP?",
+   "line": "Have you ever ridden the tiny tram inside the Gateway Arch?",
+   "key": "tram"
+  }
+ ],
+ "sources": [
+  "National Park Service (NPS.gov Gateway Arch History)",
+  "Smithsonian Magazine",
+  "St. Louis Post-Dispatch Historical Archives"
+ ],
+ "youtube": {
+  "keyword": "Gateway Arch construction",
+  "title": "Why Did Firefighters Spray the Gateway Arch? #shorts",
+  "description": "Why did firefighters spray the Gateway Arch during construction? When workers built the six hundred thirty-foot St. Louis Gateway Arch in 1965, the two towering steel legs met at the very top without center scaffolding. But on the day they tried to install the final keystone piece, the morning sun heated the south leg, expanding the steel by five inches and blocking the gap. To save the project, city firefighters blasted the structure with cold water to shrink the metal into place.\n\nSources: National Park Service, Smithsonian Magazine, St. Louis Post-Dispatch.\n\nSubscribe to How Things Run for a new science Short every day.\n\n#shorts #gatewayarch #engineering #history #science",
+  "hashtags": [
+   "gatewayarch",
+   "engineering",
+   "history"
+  ],
+  "tags": [
+   "gateway arch construction",
+   "how was the gateway arch built",
+   "gateway arch keystone",
+   "why did firefighters spray the gateway arch",
+   "st louis arch engineering",
+   "gateway arch final piece",
+   "thermal expansion steel",
+   "engineering marvels",
+   "famous us structures",
+   "american monuments",
+   "science shorts",
+   "what if",
+   "how things run",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected false claims that the keystone was installed without welds and that the arch never moved again; clarified physics phrasing around atomic contraction and gap narrowing.",
+ "brand": "HOW THINGS RUN"
+}
