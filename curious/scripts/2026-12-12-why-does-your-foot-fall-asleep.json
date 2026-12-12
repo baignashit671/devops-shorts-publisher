@@ -1,0 +1,118 @@
+{
+ "topic": "Why does your foot fall asleep?",
+ "category": "body",
+ "slug": "2026-12-12-why-does-your-foot-fall-asleep",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦶",
+   "text": "WHY DOES YOUR FOOT FALL ASLEEP?",
+   "line": "Ever stood up and your foot felt like buzzing static television?",
+   "key": "static"
+  },
+  {
+   "type": "myth",
+   "myth": "CUT OFF BLOOD CIRCULATION",
+   "fact": "SQUISHED A NERVE CABLE",
+   "line": "Most people blame cut-off blood circulation, but your blood was flowing just fine.",
+   "key": "circulation"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦵",
+   "inner": "⚡",
+   "label": "COMPRESSED PERIPHERAL NERVE",
+   "line": "Sitting cross-legged actually pinches a peripheral nerve like a kinked garden hose.",
+   "key": "pinches"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧠",
+   "value": "0",
+   "unit": "SIGNALS",
+   "label": "BRAIN RECEIVES NOTHING",
+   "cue": "zero",
+   "line": "With nerve pathways squished flat, zero sensory signals reach your brain, causing total numbness.",
+   "key": "numbness"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛋️",
+     "text": "UNCROSS LEGS"
+    },
+    {
+     "emoji": "🫁",
+     "text": "OXYGEN RETURNS"
+    },
+    {
+     "emoji": "⚡",
+     "text": "NEURONS MISFIRE"
+    }
+   ],
+   "cues": [
+    "uncross",
+    "oxygen",
+    "reboot"
+   ],
+   "line": "Once you uncross, pressure lifts and your slumbering nerve fibers rapidly reboot.",
+   "key": "reboot"
+  },
+  {
+   "type": "meter",
+   "emoji": "📌",
+   "label": "PARESTHESIA LEVEL",
+   "value": 0.85,
+   "line": "Waking neurons fire completely out of sync, flooding your brain with false prickles.",
+   "key": "prickles"
+  },
+  {
+   "type": "reveal",
+   "emoji": "📺",
+   "text": "NERVES ARE JUST REBOOTING",
+   "line": "The craziest part? That awful pins and needles sensation is just your nerve rebooting.",
+   "key": "rebooting"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "HOW LONG DOES IT TAKE?",
+   "line": "How many seconds does your foot take to stop buzzing like static television?",
+   "key": "seconds"
+  }
+ ],
+ "sources": [
+  "National Institute of Neurological Disorders and Stroke (NINDS)",
+  "Cleveland Clinic",
+  "Mayo Clinic"
+ ],
+ "youtube": {
+  "keyword": "why does your foot fall asleep",
+  "title": "Why Does Your Foot Fall Asleep? It's Not Blood #shorts",
+  "description": "Why does your foot fall asleep when you sit in an awkward position? Most people think you cut off blood circulation, but your arteries are doing fine. You actually pinched a peripheral nerve, temporarily blocking sensory signals from reaching the spinal cord. When the pressure lifts, the flood of misfiring signals causes the prickly pins and needles sensation known as paresthesia.\n\nSources: NINDS, Cleveland Clinic, Mayo Clinic.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #sciencefacts #neurology #science",
+  "hashtags": [
+   "humanbody",
+   "sciencefacts",
+   "neurology"
+  ],
+  "tags": [
+   "why does your foot fall asleep",
+   "pins and needles sensation",
+   "why do legs fall asleep",
+   "what is paresthesia",
+   "pinched nerve in leg",
+   "human body facts",
+   "everyday science questions",
+   "why does my arm go numb",
+   "numb foot tingling",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Changed sciatic nerve to peripheral nerve for general accuracy, and adjusted one line about oxygen/violently rebooting to pressure lifts/rapidly reboot.",
+ "brand": "CURIOUS UNIVERSE"
+}

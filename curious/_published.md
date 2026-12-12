@@ -14,3 +14,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-11 | What happens if two pieces of metal touch in space? | gh-template | What If Two Metals Touch in Space? Cold Welding #shorts | https://www.youtube.com/watch?v=spoNXInIaXE
 - 2026-12-11 | Why does the Empire State Building have a spire? | gh-template | Why the Empire State Building Has a Spire #shorts | https://www.youtube.com/watch?v=n4k6WtO9QNE
 - 2026-12-11 | Teaspoon of neutron star on Earth | deep-dive | What If a Teaspoon of Neutron Star Hit Earth? #shorts | https://www.youtube.com/watch?v=Sp6_-wBHCZ8
+- 2026-12-12 | Why does your foot fall asleep? | gh-template | Why Does Your Foot Fall Asleep? It's Not Blood #shorts | https://www.youtube.com/watch?v=_iYkuosTzEc
