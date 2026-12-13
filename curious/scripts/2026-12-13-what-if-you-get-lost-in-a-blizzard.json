@@ -1,0 +1,110 @@
+{
+ "topic": "What If You Get Lost in a Whiteout Blizzard?",
+ "category": "survival",
+ "slug": "2026-12-13-what-if-you-get-lost-in-a-blizzard",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "❄️",
+   "text": "LOST IN A WHITEOUT BLIZZARD?",
+   "line": "LOST IN A WHITEOUT BLIZZARD?",
+   "key": "WHITEOUT"
+  },
+  {
+   "type": "stat",
+   "emoji": "💨",
+   "value": "35",
+   "unit": "mph",
+   "label": "Minimum Wind Speed",
+   "cue": "thirty",
+   "line": "When wind speeds hit thirty five miles per hour and snow blinds your vision completely, everything turns white.",
+   "key": "completely"
+  },
+  {
+   "type": "steps",
+   "emoji": "🛑",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "Stop moving now"
+    },
+    {
+     "emoji": "🧥",
+     "text": "Zip up tight"
+    },
+    {
+     "emoji": "⛺",
+     "text": "Build snow cave"
+    }
+   ],
+   "cues": [
+    "stop",
+    "zip",
+    "build"
+   ],
+   "line": "If you keep walking, you will wander in circles, so stop moving, zip up your gear, and build a shelter.",
+   "key": "walking"
+  },
+  {
+   "type": "myth",
+   "myth": "Keep walking to stay warm",
+   "fact": "Walking causes fatal exhaustion",
+   "line": "Never keep walking to warm up, because pushing forward causes fatal exhaustion.",
+   "key": "exhaustion"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌡️",
+   "label": "DISORIENTATION SPEED",
+   "value": 0.9,
+   "line": "Sensory deprivation hits fast in a whiteout, making up and down completely impossible to tell apart.",
+   "key": "deprivation"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🕳️",
+   "text": "Snow caves stay thirty degrees warmer",
+   "line": "Snow caves stay thirty degrees warmer",
+   "key": "degrees"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Could you survive a winter whiteout?",
+   "line": "Could you survive a winter whiteout?",
+   "key": "whiteout"
+  }
+ ],
+ "sources": [
+  "National Weather Service",
+  "NPS Winter Survival Guide",
+  "CDC Extreme Cold Guide"
+ ],
+ "youtube": {
+  "keyword": "what to do in a blizzard",
+  "title": "What If You Get Lost in a Whiteout Blizzard? The 35 MPH #shorts",
+  "description": "What If You Get Lost in a Whiteout Blizzard? When high winds and heavy snow erase the horizon, spatial disorientation sets in within minutes. Discover the critical survival steps you need to take when you are trapped in winter weather, why walking will drain your energy too fast, and how a simple snow cave can keep you alive. Learn essential winter survival science and what to do in a blizzard before heading into freezing backcountry. Sources: National Weather Service, NPS. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #survival #blizzard #winter #science",
+  "hashtags": [
+   "survival",
+   "blizzard",
+   "winter"
+  ],
+  "tags": [
+   "what to do in a blizzard",
+   "survival science",
+   "winter survival tips",
+   "whiteout blizzard",
+   "snow cave survival",
+   "extreme cold weather",
+   "hypothermia prevention",
+   "backcountry safety",
+   "weather survival",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "brand": "CURIOUS UNIVERSE"
+}
