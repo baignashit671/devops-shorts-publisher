@@ -1,0 +1,129 @@
+{
+ "topic": "Why do you jerk awake right as you fall asleep?",
+ "category": "body",
+ "slug": "2026-12-13-why-do-you-jerk-awake",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🛏️",
+   "text": "WHY DO YOU JERK AWAKE?",
+   "line": "Ever jerk violently awake right as you start falling asleep?",
+   "key": "violently"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "70",
+   "unit": "%",
+   "label": "EXPERIENCE HYPNIC JERKS",
+   "cue": "seventy",
+   "line": "Up to seventy percent of people get these sudden jolts, called hypnic jerks.",
+   "key": "jolts"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧠",
+   "inner": "⚡",
+   "label": "RETICULAR ACTIVATING SYSTEM",
+   "line": "Inside your brain, two competing neural networks battle for control of your consciousness.",
+   "key": "battle"
+  },
+  {
+   "type": "myth",
+   "myth": "YOUR HEART MOMENTARILY STOPPED",
+   "fact": "IT IS JUST A TWITCH",
+   "line": "People often panic that their heart stopped, but your heart is beating just fine.",
+   "key": "panic"
+  },
+  {
+   "type": "journey",
+   "from": "👁️",
+   "to": "💤",
+   "label": "AWAKE TO ASLEEP",
+   "line": "Usually, calming neurotransmitters smoothly switch off motor control so your body stays motionless.",
+   "key": "smoothly"
+  },
+  {
+   "type": "meter",
+   "emoji": "☕",
+   "label": "TWITCH RISK FACTOR",
+   "value": 0.85,
+   "line": "If you are stressed or had late caffeine, that delicate chemical transition glitches.",
+   "key": "glitches"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌲",
+   "text": "AN ANCIENT TREE REFLEX?",
+   "line": "One leading theory suggests your brain misinterprets sudden limpness as falling from trees.",
+   "key": "falling"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🧠",
+     "text": "BRAIN PANICS"
+    },
+    {
+     "emoji": "⚡",
+     "text": "SIGNALS SHOOT"
+    },
+    {
+     "emoji": "🦵",
+     "text": "LIMBS FLINCH"
+    }
+   ],
+   "cues": [
+    "panic",
+    "shoots",
+    "limbs"
+   ],
+   "line": "In panic, your brain shoots emergency signals down your spine, flinging your limbs out.",
+   "key": "flinging"
+  },
+  {
+   "type": "cta",
+   "emoji": "😴",
+   "text": "DO YOU TWITCH AWAKE OFTEN?",
+   "line": "Do you jerk awake whenever you feel exhausted?",
+   "key": "exhausted"
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic",
+  "American Academy of Sleep Medicine",
+  "Sleep Foundation",
+  "National Institutes of Health"
+ ],
+ "youtube": {
+  "keyword": "why do you jerk awake",
+  "title": "Why Do You Jerk Awake as You Fall Asleep? #shorts",
+  "description": "Why do you jerk awake right as you drift off? That sudden shock is called a hypnic jerk, and up to 70 percent of people experience it. When you enter light sleep, your brain attempts to relax your muscles so you rest peacefully. But if stress or caffeine interrupts that transition, a leading evolutionary theory suggests your nervous system misreads the rapid loss of muscle tension as falling from a tree, firing a frantic reflex to catch yourself. Sources: Cleveland Clinic, American Academy of Sleep Medicine, NIH. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #sleepscience #hypnicjerk #humanbody #science",
+  "hashtags": [
+   "sleepscience",
+   "hypnicjerk",
+   "humanbody"
+  ],
+  "tags": [
+   "why do you jerk awake",
+   "why do you twitch when falling asleep",
+   "hypnic jerk explained",
+   "sleep twitches",
+   "myoclonic jerk",
+   "why do i feel like im falling asleep",
+   "falling asleep sensation",
+   "sleep science",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "brain facts",
+   "sleep reflex",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Clarified that competing sleep/wake systems span the brain (not brainstem alone) and framed the primate tree-fall concept accurately as a leading evolutionary theory rather than an established fact.",
+ "brand": "HOW THINGS RUN"
+}
