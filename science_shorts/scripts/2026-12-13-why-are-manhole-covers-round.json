@@ -1,0 +1,127 @@
+{
+ "topic": "Why are manhole covers round?",
+ "category": "engineering",
+ "slug": "2026-12-13-why-are-manhole-covers-round",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🕳️",
+   "text": "WHY ARE MANHOLE COVERS ROUND?",
+   "line": "Ever wonder why street manhole covers are round and almost never square?",
+   "key": "square"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚖️",
+   "value": "300",
+   "unit": "lbs",
+   "label": "LID WEIGHT",
+   "cue": "three",
+   "line": "Each heavy cast-iron lid can weigh up to three hundred pounds.",
+   "key": "heavy"
+  },
+  {
+   "type": "myth",
+   "myth": "ROUND HOLES ARE EASIER TO DIG",
+   "fact": "GEOMETRY SAVES WORKERS' LIVES",
+   "line": "Most people assume round holes are just cheaper or easier to dig.",
+   "key": "cheaper"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "⏹️",
+    "label": "SQUARE HOLE",
+    "value": 1.4
+   },
+   "b": {
+    "emoji": "⏺️",
+    "label": "ROUND HOLE",
+    "value": 1.0
+   },
+   "unit": "ratio",
+   "line": "Well, tilted into the opening's wider diagonal, a square lid can slip right through.",
+   "key": "opening's"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "DROP RISK",
+   "value": 0.05,
+   "line": "If a square lid fell, it could crush a sewer worker below.",
+   "key": "crush"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔄",
+     "text": "CANNOT FALL"
+    },
+    {
+     "emoji": "🛞",
+     "text": "EASY TO ROLL"
+    },
+    {
+     "emoji": "🎯",
+     "text": "FITS ANY ANGLE"
+    }
+   ],
+   "cues": [
+    "fall",
+    "rolls",
+    "angle"
+   ],
+   "line": "A circular lid cannot fall through, rolls easily without lifting, and fits at every angle.",
+   "key": "circular"
+  },
+  {
+   "type": "reveal",
+   "emoji": "📐",
+   "text": "CONSTANT DIAMETER STOPS EVERY FALL",
+   "line": "The craziest part? Because circles have constant width, dropping one inside is mathematically impossible.",
+   "key": "impossible"
+  },
+  {
+   "type": "cta",
+   "emoji": "🏙️",
+   "text": "HAVE YOU SEEN A SQUARE ONE?",
+   "line": "So next time you walk across one, ask yourself...",
+   "key": "walk"
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine",
+  "American Society of Civil Engineers",
+  "Encyclopaedia Britannica"
+ ],
+ "youtube": {
+  "keyword": "why are manhole covers round",
+  "title": "Why Are Manhole Covers Round? It Saves Lives #shorts",
+  "description": "Why are manhole covers round? If you have ever looked down at a city street, you might wonder why almost every sewer lid is a circle instead of a square. The main reason comes down to geometry and safety. A square manhole cover tilted along the hole's diagonal can easily slip through and crush a worker below, but a circular lid has a constant diameter in every direction, making it physically impossible to fall in. It also lets workers roll three hundred pounds of cast iron instead of lifting it. Sources: Smithsonian, American Society of Civil Engineers. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #engineering #science #inventions",
+  "hashtags": [
+   "engineering",
+   "science",
+   "inventions"
+  ],
+  "tags": [
+   "why are manhole covers round",
+   "manhole cover shape",
+   "why manhole covers are circular",
+   "engineering marvels",
+   "civil engineering facts",
+   "how city sewers work",
+   "science shorts",
+   "what if",
+   "city infrastructure secrets",
+   "urban engineering",
+   "geometry in real life",
+   "surprising history facts",
+   "how things run",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected the geometry explanation: a square lid falls through when tilted because the hole's diagonal is 1.4x wider than the lid's edges.",
+ "brand": "HOW THINGS RUN"
+}

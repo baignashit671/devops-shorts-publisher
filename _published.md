@@ -109,3 +109,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-13 | Why we get goosebumps / arrector pili, leftover from fur, 2020 Harvard nerve wakes hair stem cells, cold mice grow new hair | deep-dive | Why Do We Get Goosebumps? It's Your Lost Fur #shorts | https://www.youtube.com/watch?v=cFBTmHjnlWQ
 - 2026-12-13 | Why do you jerk awake right as you fall asleep? | gh-template | Why Do You Jerk Awake as You Fall Asleep? #shorts | https://www.youtube.com/watch?v=iY5BtUfzZ3M
 - 2026-12-13 | Why do astronaut fingernails fall off after spacewalks? | gh-template | Why Do Astronauts Lose Their Fingernails? The Gloves #shorts | https://www.youtube.com/watch?v=HQTrhYlTebw
+- 2026-12-13 | Why are manhole covers round? | gh-template | Why Are Manhole Covers Round? It Saves Lives #shorts | https://www.youtube.com/watch?v=T5PVamOPBdU
