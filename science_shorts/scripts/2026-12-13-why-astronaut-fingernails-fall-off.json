@@ -1,0 +1,119 @@
+{
+ "topic": "Why do astronaut fingernails fall off after spacewalks?",
+ "category": "space",
+ "slug": "2026-12-13-why-astronaut-fingernails-fall-off",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧑‍🚀",
+   "text": "WHY DO ASTRONAUT FINGERNAILS FALL OFF?",
+   "line": "Why do astronauts frequently lose their fingernails after going on a spacewalk?",
+   "key": "fingernails"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧤",
+   "inner": "🩸",
+   "label": "SUIT PRESSURE",
+   "line": "Well, inside a spacesuit, pressurized gloves push against the vacuum of space.",
+   "key": "pressurized"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "8",
+   "unit": "HOURS",
+   "label": "TIME UNDER PRESSURE",
+   "cue": "eight",
+   "line": "For up to eight hours, you constantly fight that stiff, inflated rubber.",
+   "key": "fight"
+  },
+  {
+   "type": "meter",
+   "emoji": "🖐️",
+   "label": "FINGERTIP CRUSH FORCE",
+   "value": 0.85,
+   "line": "Every time you grip a handrail, rigid caps pinch your fingertips.",
+   "key": "pinch"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "Blood cut off"
+    },
+    {
+     "emoji": "🩸",
+     "text": "Blisters form"
+    },
+    {
+     "emoji": "💥",
+     "text": "Nail pops off"
+    }
+   ],
+   "cues": [
+    "cuts",
+    "blisters",
+    "detach"
+   ],
+   "line": "This cuts off blood flow, causes blood blisters, and forces nails to detach.",
+   "key": "detach"
+  },
+  {
+   "type": "myth",
+   "myth": "Caused by space radiation",
+   "fact": "Crushed by stiff gloves",
+   "line": "It is not radiation, but brutal mechanical crushing called astronaut onycholysis.",
+   "key": "crushing"
+  },
+  {
+   "type": "reveal",
+   "emoji": "✂️",
+   "text": "SOME PULLED DAMAGED NAILS OFF",
+   "line": "The craziest part? Some astronauts have actually pulled loose nails completely off so they would not catch inside the glove.",
+   "key": "astronauts"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚀",
+   "text": "WOULD YOU SACRIFICE YOUR NAILS?",
+   "line": "Would you sacrifice your nails for orbit, or still wonder...",
+   "key": "orbit"
+  }
+ ],
+ "sources": [
+  "NASA Technical Reports Server (EVA Glove Induced Hand Trauma)",
+  "National Geographic (Why Spacewalks Make Astronauts' Fingernails Fall Off)",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "astronaut fingernails fall off",
+  "title": "Why Do Astronauts Lose Their Fingernails? The Gloves #shorts",
+  "description": "Why do astronaut fingernails fall off after spacewalks? When astronauts step outside the International Space Station, their pressurized spacesuit gloves fight against the harsh vacuum of space. Bending stiff glove joints for up to eight hours crushes the fingertips, causing a painful condition known as astronaut onycholysis where fingernails detach from the nail bed. To avoid having damaged nails painfully catch inside the gloves, some spacewalkers have even pulled loose nails off. Sources: NASA, National Geographic, Smithsonian Magazine. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #astronaut #space #nasa #science",
+  "hashtags": [
+   "astronaut",
+   "space",
+   "nasa"
+  ],
+  "tags": [
+   "astronaut fingernails fall off",
+   "why do astronauts lose their fingernails",
+   "astronaut fingernails",
+   "spacewalk glove injury",
+   "what happens in space",
+   "nasa spacewalk",
+   "space science",
+   "astronaut injuries",
+   "astronaut onycholysis",
+   "space suit pressure",
+   "how things run",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected the oxymoron 'SUIT VACUUM PRESSURE' to 'SUIT PRESSURE', and debunked the exaggerated claim that astronauts rip healthy nails off before launch (they occasionally remove damaged or loose nails to prevent painful snagging in gloves).",
+ "brand": "HOW THINGS RUN"
+}
