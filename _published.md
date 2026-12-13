@@ -111,3 +111,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-13 | Why do astronaut fingernails fall off after spacewalks? | gh-template | Why Do Astronauts Lose Their Fingernails? The Gloves #shorts | https://www.youtube.com/watch?v=HQTrhYlTebw
 - 2026-12-13 | Why are manhole covers round? | gh-template | Why Are Manhole Covers Round? It Saves Lives #shorts | https://www.youtube.com/watch?v=T5PVamOPBdU
 - 2026-12-13 | Lick a frozen pole / tongue sticks: metal conducts heat up to 400x better, spit freezes into pits; pig tongue tests tore >50% of pulls; pour warm not hot water; A Christmas Story pole was plastic with a hidden vacuum | deep-dive | What If You Lick a Frozen Pole? It's Real #shorts | https://www.youtube.com/watch?v=YpBq3Cg2Noc
+- 2026-12-13 | fire ant swarm attack / stings and living rafts | deep-dive | What If a Fire Ant Swarm Attacked You? #shorts | https://www.youtube.com/watch?v=e89XQuGFxeU
