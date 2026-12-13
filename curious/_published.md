@@ -18,3 +18,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-12 | Why do astronauts need a fan to sleep in space? | gh-template | What If You Sleep in Space Without a Fan? #shorts | https://www.youtube.com/watch?v=WkdRVQTenLI
 - 2026-12-12 | Washington Monument two colors / construction halted 1850s (money, Civil War), ~20 years idle, new quarry marble aged differently, color line ~150 ft; 100-oz aluminum tip as pricey as silver in 1884 | deep-dive | Why Is the Washington Monument Two Colors? #shorts | https://www.youtube.com/watch?v=m_fr5gA5Z-Y
 - 2026-12-13 | What If You Get Lost in a Whiteout Blizzard? | gh-template | What If You Get Lost in a Whiteout Blizzard? The 35 MPH #shorts | https://www.youtube.com/watch?v=wT1tBEsLF60
+- 2026-12-13 | What happens if you tilt your head back during a nosebleed? | gh-template | What Happens If You Tilt Back a Nosebleed? #shorts | https://www.youtube.com/watch?v=i3bNUmk1k2Y

@@ -1,0 +1,127 @@
+{
+ "topic": "What happens if you tilt your head back during a nosebleed?",
+ "category": "body",
+ "slug": "2026-12-13-what-happens-if-you-tilt-back-a-nosebleed",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🩸",
+   "text": "NEVER TILT BACK A NOSEBLEED",
+   "line": "When your nose bleeds, your first instinct is tilting your head back.",
+   "key": "instinct"
+  },
+  {
+   "type": "myth",
+   "myth": "Tilt head back to stop blood",
+   "fact": "Lean forward to protect airway",
+   "line": "We were all taught that, but doctors warn it is dangerously wrong.",
+   "key": "wrong"
+  },
+  {
+   "type": "journey",
+   "from": "👃",
+   "to": "🫁",
+   "label": "BLOOD REROUTED DOWNWARD",
+   "line": "Tilting back never stops bleeding; it just reroutes blood down your throat.",
+   "key": "throat"
+  },
+  {
+   "type": "stat",
+   "emoji": "🤢",
+   "value": "2",
+   "unit": "tbsp",
+   "label": "CAN TRIGGER NAUSEA",
+   "cue": "tablespoons",
+   "line": "Just two tablespoons of swallowed blood can trigger severe stomach nausea.",
+   "key": "nausea"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🫁",
+   "inner": "CHOKING RISK",
+   "label": "ASPIRATION HAZARD",
+   "line": "Worse, that pooled blood can slide past your vocal cords into your lungs.",
+   "key": "lungs"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🙇",
+     "text": "Lean Forward"
+    },
+    {
+     "emoji": "😮",
+     "text": "Mouth Breathe"
+    },
+    {
+     "emoji": "🤏",
+     "text": "Pinch Nostrils"
+    }
+   ],
+   "cues": [
+    "forward",
+    "mouth",
+    "pinch"
+   ],
+   "line": "Instead, lean forward, breathe through your mouth, and pinch your soft nostrils.",
+   "key": "forward"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "10",
+   "unit": "min",
+   "label": "FULL PRESSURE TIME",
+   "cue": "ten",
+   "line": "Hold tight for ten full minutes so a firm clot can seal it.",
+   "key": "minutes"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🩸",
+   "text": "BLEEDING STARTS AT THE FRONT",
+   "line": "The craziest part? Ninety percent of nosebleeds start right at the front septum.",
+   "key": "front"
+  },
+  {
+   "type": "cta",
+   "emoji": "🙋",
+   "text": "WERE YOU TAUGHT TO TILT?",
+   "line": "Did your parents make you tilt your head back when you bled?",
+   "key": "parents"
+  }
+ ],
+ "sources": [
+  "Mayo Clinic",
+  "American Academy of Otolaryngology",
+  "Harvard Health Publishing",
+  "MedlinePlus"
+ ],
+ "youtube": {
+  "keyword": "nosebleed tilt head back",
+  "title": "What Happens If You Tilt Back a Nosebleed? #shorts",
+  "description": "What happens if you tilt back a nosebleed? Tilting your head back during a bloody nose does not stop bleeding at all. Instead, gravity pulls blood straight down your throat into your digestive tract and airway. Swallowing blood severely irritates your stomach lining, causing nausea and vomiting, while breathing it in creates a dangerous choking risk. To safely stop a nosebleed, lean slightly forward and pinch the soft part of your nostrils continuously for ten minutes.\n\nSources: Mayo Clinic, Harvard Health, MedlinePlus.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #nosebleed #humanbody #firstaid #science",
+  "hashtags": [
+   "nosebleed",
+   "humanbody",
+   "firstaid"
+  ],
+  "tags": [
+   "nosebleed tilt head back",
+   "how to stop a nosebleed",
+   "why not tilt head back nosebleed",
+   "what happens if you swallow blood",
+   "bloody nose first aid",
+   "nosebleed myth",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Changed 'will trigger violent stomach nausea' to 'can trigger severe stomach nausea' to avoid overstating certainty, and corrected 'front tip' to anatomical 'front septum' (Kiesselbach's plexus).",
+ "brand": "CURIOUS UNIVERSE"
+}
