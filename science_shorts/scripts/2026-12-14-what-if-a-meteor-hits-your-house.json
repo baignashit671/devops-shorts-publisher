@@ -1,0 +1,129 @@
+{
+ "topic": "What happens if a meteor hits your house?",
+ "category": "space",
+ "slug": "2026-12-14-what-if-a-meteor-hits-your-house",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☄️",
+   "text": "METEOR HIT YOUR HOUSE",
+   "line": "What happens if a space rock crashes right through your roof?",
+   "key": "roof"
+  },
+  {
+   "type": "stat",
+   "emoji": "🚀",
+   "value": "25",
+   "unit": "thousand mph",
+   "label": "average entry speed",
+   "line": "Most meteors burn up in the atmosphere, but some survive to hit earth at twenty five thousand miles per hour.",
+   "cue": "thousand",
+   "key": "atmosphere"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🥔",
+    "label": "typical size",
+    "value": 1.0
+   },
+   "b": {
+    "emoji": "🚗",
+    "label": "rare giant",
+    "value": 10.0
+   },
+   "unit": "scale",
+   "line": "A house impact usually involves a rock the size of a potato rather than a giant boulder.",
+   "cue": "potato",
+   "key": "involves"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💥",
+     "text": "shatters ceiling"
+    },
+    {
+     "emoji": "🔥",
+     "text": "warm surface"
+    },
+    {
+     "emoji": "🚓",
+     "text": "police called"
+    }
+   ],
+   "cues": [
+    "ceiling",
+    "surface",
+    "called"
+   ],
+   "line": "It punches through your ceiling, lands warm on the floor, and leaves experts baffled.",
+   "key": "floor"
+  },
+  {
+   "type": "myth",
+   "myth": "Meteors are always burning hot",
+   "fact": "Meteorites are usually just warm, not freezing cold",
+   "line": "People think space rocks are glowing hot when they land, but they are often just warm to the touch.",
+   "key": "glowing"
+  },
+  {
+   "type": "meter",
+   "emoji": "🎲",
+   "label": "ODDS OF HOUSE HIT",
+   "value": 0.05,
+   "line": "The statistical odds of your specific home getting hit are roughly one in several million.",
+   "cue": "million",
+   "key": "statistical"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💰",
+   "text": "Meteorites usually belong to the homeowner",
+   "line": "The craziest part is that if it hits your house, legally the space rock generally belongs to you.",
+   "key": "you"
+  },
+  {
+   "type": "cta",
+   "emoji": "🏠",
+   "text": "Would you keep the space rock?",
+   "line": "Would you keep the space rock or sell it to a museum?",
+   "key": "museum"
+  }
+ ],
+ "sources": [
+  "NASA Near Earth Object Program",
+  "Smithsonian National Museum of Natural History",
+  "Meteoritical Society"
+ ],
+ "youtube": {
+  "keyword": "what if a meteor hit your house",
+  "title": "What If a Meteor Hit Your House? The Crazy Truth #shorts",
+  "description": "What happens if a space rock crashes right through your roof? We explore the physics of falling meteorites, how fast they travel, and what it actually sounds like when a space rock hits a residential home. Discover the surprising legal truth about who owns the meteorite if it lands in your living room. Sources: NASA, Smithsonian. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #space #meteor #astronomy #science",
+  "hashtags": [
+   "space",
+   "meteor",
+   "astronomy",
+   "science"
+  ],
+  "tags": [
+   "what if a meteor hit your house",
+   "meteorite impact",
+   "space rocks",
+   "falling stars",
+   "nasa meteor facts",
+   "what happens if a meteor hits earth",
+   "meteorite ownership law",
+   "space science",
+   "asteroid impact",
+   "science shorts",
+   "what if",
+   "how things run",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected the stat unit to 'thousand mph' for accuracy, refined the temperature myth/fact to reflect that meteorites are typically warm rather than freezing cold, and added nuance to the legal ownership claim.",
+ "brand": "HOW THINGS RUN"
+}
