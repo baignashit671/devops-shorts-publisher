@@ -1,0 +1,136 @@
+{
+ "topic": "What should you do if a live power line falls on your car?",
+ "category": "survival",
+ "slug": "2026-12-14-what-if-a-power-line-falls-on-your-car",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "⚡",
+   "text": "NEVER STEP OUT OF THE CAR",
+   "line": "If a live power line falls on your car, do not step out.",
+   "key": "not"
+  },
+  {
+   "type": "meter",
+   "emoji": "🚗",
+   "label": "ELECTRICAL CHARGE",
+   "value": 0.95,
+   "line": "That wire could be pumping over seven thousand volts straight into the frame.",
+   "key": "volts"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚗",
+   "inner": "SHIELD",
+   "label": "FARADAY CAGE EFFECT",
+   "line": "Inside, the metal shell acts as a shield, keeping you safe.",
+   "key": "shield"
+  },
+  {
+   "type": "myth",
+   "myth": "RUBBER TIRES INSULATE YOU",
+   "fact": "ELECTRICITY ARCS AROUND TIRES",
+   "line": "People think rubber tires save you, but electricity easily arcs past them.",
+   "key": "arcs"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "7200",
+   "unit": "VOLTS",
+   "label": "LETHAL GROUND CURRENT",
+   "cue": "circuit",
+   "line": "If you touch the door and the ground, you become the circuit.",
+   "key": "circuit"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🦘",
+     "text": "JUMP CLEAR"
+    },
+    {
+     "emoji": "🦶",
+     "text": "LAND TOGETHER"
+    },
+    {
+     "emoji": "🐧",
+     "text": "SHUFFLE AWAY"
+    }
+   ],
+   "cues": [
+    "jump",
+    "land",
+    "shuffle"
+   ],
+   "line": "If fire forces you out, jump clear, land together, and shuffle.",
+   "key": "shuffle"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦶",
+    "label": "FRONT FOOT",
+    "value": 5000
+   },
+   "b": {
+    "emoji": "🦶",
+    "label": "BACK FOOT",
+    "value": 2000
+   },
+   "unit": "V",
+   "line": "Taking a normal stride creates a deadly voltage gap between your feet.",
+   "key": "gap"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🐧",
+   "text": "SHUFFLING AWAY SAVES YOUR LIFE",
+   "line": "The key? Shuffling thirty-five feet away is what saves your life.",
+   "key": "saves"
+  },
+  {
+   "type": "cta",
+   "emoji": "⚡",
+   "text": "DID YOU KNOW THE SHUFFLE TRICK?",
+   "line": "Would you have known to shuffle away from a live wire?",
+   "key": "shuffle"
+  }
+ ],
+ "sources": [
+  "National Fire Protection Association (NFPA)",
+  "Safe Electricity / Energy Education Council",
+  "Occupational Safety and Health Administration (OSHA)"
+ ],
+ "youtube": {
+  "keyword": "power line falls on your car",
+  "title": "What If a Power Line Falls on Your Car? Shuffle! #shorts",
+  "description": "What if a power line falls on your car during a storm? Your instinct might be to step out immediately, but staying inside your vehicle is what keeps you alive thanks to the Faraday cage effect. If fire forces an escape, stepping normally can electrocute you due to step potential in the ground. Jumping clear with both feet together and shuffling at least 35 feet away prevents a lethal circuit.\n\nSources: NFPA, OSHA, Safe Electricity.\n\nSubscribe for daily science shorts.\n\n#shorts #survival #science #electricity",
+  "hashtags": [
+   "survival",
+   "science",
+   "electricity"
+  ],
+  "tags": [
+   "power line falls on your car",
+   "downed power line safety",
+   "what if a power line hits your car",
+   "car touched power line",
+   "step potential physics",
+   "shuffle downed wire",
+   "electrical safety tips",
+   "faraday cage car",
+   "survival science",
+   "what if",
+   "science shorts",
+   "car emergency survival",
+   "winter storm survival",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Replaced 'hop/bunny hop' with 'shuffle' and updated safe clearance to standard 35 feet, as safety agencies (NFPA, Safe Electricity) strongly discourage hopping due to lethal fall risk.",
+ "brand": "HOW THINGS RUN"
+}
