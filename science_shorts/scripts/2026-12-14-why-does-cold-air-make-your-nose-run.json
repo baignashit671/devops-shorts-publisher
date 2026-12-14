@@ -1,0 +1,126 @@
+{
+ "topic": "Why does cold air make your nose run?",
+ "category": "body",
+ "slug": "2026-12-14-why-does-cold-air-make-your-nose-run",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👃",
+   "text": "WHY DOES COLD AIR DRIP?",
+   "line": "The second you walk into freezing winter air, your nose starts dripping.",
+   "key": "dripping"
+  },
+  {
+   "type": "myth",
+   "myth": "YOU CAUGHT A SUDDEN COLD",
+   "fact": "IT IS MOSTLY CONDENSED WATER",
+   "line": "You think you caught a cold, but that drip is not snot.",
+   "key": "snot"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👃",
+   "inner": "🩸",
+   "label": "NASAL RADIATOR VESSELS",
+   "line": "Inside your nose, blood vessels swell to heat incoming air like a radiator.",
+   "key": "radiator"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "98.6",
+   "unit": "°F",
+   "label": "TARGET AIR TEMPERATURE",
+   "cue": "ninety-eight",
+   "line": "They warm dry air to ninety-eight degrees so your lungs do not freeze.",
+   "key": "ninety-eight"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "❄️",
+    "label": "WINTER AIR",
+    "value": 10
+   },
+   "b": {
+    "emoji": "🫁",
+    "label": "YOUR LUNGS",
+    "value": 100
+   },
+   "unit": "% HUMIDITY",
+   "line": "Winter air is dry, so nasal glands pump out heavy moisture to compensate.",
+   "key": "moisture"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🩸",
+     "text": "VESSELS RAPIDLY DILATE"
+    },
+    {
+     "emoji": "💧",
+     "text": "GLANDS PUMP FLUID"
+    },
+    {
+     "emoji": "🔥",
+     "text": "AIR WARMS UP"
+    }
+   ],
+   "cues": [
+    "swell",
+    "pump",
+    "warm"
+   ],
+   "line": "Vessels swell, glands pump water, and warm every single breath you take.",
+   "key": "breath"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🪟",
+   "text": "EXHALE CONDENSES LIKE A WINDOW",
+   "line": "The craziest part? Exhaling warm breath condenses like steam on a cold window.",
+   "key": "condenses"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤧",
+   "text": "DO YOU SNIFFLE OR BLOW?",
+   "line": "It overflows right down your lip, so do you sniffle or blow?",
+   "key": "sniffle"
+  }
+ ],
+ "sources": [
+  "American Academy of Allergy, Asthma & Immunology (AAAAI)",
+  "Cleveland Clinic",
+  "National Institutes of Health (NIH)"
+ ],
+ "youtube": {
+  "keyword": "why does cold air make your nose run",
+  "title": "Why Does Cold Air Make Your Nose Run? It's Not Snot #shorts",
+  "description": "Why does cold air make your nose run? You might think you caught an instant winter cold, but that clear drip is actually not snot. Your nasal passages act as natural heat exchangers, warming freezing air up to ninety-eight degrees and saturating it with moisture to protect your lungs. When you exhale hot, humid air through your chilled nostrils, the water vapor rapidly condenses, just like steam hitting a cold window pane. Sources: AAAAI, Cleveland Clinic, NIH. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #humanbody #sciencefacts #winter #science",
+  "hashtags": [
+   "humanbody",
+   "sciencefacts",
+   "winter"
+  ],
+  "tags": [
+   "why does cold air make your nose run",
+   "why does my nose run in the cold",
+   "cold air runny nose",
+   "why does your nose run in winter",
+   "skiers nose",
+   "why do noses run when cold",
+   "science of a runny nose",
+   "human body facts",
+   "how things run",
+   "science shorts",
+   "what if",
+   "body reflexes",
+   "science facts"
+  ]
+ },
+ "factcheck": "Clarified step 6 line to specify nasal glands pump the moisture rather than vessels, maintaining anatomical accuracy and cues.",
+ "brand": "HOW THINGS RUN"
+}
