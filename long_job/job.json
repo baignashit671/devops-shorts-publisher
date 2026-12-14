@@ -1,0 +1,24 @@
+{
+ "fps": 24,
+ "res": 0.85,
+ "part_sec": 60,
+ "chapters": [
+  {
+   "dir": "ch01",
+   "title": "The Setup",
+   "duration": 37.383
+  },
+  {
+   "dir": "ch02",
+   "title": "Inside Your Body",
+   "duration": 37.383
+  },
+  {
+   "dir": "ch03",
+   "title": "The Twist",
+   "duration": 37.383
+  }
+ ],
+ "total": 112.15,
+ "dry_run": true
+}
