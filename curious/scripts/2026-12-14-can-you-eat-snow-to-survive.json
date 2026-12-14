@@ -1,0 +1,135 @@
+{
+ "topic": "Can You Eat Snow to Survive?",
+ "category": "survival",
+ "slug": "2026-12-14-can-you-eat-snow-to-survive",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "❄️",
+   "text": "CAN YOU EAT SNOW TO SURVIVE?",
+   "line": "Stranded in freezing cold, eating snow sounds like obvious survival.",
+   "key": "survival"
+  },
+  {
+   "type": "myth",
+   "myth": "SNOW HYDRATES IN A CRISIS",
+   "fact": "RAW SNOW SPEEDS UP HYPOTHERMIA",
+   "line": "Well, survival guides strictly warn against it because eating snow can kill you.",
+   "key": "warn"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "❄️",
+    "label": "Snow Volume",
+    "value": 10
+   },
+   "b": {
+    "emoji": "💧",
+    "label": "Liquid Water",
+    "value": 1
+   },
+   "unit": "cups",
+   "line": "Fresh powder is ninety percent air, so ten cups yields just one.",
+   "key": "air"
+  },
+  {
+   "type": "stat",
+   "emoji": "🔥",
+   "value": "80",
+   "unit": "cal/g",
+   "label": "Body Heat Stolen",
+   "cue": "calories",
+   "line": "Melting that ice steals eighty calories of heat for every single gram.",
+   "key": "calories"
+  },
+  {
+   "type": "meter",
+   "emoji": "🥶",
+   "label": "HYPOTHERMIA RISK",
+   "value": 0.9,
+   "line": "That thermal drain cools your internal organs, plunging your core toward hypothermia.",
+   "key": "hypothermia"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🫘",
+   "inner": "Kidney Cold Diuresis",
+   "label": "Kidney Fluid Flush",
+   "line": "Worse, cold diuresis forces your kidneys to flush fluids, dehydrating you faster.",
+   "key": "dehydrating"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🍾",
+     "text": "Pack in bottle"
+    },
+    {
+     "emoji": "🧥",
+     "text": "Between layers"
+    },
+    {
+     "emoji": "💧",
+     "text": "Drink when melted"
+    }
+   ],
+   "cues": [
+    "bottle",
+    "layers",
+    "melt"
+   ],
+   "line": "Instead, pack snow in a bottle between outer jacket layers to melt.",
+   "key": "layers"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💡",
+   "text": "BODY HEAT MELTS IT SAFELY",
+   "line": "The craziest part? Trapped body heat safely melts it without chilling your core.",
+   "key": "heat"
+  },
+  {
+   "type": "cta",
+   "emoji": "🏕️",
+   "text": "WOULD YOU HAVE EATEN SNOW?",
+   "line": "So before today, would you have eaten the snow?",
+   "key": "snow"
+  }
+ ],
+ "sources": [
+  "U.S. Army Survival Field Manual (FM 21-76 / FM 3-05.70)",
+  "Wilderness Medical Society Clinical Practice Guidelines",
+  "Centers for Disease Control and Prevention (CDC)"
+ ],
+ "youtube": {
+  "keyword": "can you eat snow to survive",
+  "title": "Can You Eat Snow to Survive? Don't Do It #shorts",
+  "description": "Can you eat snow to survive if you are stranded in the winter? It seems like an obvious way to stay hydrated, but military survival manuals strictly warn against eating raw snow. Fresh powder is up to ninety percent air, and melting it in your stomach burns eighty calories of heat per gram. This rapid internal cooling triggers fatal hypothermia and cold diuresis, leaving you even more dehydrated. Learn the simple clothing trick wilderness experts use to safely melt snow instead.\n\nSources: U.S. Army Survival Manual, Wilderness Medical Society, CDC.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #survival #winter #hypothermia #science",
+  "hashtags": [
+   "survival",
+   "winter",
+   "hypothermia"
+  ],
+  "tags": [
+   "can you eat snow to survive",
+   "eating snow for survival",
+   "can you eat snow when stranded",
+   "why you should not eat snow",
+   "winter survival tips",
+   "hypothermia survival",
+   "cold diuresis",
+   "wilderness survival science",
+   "how to melt snow for water",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "survival science",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected placement of melting bottle to 'between outer layers' (tucking against inner layers cools the core dangerously) and corrected 'radiant heat' to trapped body heat.",
+ "brand": "CURIOUS UNIVERSE"
+}
