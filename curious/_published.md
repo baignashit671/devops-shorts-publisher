@@ -22,3 +22,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-13 | Space dust falling on Earth / micrometeorites in rain gutters | deep-dive | Space Dust Is Falling on Your Roof Right Now #shorts | https://www.youtube.com/watch?v=b8Xkd3mri-k
 - 2026-12-14 | What happens if a blue-ringed octopus bites you? | gh-template | What If a Blue-Ringed Octopus Bit You? #shorts | https://www.youtube.com/watch?v=QN1zbu_Sg_4
 - 2026-12-14 | Can You Eat Snow to Survive? | gh-template | Can You Eat Snow to Survive? Don't Do It #shorts | https://www.youtube.com/watch?v=H3h4z7qI0Ck
+- 2026-12-14 | Diamond rain on Neptune and Uranus, recreated in a lab with PET plastic | deep-dive | Does It Really Rain Diamonds on Neptune? #shorts | https://www.youtube.com/watch?v=oxAUEvOos7E
