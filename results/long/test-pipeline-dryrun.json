@@ -1,0 +1,8 @@
+{
+ "name": "test-pipeline-dryrun",
+ "title": "PIPELINE TEST (dry run, never uploaded)",
+ "minutes": 1.87,
+ "date": "2026-12-14",
+ "run": "https://github.com/baignashit671/devops-shorts-publisher/actions/runs/49310182777",
+ "dry_run": true
+}
