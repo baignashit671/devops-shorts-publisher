@@ -1,0 +1,136 @@
+{
+ "topic": "What happens if a blue-ringed octopus bites you?",
+ "category": "nature",
+ "slug": "2026-12-14-what-if-a-blue-ringed-octopus-bit-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐙",
+   "text": "WHAT IF THIS OCTOPUS BIT YOU?",
+   "line": "What if this tiny, flashing octopus bit your hand?",
+   "key": "octopus"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "☠️",
+    "label": "Cyanide",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🐙",
+    "label": "Venom",
+    "value": 1000
+   },
+   "unit": "x",
+   "line": "It fits in your palm, but its venom is one thousand times deadlier than cyanide.",
+   "key": "cyanide"
+  },
+  {
+   "type": "stat",
+   "emoji": "👥",
+   "value": "26",
+   "unit": "adults",
+   "label": "LETHAL DOSE",
+   "cue": "twenty-six",
+   "line": "One little octopus carries enough tetrodotoxin to kill twenty-six adults.",
+   "key": "tetrodotoxin"
+  },
+  {
+   "type": "myth",
+   "myth": "The bite hurts terribly",
+   "fact": "It feels completely painless",
+   "line": "Worse, you wouldn't even scream, because the bite is practically painless.",
+   "key": "painless"
+  },
+  {
+   "type": "journey",
+   "from": "👄",
+   "to": "🫁",
+   "label": "PARALYSIS SPREADS",
+   "line": "Within ten minutes, numbness hits your lips as paralysis spreads to your lungs.",
+   "key": "numbness"
+  },
+  {
+   "type": "meter",
+   "emoji": "🫁",
+   "label": "BREATHING CAPACITY",
+   "value": 0.05,
+   "line": "Your diaphragm freezes, suffocating you while your brain stays wide awake.",
+   "key": "suffocating"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💉",
+   "text": "NO ANTIVENOM EXISTS ON EARTH",
+   "line": "The craziest part? There is zero antivenom in the world.",
+   "key": "antivenom"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🫁",
+     "text": "Rescue breaths"
+    },
+    {
+     "emoji": "🏥",
+     "text": "Hospital ventilator"
+    },
+    {
+     "emoji": "⏱️",
+     "text": "Wait twenty-four hours"
+    }
+   ],
+   "cues": [
+    "gives",
+    "ventilator",
+    "clears"
+   ],
+   "line": "Yet you survive if someone gives rescue breaths until the toxin clears.",
+   "key": "rescue"
+  },
+  {
+   "type": "cta",
+   "emoji": "💰",
+   "text": "WOULD YOU HOLD ONE?",
+   "line": "Would you hold one for a million bucks?",
+   "key": "million"
+  }
+ ],
+ "sources": [
+  "CDC - Marine Toxin Poisoning",
+  "Smithsonian Ocean - Blue-Ringed Octopus",
+  "Australian Institute of Marine Science",
+  "MedlinePlus - Tetrodotoxin Toxicity"
+ ],
+ "youtube": {
+  "keyword": "blue ringed octopus bite",
+  "title": "What If a Blue-Ringed Octopus Bit You? #shorts",
+  "description": "What if a blue ringed octopus bite happens to you? Despite measuring only a few inches, the blue-ringed octopus carries tetrodotoxin, a deadly neurotoxin powerful enough to kill dozens of adults. Victims often don't feel the tiny beak bite at all. Because no antivenom exists, survival depends entirely on continuous artificial respiration until the toxin naturally metabolizes out of the body. Sources: CDC, Smithsonian Ocean, Australian Institute of Marine Science. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #oceanlife #wildlife #marinebiology #science",
+  "hashtags": [
+   "oceanlife",
+   "wildlife",
+   "marinebiology"
+  ],
+  "tags": [
+   "blue ringed octopus bite",
+   "blue ringed octopus",
+   "most venomous animals",
+   "tetrodotoxin",
+   "deadliest ocean creatures",
+   "ocean survival",
+   "what if animal bites",
+   "curious universe",
+   "dangerous marine life",
+   "science shorts",
+   "what if",
+   "wild animals",
+   "ocean facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected 'glowing' to 'flashing' (rings are iridescent, not bioluminescent), changed 'paralyze' to 'kill' to match the 26-adult lethal dose metric, corrected 'numbness into lungs' to paralysis, and changed 'poison' to 'toxin'.",
+ "brand": "CURIOUS UNIVERSE"
+}

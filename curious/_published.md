@@ -20,3 +20,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-13 | What If You Get Lost in a Whiteout Blizzard? | gh-template | What If You Get Lost in a Whiteout Blizzard? The 35 MPH #shorts | https://www.youtube.com/watch?v=wT1tBEsLF60
 - 2026-12-13 | What happens if you tilt your head back during a nosebleed? | gh-template | What Happens If You Tilt Back a Nosebleed? #shorts | https://www.youtube.com/watch?v=i3bNUmk1k2Y
 - 2026-12-13 | Space dust falling on Earth / micrometeorites in rain gutters | deep-dive | Space Dust Is Falling on Your Roof Right Now #shorts | https://www.youtube.com/watch?v=b8Xkd3mri-k
+- 2026-12-14 | What happens if a blue-ringed octopus bites you? | gh-template | What If a Blue-Ringed Octopus Bit You? #shorts | https://www.youtube.com/watch?v=QN1zbu_Sg_4
