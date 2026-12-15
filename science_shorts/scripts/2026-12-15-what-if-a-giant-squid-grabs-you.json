@@ -1,0 +1,118 @@
+{
+ "topic": "What happens if a giant squid grabs you?",
+ "category": "nature",
+ "slug": "2026-12-15-what-if-a-giant-squid-grabs-you",
+ "theme": "deep",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦑",
+   "text": "WHAT IF A GIANT SQUID ATTACKED?",
+   "line": "What happens if a giant squid wraps its massive tentacles around you?",
+   "key": "giant"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": "43",
+   "unit": "ft",
+   "label": "MAX SQUID LENGTH",
+   "cue": "forty-three",
+   "line": "They can grow up to forty-three feet long, stretching bigger than a bus.",
+   "key": "stretching"
+  },
+  {
+   "type": "zoom",
+   "emoji": "⭕",
+   "inner": "🦷",
+   "label": "SUCTION CUP TEETH",
+   "line": "Each of those suction cups is lined with sharp, serrated chitinous teeth.",
+   "key": "teeth"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "DANGER LEVEL",
+   "value": 0.8,
+   "line": "These monsters live in the deep ocean, so human encounters are extremely rare.",
+   "key": "rare"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔗",
+     "text": "GRAB"
+    },
+    {
+     "emoji": "🗜️",
+     "text": "TIGHTEN"
+    },
+    {
+     "emoji": "👄",
+     "text": "BEAK"
+    }
+   ],
+   "cues": [
+    "grab",
+    "tighten",
+    "beak"
+   ],
+   "line": "They would grab you, tighten their hold, and pull you toward a parrot-like beak.",
+   "key": "beak"
+  },
+  {
+   "type": "myth",
+   "myth": "THEY ARE MAN EATERS",
+   "fact": "THEY DO NOT HUNT HUMANS",
+   "line": "Many think they hunt humans, but they actually prefer deep-sea fish and squids.",
+   "key": "prefer"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌊",
+   "text": "THEY LIVE HALF A MILE DEEP",
+   "line": "The craziest part is they live half a mile deep under immense ocean pressure.",
+   "key": "pressure"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "WOULD YOU DIVE THAT DEEP?",
+   "line": "Would you ever dive that deep, or does the abyss scare you more?",
+   "key": "abyss"
+  }
+ ],
+ "sources": [
+  "Smithsonian National Museum of Natural History",
+  "NOAA Ocean Exploration"
+ ],
+ "youtube": {
+  "keyword": "giant squid attack",
+  "title": "What If A Giant Squid Grabbed You? #shorts",
+  "description": "What if a giant squid grabbed you in the middle of the ocean? We explore the terrifying reality of these deep-sea legends, from their razor-sharp suction cups to their massive, crushing beaks. You might be surprised to learn if these creatures actually hunt humans or if we are just an accidental encounter in the deep. Discover the science behind these massive ocean invertebrates and why they prefer the abyss over the surface. Sources: Smithsonian, NOAA. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #nature #ocean #giantsquid #science",
+  "hashtags": [
+   "nature",
+   "ocean",
+   "giantsquid"
+  ],
+  "tags": [
+   "giant squid attack",
+   "deep sea creatures",
+   "ocean mysteries",
+   "giant squid facts",
+   "what if",
+   "science shorts",
+   "marine biology",
+   "are giant squids dangerous",
+   "deep ocean",
+   "monsters of the sea",
+   "how things run",
+   "animal attacks",
+   "underwater",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected depth claim to half a mile (giant squids live down to ~3,300 ft, not a full mile) and changed unverified taste claim to verified fact that they do not hunt humans.",
+ "brand": "HOW THINGS RUN"
+}
