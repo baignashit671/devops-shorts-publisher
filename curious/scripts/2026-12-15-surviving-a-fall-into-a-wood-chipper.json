@@ -1,0 +1,126 @@
+{
+ "topic": "Can you survive a fall into a wood chipper?",
+ "category": "survival",
+ "slug": "2026-12-15-surviving-a-fall-into-a-wood-chipper",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌲",
+   "text": "CAN YOU SURVIVE A WOOD CHIPPER?",
+   "line": "What happens if you accidentally fall into a high-speed industrial wood chipper?",
+   "key": "wood"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚙️",
+   "value": 2000,
+   "unit": "RPM",
+   "label": "typical blade speed",
+   "line": "Most commercial machines spin their heavy steel blades at two thousand rotations per minute.",
+   "cue": "thousand",
+   "key": "commercial"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "IMPACT SURVIVAL CHANCE",
+   "value": 0.05,
+   "line": "The physics of impact in these machines makes survival virtually impossible for any human.",
+   "key": "impossible"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "INFLUX OF FORCE"
+    },
+    {
+     "emoji": "💥",
+     "text": "INSTANT DESTRUCTION"
+    },
+    {
+     "emoji": "🌑",
+     "text": "TOTAL BODY TRAUMA"
+    }
+   ],
+   "cues": [
+    "force",
+    "destruction",
+    "trauma"
+   ],
+   "line": "The massive force creates instant destruction and total body trauma in fractions of a second.",
+   "key": "trauma"
+  },
+  {
+   "type": "myth",
+   "myth": "Automatic sensors stop the blades",
+   "fact": "Chippers lack automated flesh sensors",
+   "line": "You might think automated sensors would stop it, but chippers only rely on manual safety bars.",
+   "key": "sensors"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🪵",
+    "label": "wood log",
+    "value": 200
+   },
+   "b": {
+    "emoji": "🧍",
+    "label": "human frame",
+    "value": 180
+   },
+   "unit": "lbs",
+   "line": "Blades are designed to shred hard wood, so a human frame offers virtually zero resistance.",
+   "key": "resistance"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚫",
+   "text": "FLYWHEELS COAST FOR MINUTES",
+   "line": "The scariest part is that the heavy cutting drum keeps spinning long after the engine cuts off.",
+   "key": "spinning"
+  },
+  {
+   "type": "cta",
+   "emoji": "🧠",
+   "text": "WOULD YOU WORK NEAR ONE?",
+   "line": "Would you ever work near a machine like this, or is the danger too high?",
+   "key": "danger"
+  }
+ ],
+ "sources": [
+  "OSHA Hazard Communication Standards",
+  "NIOSH Workplace Fatality Reports"
+ ],
+ "youtube": {
+  "keyword": "can you survive a wood chipper",
+  "title": "Can You Survive A Wood Chipper? The Reality #shorts",
+  "description": "Can you survive a wood chipper? We look at the industrial physics behind wood chipper accidents and why these machines are so dangerous. These powerful devices are designed to shred logs, not human bodies. Understanding the safety risks and the extreme power of industrial blades is critical for anyone working in landscaping or forestry. We break down the impact force and why survival rates are essentially zero. Sources: OSHA, NIOSH. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #science #safety #physics",
+  "hashtags": [
+   "science",
+   "safety",
+   "physics"
+  ],
+  "tags": [
+   "can you survive a wood chipper",
+   "wood chipper safety",
+   "industrial accident science",
+   "what happens in a wood chipper",
+   "workplace safety facts",
+   "human survival limits",
+   "science shorts",
+   "what if",
+   "dangerous machines",
+   "physics of impact",
+   "curious universe",
+   "osha safety",
+   "landscaping hazards",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected false claim that blades spin until fuel runs out (they coast on inertia), clarified chippers lack automated flesh sensors, and corrected phrasing 'in less than seconds'.",
+ "brand": "CURIOUS UNIVERSE"
+}
