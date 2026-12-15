@@ -1,0 +1,114 @@
+{
+ "topic": "What Happens If You Swallow Gum?",
+ "category": "body",
+ "slug": "2026-12-15-what-happens-if-you-swallow-gum",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🍬",
+   "text": "WHAT IF YOU SWALLOW GUM?",
+   "line": "What actually happens when you accidentally swallow that piece of chewing gum?",
+   "key": "accidentally"
+  },
+  {
+   "type": "myth",
+   "emoji": "⏳",
+   "myth": "Stuck inside you for seven years",
+   "fact": "Your body passes it in days",
+   "line": "Many people believe the old myth that it remains trapped inside you for seven years.",
+   "key": "believe"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧬",
+   "value": "0",
+   "unit": "%",
+   "label": "Gum base digested",
+   "cue": "zero",
+   "line": "Your digestive system breaks down sugars and flavorings, but the synthetic gum base is completely zero percent digestible.",
+   "key": "flavorings"
+  },
+  {
+   "type": "steps",
+   "emoji": "🔄",
+   "items": [
+    {
+     "emoji": "🧪",
+     "text": "Stomach acid"
+    },
+    {
+     "emoji": "🌀",
+     "text": "Intestinal tract"
+    },
+    {
+     "emoji": "🚽",
+     "text": "Normal exit"
+    }
+   ],
+   "cues": [
+    "acids",
+    "muscles",
+    "days"
+   ],
+   "line": "Instead, stomach acids and muscle contractions move it intact through your entire intestinal tract within a few days.",
+   "key": "contractions"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👶",
+   "inner": "Intestinal blockage",
+   "label": "Rare risk in kids",
+   "cue": "swallowing",
+   "line": "Doctors warn that swallowing multiple pieces at once can cause a blockage in small children, which is why parents panic.",
+   "key": "swallowing"
+  },
+  {
+   "type": "reveal",
+   "emoji": "😲",
+   "text": "The old playground myth is false",
+   "line": "The old playground myth was entirely made up just to stop kids from swallowing sticky candy.",
+   "key": "playground"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Did you swallow gum as a kid?",
+   "line": "Did you actually believe the seven year rule when you were a kid?",
+   "key": "actually"
+  }
+ ],
+ "sources": [
+  "Mayo Clinic",
+  "MedlinePlus",
+  "Cleveland Clinic"
+ ],
+ "youtube": {
+  "keyword": "what happens if you swallow gum",
+  "title": "What Happens If You Swallow Gum? The 7-Year Myth #shorts",
+  "description": "What happens if you swallow gum? Find out why the popular playground myth about gum staying in your stomach for seven years is completely false. Learn how your digestive system handles the synthetic gum base, how long it actually takes to pass through your body, and the rare risks for small children. Sources: Mayo Clinic, Cleveland Clinic. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #science #humanbody #health",
+  "hashtags": [
+   "science",
+   "humanbody",
+   "health"
+  ],
+  "tags": [
+   "what happens if you swallow gum",
+   "swallowing chewing gum",
+   "gum digestion myth",
+   "how digestion works",
+   "human body facts",
+   "medical myths",
+   "stomach acid",
+   "science shorts",
+   "what if",
+   "biology facts",
+   "digestive system",
+   "health facts",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "HOW THINGS RUN"
+}
