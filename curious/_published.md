@@ -24,3 +24,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-14 | Can You Eat Snow to Survive? | gh-template | Can You Eat Snow to Survive? Don't Do It #shorts | https://www.youtube.com/watch?v=H3h4z7qI0Ck
 - 2026-12-14 | Diamond rain on Neptune and Uranus, recreated in a lab with PET plastic | deep-dive | Does It Really Rain Diamonds on Neptune? #shorts | https://www.youtube.com/watch?v=oxAUEvOos7E
 - 2026-12-15 | Can you survive a fall into a wood chipper? | gh-template | Can You Survive A Wood Chipper? The Reality #shorts | https://www.youtube.com/watch?v=L4ZB004-JCw
+- 2026-12-15 | Space without a spacesuit / no exploding, body water vapor, swell, black out in ~15 s, 1966 NASA chamber leak: saliva boiled on tongue, he lived | deep-dive | Space Without a Spacesuit: Would You Explode? #shorts | https://www.youtube.com/watch?v=qBf3_G3ZO7g
