@@ -217,7 +217,13 @@ def validate(d):
             assert len(s.get("items", [])) == 3
         if t == "compare":
             float(s["a"]["value"]); float(s["b"]["value"])
-        if t == "stat":
+        if t == "stat":  # models often write "1800s", "$5,000" or "10x": keep the number, move the rest into the unit
+            v = str(s["value"]).strip(); mm = re.fullmatch(r"([^\d]*?)([\d][\d.,]*)\s*(.*)", v)
+            if mm and v != mm.group(2):
+                s["value"] = mm.group(2)
+                extra = (mm.group(1) + " " + mm.group(3)).strip()
+                if extra and not str(s.get("unit") or "").strip():
+                    s["unit"] = extra
             assert re.fullmatch(r"[\d.,]+", str(s["value"]).strip()), f"stat value {s['value']}"
         if t == "meter":
             s["value"] = max(0.05, min(1.0, float(s["value"])))

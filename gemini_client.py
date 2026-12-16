@@ -13,7 +13,7 @@ import json, os, re, sys, time, urllib.error, urllib.request
 API = "https://generativelanguage.googleapis.com/v1beta"
 BAD = ("image", "tts", "audio", "live", "embedding", "vision", "learnlm", "gemma", "robotics", "computer-use", "exp")
 FALLBACK = ["gemini-flash-latest", "gemini-flash-lite-latest"]
-PAUSES = [20, 60, 120]  # seconds between rounds; 4 rounds in total
+PAUSES = [20, 60, 120, 240]  # seconds between rounds; 5 rounds (~7 min) - Dec 2026 503 spikes outlasted 3 min
 
 
 def _ver(n):
