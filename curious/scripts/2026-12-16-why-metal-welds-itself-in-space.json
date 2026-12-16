@@ -1,0 +1,126 @@
+{
+ "topic": "What happens if two pieces of metal touch in space?",
+ "category": "space",
+ "slug": "2026-12-16-why-metal-welds-itself-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "line": "What happens if two bare pieces of metal touch in space?",
+   "key": "touch",
+   "emoji": "🛰️",
+   "text": "CAN METAL FUSE IN SPACE?"
+  },
+  {
+   "type": "myth",
+   "line": "On Earth, you need a blowtorch or intense heat to weld them.",
+   "key": "blowtorch",
+   "myth": "Welding Requires Extreme Heat",
+   "fact": "Space Can Fuse Clean Metal"
+  },
+  {
+   "type": "zoom",
+   "line": "That is because our atmosphere coats every metal in a microscopic layer of oxide.",
+   "key": "microscopic",
+   "emoji": "🔬",
+   "inner": "Oxygen Film",
+   "label": "INVISIBLE OXIDE SHIELD"
+  },
+  {
+   "type": "compare",
+   "line": "Air keeps atoms separated, but in the brutal vacuum of space, that shield vanishes.",
+   "key": "vacuum",
+   "a": {
+    "emoji": "🌍",
+    "label": "Earth Air",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🌌",
+    "label": "Vacuum",
+    "value": 0
+   },
+   "unit": "atm"
+  },
+  {
+   "type": "steps",
+   "line": "Touch clean surfaces together, and atoms bridge across to form a bond without melting.",
+   "key": "bridge",
+   "items": [
+    {
+     "emoji": "🧲",
+     "text": "Bare Metal"
+    },
+    {
+     "emoji": "🤝",
+     "text": "Atoms Touch"
+    },
+    {
+     "emoji": "🔗",
+     "text": "Solid Bond"
+    }
+   ],
+   "cues": [
+    "Touch",
+    "bridge",
+    "solid"
+   ]
+  },
+  {
+   "type": "stat",
+   "line": "Engineers call this cold welding, and it happens with zero added heat.",
+   "key": "welding",
+   "emoji": "❄️",
+   "value": "0",
+   "unit": "°F",
+   "label": "HEAT REQUIRED",
+   "cue": "zero"
+  },
+  {
+   "type": "reveal",
+   "line": "The catch? While potential risks exist, modern spacecraft use treated metals and coatings to prevent it.",
+   "key": "spacecraft",
+   "emoji": "📡",
+   "text": "SPACECRAFT USE SPECIAL COATINGS"
+  },
+  {
+   "type": "cta",
+   "line": "Would you ever fly in a spaceship built out of bare metal?",
+   "key": "spaceship",
+   "emoji": "🚀",
+   "text": "WOULD YOU TRUST IT?"
+  }
+ ],
+ "sources": [
+  "NASA Technical Reports Server (NTRS)",
+  "European Space Agency (ESA) Materials & Components",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "cold welding in space",
+  "title": "What If Metal Touches in Space? Cold Welding #shorts",
+  "description": "What happens if two bare pieces of metal touch in space? On Earth, metal surfaces develop a thin layer of oxidized atoms that keeps them from bonding. But in the vacuum of space, that protective barrier does not form on freshly exposed metal. If two clean pieces of identical metal touch, their atoms can bond in a process called cold welding. Modern spacecraft use specialized coatings and treated alloys to prevent this. Sources: NASA, ESA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #nasa #science",
+  "hashtags": [
+   "space",
+   "nasa",
+   "science"
+  ],
+  "tags": [
+   "cold welding in space",
+   "what is cold welding",
+   "metal fusing in space",
+   "why does metal weld in space",
+   "space physics facts",
+   "spacecraft engineering secrets",
+   "vacuum of space facts",
+   "science shorts",
+   "curious universe",
+   "what if space facts",
+   "can metal stick in space",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected Galileo antenna claim (it failed to deploy fully due to friction/lubrication issues rather than classic cold welding), softened instant fusion claims for absolute accuracy, and adjusted description accordingly.",
+ "brand": "CURIOUS UNIVERSE"
+}
