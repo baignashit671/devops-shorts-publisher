@@ -1,0 +1,26 @@
+# Comment helper. Push a branch named comments/<anything>:
+#  - without comments/replies.json -> prints all comment threads to the job log (read-only)
+#  - with comments/replies.json    -> posts those replies (only to threads the channel hasn't answered yet)
+name: YouTube comments
+on:
+  push:
+    branches: ["comments/**"]
+permissions:
+  contents: read
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Read or reply
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCwyWfptctY0e1BHY_GAD12w
+        run: |
+          pip install -q google-api-python-client google-auth
+          if [ -f comments/replies.json ]; then python scripts/comments.py reply comments/replies.json; else python scripts/comments.py fetch; fi
