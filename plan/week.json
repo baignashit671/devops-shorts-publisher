@@ -391,24 +391,26 @@
    "slot_et": "15:15",
    "run_et": "14:43",
    "type": "survival",
-   "title": "Can a Snow Cave Keep You Alive? #shorts",
-   "keyword": "can a snow cave keep you warm",
-   "hook": "Snow can keep you warm. Seriously.",
+   "title": "Can Leaves Keep You Alive on a Freezing Night? #shorts",
+   "keyword": "can you survive a freezing night outside",
+   "hook": "A pile of leaves can save your life.",
    "hook_type": "bold claim",
-   "description": "Can a snow cave keep you alive overnight? Packed snow is full of trapped air, so even when it's far below zero outside, a cave can stay near freezing inside.",
-   "verify": "snow cave temperature claims"
+   "description": "Can you survive a freezing night outside with no gear? Dry leaves trap air like a sleeping bag, and a thick enough pile between you and the cold ground can keep hypothermia away until morning.",
+   "verify": "debris-hut / leaf-pile insulation guidance (survival schools, NPS/USFS); ground pulls heat by conduction; how thick the pile must be",
+   "trend": "US Education trending: 'Can I Survive FREEZING NIGHT in A Pile of Leaves?' (8.6M views in 3 days, long-form). Use the topic only; original script and visuals."
   },
   {
    "date": "2026-12-23",
    "slot_et": "18:15",
    "run_et": "17:43",
-   "type": "history",
-   "title": "Why Is the Liberty Bell Cracked? #shorts",
-   "keyword": "why is the liberty bell cracked",
-   "hook": "America's famous bell cracked more than once.",
+   "type": "engineering",
+   "title": "Why Do Trains Carry Sand? #shorts",
+   "keyword": "why do trains carry sand",
+   "hook": "Every train carries sand. Here's why.",
    "hook_type": "secret reveal",
-   "description": "Why is the Liberty Bell cracked? It cracked on its first test ring, was recast twice, and the famous crack spread in the 1840s. Nobody knows exactly when it started.",
-   "verify": "1752-53 recasts; 1846 crack"
+   "description": "Why do trains carry sand? Steel wheels on steel rails barely grip, so locomotives blast sand onto the track to stop slipping on wet leaves, ice and steep hills.",
+   "verify": "locomotive sanders; rail adhesion on wet leaves ('slippery rail'); where the sand box sits",
+   "trend": "'Why they put X on a train' engineering Shorts trend (19.6M views worldwide)."
   },
   {
    "date": "2026-12-23",
