@@ -1,5 +1,5 @@
 {
- "_help": "GitHub-made science Shorts for Curious Universe (the 1 Claude-made Short a day is separate). 'ramp' = [days since start, slots allowed], max 4 slots. paused=true stops the scheduled runs.",
+ "_help": "GitHub-made science Shorts for Curious Universe (the 1 Claude-made Short a day is separate). 'ramp' = [days since start, slots allowed]. paused=true stops the scheduled runs.",
  "start": "2026-12-10",
  "ramp": [
   [
@@ -11,8 +11,32 @@
    3
   ],
   [
-   12,
+   9,
    4
+  ],
+  [
+   11,
+   5
+  ],
+  [
+   13,
+   6
+  ],
+  [
+   15,
+   7
+  ],
+  [
+   17,
+   8
+  ],
+  [
+   19,
+   9
+  ],
+  [
+   21,
+   10
   ]
  ],
  "paused": false,
@@ -21,8 +45,14 @@
   "19:00",
   "12:30",
   "21:00",
-  "09:30"
+  "09:30",
+  "14:30",
+  "18:00",
+  "11:00",
+  "20:00",
+  "22:30",
+  "08:00"
  ],
  "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times.",
- "_ramp_note": "Gradual ramp (2026-12-16): 2 -> 3 -> 4, US prime-time slots (slots_et)."
+ "_ramp_note": "Gradual ramp: +1 GitHub-made Short every 2 days, 2 -> 10 (Dec 31). Each is scheduled into a US Eastern slot (slots_et)."
 }

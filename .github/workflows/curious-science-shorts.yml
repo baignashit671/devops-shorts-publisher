@@ -10,6 +10,12 @@ on:
     - cron: "40 16 * * *"   # rank 2 ~12:05 PM ET
     - cron: "20 2 * * *"    # rank 3 ~9:45 PM ET
     - cron: "55 13 * * *"   # rank 4 ~9:20 AM ET
+    - cron: "5 5 * * *"   # rank 5 (publish time comes from slots_et, not this)
+    - cron: "5 8 * * *"   # rank 6 (publish time comes from slots_et, not this)
+    - cron: "5 11 * * *"   # rank 7 (publish time comes from slots_et, not this)
+    - cron: "35 18 * * *"   # rank 8 (publish time comes from slots_et, not this)
+    - cron: "35 21 * * *"   # rank 9 (publish time comes from slots_et, not this)
+    - cron: "35 3 * * *"   # rank 10 (publish time comes from slots_et, not this)
   workflow_dispatch:
     inputs:
       category:
@@ -47,7 +53,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os, datetime
-          ranks = ["5 0 * * *", "40 16 * * *", "20 2 * * *", "55 13 * * *"]
+          ranks = ["5 0 * * *", "40 16 * * *", "20 2 * * *", "55 13 * * *", "5 5 * * *", "5 8 * * *", "5 11 * * *", "35 18 * * *", "35 21 * * *", "35 3 * * *"]
           cfg = json.load(open("curious/config.json"))
           out = open(os.environ["GITHUB_OUTPUT"], "a")
           today = datetime.datetime.utcnow().date()
