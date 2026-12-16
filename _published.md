@@ -133,3 +133,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-16 | How astronauts sleep in space / exhaled CO2 bubble forms around the face because warm air doesn't rise in zero g, sleeping bags strapped to wall in phone-booth cabins, fans required | deep-dive | How Do Astronauts Sleep Without Suffocating? #shorts | https://www.youtube.com/watch?v=2oGkOOJInKU
 - 2026-12-16 | Why Did the Leaning Tower of Pisa Never Fall? | gh-template | Why Did the Leaning Tower of Pisa Never Fall? The Secret #shorts | https://www.youtube.com/watch?v=zKG0Irjb-vQ
 - 2026-12-16 | Can you actually drink cactus water to survive? | gh-template | Can You Drink Cactus Water To Survive? #shorts | https://www.youtube.com/watch?v=LyVUEwPr0EU
+- 2026-12-16 | What happens if you fall into a quicksand pit? | gh-template | What Happens If You Fall Into Quicksand? The Real Physics #shorts | https://www.youtube.com/watch?v=8R0tXfImfFU

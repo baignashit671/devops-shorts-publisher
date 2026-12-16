@@ -1,0 +1,118 @@
+{
+ "topic": "What happens if you fall into a quicksand pit?",
+ "category": "survival",
+ "slug": "2026-12-16-what-if-you-fall-into-quicksand",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏜️",
+   "text": "QUICKSAND WILL SINK YOU",
+   "line": "What happens if you stumble into a patch of deep quicksand?",
+   "key": "quicksand"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚖️",
+   "value": "2",
+   "unit": "x",
+   "label": "Toll on water density",
+   "cue": "twice",
+   "line": "Most people think it swallows you whole, but it is actually twice as dense as the human body.",
+   "key": "swallows"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌊",
+     "text": "Water mixes"
+    },
+    {
+     "emoji": "🧱",
+     "text": "Sand locks"
+    },
+    {
+     "emoji": "🧍",
+     "text": "You float"
+    }
+   ],
+   "cues": [
+    "mixed",
+    "locks",
+    "waist"
+   ],
+   "line": "When water mixes with fine sand, it turns solid until disturbed, then locks around your legs like concrete.",
+   "key": "disturbed"
+  },
+  {
+   "type": "meter",
+   "emoji": "📉",
+   "label": "MAXIMUM SINK DEPTH",
+   "value": 0.5,
+   "line": "So physics actually prevents you from sinking past your waist because you are far less dense than the mud.",
+   "key": "actually"
+  },
+  {
+   "type": "myth",
+   "myth": "You sink out of sight",
+   "fact": "You naturally float on top",
+   "line": "Hollywood movies lied, because your body naturally floats right on top.",
+   "key": "Hollywood"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🦵",
+   "text": "PANIC CAUSES YOU TO SINK",
+   "line": "The real danger is panicking and thrashing, which creates a vacuum suction holding your boots down.",
+   "key": "panicking"
+  },
+  {
+   "type": "journey",
+   "from": "🤸",
+   "to": "🧘",
+   "label": "Wiggle and lean back",
+   "line": "To escape, you just wiggle your legs to let water in, lean back, and slowly float to safety.",
+   "key": "escape"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "COULD YOU ESCAPE QUICKSAND?",
+   "line": "Could you stay calm if you started sinking?",
+   "key": "started"
+  }
+ ],
+ "sources": [
+  "USGS",
+  "Smithsonian Magazine",
+  "National Geographic"
+ ],
+ "youtube": {
+  "keyword": "what happens if you fall into quicksand",
+  "title": "What Happens If You Fall Into Quicksand? The Real Physics #shorts",
+  "description": "What happens if you fall into quicksand? Movies show you sinking completely out of sight, but real survival science reveals a surprising truth about your body density. Learn why you only sink halfway and the exact technique to wiggle out safely. Sources: USGS, Smithsonian Magazine. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #survival #quicksand #science",
+  "hashtags": [
+   "survival",
+   "quicksand",
+   "science"
+  ],
+  "tags": [
+   "what happens if you fall into quicksand",
+   "quicksand myth",
+   "how to survive quicksand",
+   "real survival science",
+   "outdoor survival tips",
+   "quicksand depth limit",
+   "nature facts",
+   "survival physics",
+   "quick sand",
+   "quicksand escape",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "brand": "HOW THINGS RUN"
+}
