@@ -134,3 +134,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-16 | Why Did the Leaning Tower of Pisa Never Fall? | gh-template | Why Did the Leaning Tower of Pisa Never Fall? The Secret #shorts | https://www.youtube.com/watch?v=zKG0Irjb-vQ
 - 2026-12-16 | Can you actually drink cactus water to survive? | gh-template | Can You Drink Cactus Water To Survive? #shorts | https://www.youtube.com/watch?v=LyVUEwPr0EU
 - 2026-12-16 | What happens if you fall into a quicksand pit? | gh-template | What Happens If You Fall Into Quicksand? The Real Physics #shorts | https://www.youtube.com/watch?v=8R0tXfImfFU
+- 2026-12-16 | Mantis shrimp punch / 50 mph club, up to 10,000 g, under 3 ms, cavitation bubbles boil and flash, prey hit twice, smashed quarter-inch aquarium glass | deep-dive | What If a Mantis Shrimp Punched You? #shorts | https://www.youtube.com/watch?v=PSwwnL7uPF8
