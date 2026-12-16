@@ -5,7 +5,7 @@ name: Update Shorts SEO
 on:
   push:
     branches: [main]
-    paths: ["seo/updates.json"]
+    paths: ["seo/updates.json", "seo/updates-curious.json"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -37,3 +37,12 @@ jobs:
         run: |
           pip install -q google-api-python-client google-auth
           python scripts/update_metadata.py seo/updates.json ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Update video metadata (Curious Universe)
+        if: hashFiles('seo/updates-curious.json') != ''
+        continue-on-error: true   # the Curious token may be upload-only (videos.update needs youtube.force-ssl)
+        env:
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCn0yhDpf0yy_wtlcQUqtZyw
+        run: python scripts/update_metadata.py seo/updates-curious.json ${{ inputs.dry_run && '--dry-run' || '' }}

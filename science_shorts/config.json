@@ -5,14 +5,6 @@
   [
    0,
    3
-  ],
-  [
-   7,
-   7
-  ],
-  [
-   14,
-   10
   ]
  ],
  "paused": false,
@@ -29,5 +21,20 @@
   "14:30",
   "11:30"
  ],
- "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times."
+ "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times.",
+ "ramp_old": [
+  [
+   0,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   14,
+   10
+  ]
+ ],
+ "_ramp_note": "Held at 3/day on 2026-12-16: GitHub-made Shorts averaged ~230 views vs ~1,000 for Claude-made ones (partly bad timing). Re-check views after a week of US-time scheduling before raising."
 }

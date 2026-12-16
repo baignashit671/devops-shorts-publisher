@@ -234,7 +234,9 @@ def seo(d, cat):
     yt = d.setdefault("youtube", {})
     title = EMOJI_RX.sub("", yt.get("title") or d["topic"])
     title = re.sub(r"#\w+|\|", "", title); title = re.sub(r"\s+", " ", title).strip(" -:")
-    if len(title) > 58:
+    if len(title) > 58 and "?" in title[:58]:  # too long: drop the teaser after the question, never cut it mid-phrase
+        title = title[:title.index("?") + 1]
+    elif len(title) > 58:
         title = title[:58].rsplit(" ", 1)[0].rstrip(" ,:-")
     yt["title"] = title + " #shorts"
     desc = EMOJI_RX.sub("", yt.get("description", "")).strip().replace("CHANNEL", CH["name"])
@@ -256,9 +258,11 @@ def seo(d, cat):
 
 
 def similar(a, b):
-    w = lambda s: set(re.findall(r"[a-z]{4,}", s.lower())) - {"what", "happens", "would", "your", "with", "from", "that", "this", "shorts"}
-    A, B = w(a), w(b)
-    return len(A & B) >= max(2, min(len(A), len(B)) - 0) if A and B else False
+    stop = {"what", "happens", "would", "your", "with", "from", "that", "this", "shorts", "really", "could", "there",
+            "truth", "secret", "crazy", "reality", "real", "here", "when", "does", "into"}
+    w = lambda s: {x.rstrip("s") for x in re.findall(r"[a-z]{4,}", s.lower())} - {x.rstrip("s") for x in stop}
+    A, B = w(a), w(b)  # same topic = 60% of the shorter title's key words match (caught 'Metal(s) Touch in Space' twice)
+    return len(A & B) >= max(2, -(-3 * min(len(A), len(B)) // 5)) if A and B else False
 
 
 def main():
