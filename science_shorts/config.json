@@ -1,7 +1,33 @@
 {
  "_help": "How many of the 10 GitHub-made science Shorts run per day. 'ramp' = [days since start, slots allowed]; slots run in rank order (1 = best US time). The 5 Claude-made Shorts are separate. Set paused=true to stop all scheduled runs.",
  "start": "2026-12-10",
- "ramp": [[0, 3], [7, 7], [14, 10]],
+ "ramp": [
+  [
+   0,
+   3
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   14,
+   10
+  ]
+ ],
  "paused": false,
- "privacy": "public"
+ "privacy": "public",
+ "slots_et": [
+  "19:30",
+  "13:30",
+  "16:30",
+  "20:30",
+  "10:30",
+  "22:00",
+  "07:30",
+  "17:30",
+  "14:30",
+  "11:30"
+ ],
+ "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times."
 }

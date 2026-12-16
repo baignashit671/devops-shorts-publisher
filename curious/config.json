@@ -1,7 +1,27 @@
 {
  "_help": "GitHub-made science Shorts for Curious Universe (the 1 Claude-made Short a day is separate). 'ramp' = [days since start, slots allowed], max 4 slots. paused=true stops the scheduled runs.",
  "start": "2026-12-10",
- "ramp": [[0, 2], [7, 3], [14, 4]],
+ "ramp": [
+  [
+   0,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   14,
+   4
+  ]
+ ],
  "paused": false,
- "privacy": "public"
+ "privacy": "public",
+ "slots_et": [
+  "19:00",
+  "12:30",
+  "21:00",
+  "09:30"
+ ],
+ "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times."
 }

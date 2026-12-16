@@ -154,7 +154,9 @@ jobs:
                      'playlist': s.get('category', ''), 'topic': s.get('topic', '')},
                     open('pub/metadata.json', 'w'), indent=1, ensure_ascii=False)
           PY
-          python scripts/seo_check.py pub && cat pub/metadata.json
+          python scripts/seo_check.py pub
+          git pull -q --rebase --autostash || true   # see the slots other runs claimed meanwhile
+          python scripts/pick_slot.py pub curious/config.json curious/results && cat pub/metadata.json
 
       - uses: actions/upload-artifact@v4
         if: steps.gate.outputs.run == 'true'
@@ -198,7 +200,8 @@ jobs:
           import json, os, datetime
           m = json.load(open('pub/metadata.json')); name, url = os.environ['NAME'], os.environ['URL']
           d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
-          json.dump({'name': name, 'url': url, 'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'gh-template'},
+          if m.get('publish_at'): d = m['publish_at'][:10]
+          json.dump({'name': name, 'url': url, 'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'gh-template', 'publish_at': m.get('publish_at', '')},
                     open(f'curious/results/{name}.json', 'w'), indent=1)
           if m['privacy'] == 'public':
               open('curious/_published.md', 'a').write(f"- {d} | {m['topic']} | gh-template | {m['title']} | {url}\n")

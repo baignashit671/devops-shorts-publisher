@@ -37,6 +37,10 @@ body = {
     'status': {'privacyStatus': meta.get('privacy', 'public'), 'selfDeclaredMadeForKids': False, 'embeddable': True,
                'license': 'youtube'},
 }
+# Scheduled publish (scripts/pick_slot.py): upload private, YouTube makes it public at publish_at (UTC, RFC3339).
+if meta.get('publish_at') and meta.get('privacy', 'public') == 'public':
+    body['status'].update(privacyStatus='private', publishAt=meta['publish_at'])
+    print('scheduled publishAt', meta['publish_at'])
 req = yt.videos().insert(part='snippet,status', body=body, notifySubscribers=True,
                          media_body=MediaFileUpload(video, mimetype='video/mp4', chunksize=8 * 1024 * 1024, resumable=True))
 resp, tries = None, 0
