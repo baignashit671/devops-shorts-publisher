@@ -5,6 +5,14 @@
   [
    0,
    2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   12,
+   4
   ]
  ],
  "paused": false,
@@ -16,19 +24,5 @@
   "09:30"
  ],
  "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times.",
- "ramp_old": [
-  [
-   0,
-   2
-  ],
-  [
-   7,
-   3
-  ],
-  [
-   14,
-   4
-  ]
- ],
- "_ramp_note": "Held at 2/day on 2026-12-16 for the same reason as How Things Run."
+ "_ramp_note": "Gradual ramp (2026-12-16): 2 -> 3 -> 4, US prime-time slots (slots_et)."
 }
