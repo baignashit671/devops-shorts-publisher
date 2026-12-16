@@ -1,0 +1,120 @@
+{
+ "topic": "Can astronauts cry in space?",
+ "category": "space",
+ "slug": "2026-12-16-can-astronauts-cry-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😢",
+   "text": "CAN ASTRONAUTS CRY IN SPACE?",
+   "line": "Can astronauts actually cry in space?",
+   "key": "space"
+  },
+  {
+   "type": "stat",
+   "emoji": "💧",
+   "value": "0",
+   "unit": "gravity",
+   "label": "no falling tears",
+   "cue": "zero",
+   "line": "Well, without gravity pulling them down, your tears have nowhere to go.",
+   "key": "without"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👁️",
+   "inner": "ball of water",
+   "label": "trapped fluid",
+   "line": "Instead of rolling down your cheek, the liquid pools into a giant stinging bubble.",
+   "key": "bubble"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💧",
+     "text": "tears pool"
+    },
+    {
+     "emoji": "🔍",
+     "text": "vision blurs"
+    },
+    {
+     "emoji": "🧻",
+     "text": "towel needed"
+    }
+   ],
+   "cues": [
+    "pool",
+    "blurs",
+    "towel"
+   ],
+   "line": "They just spread across your eye, which blurs your vision until you grab a towel.",
+   "key": "spread"
+  },
+  {
+   "type": "myth",
+   "myth": "tears drop down",
+   "fact": "water clings to skin",
+   "line": "Some people think tears evaporate, but surface tension keeps that water stuck right to your face.",
+   "key": "evaporate"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "STING LEVEL",
+   "value": 0.9,
+   "line": "In fact, if you get soap in your eye up there, it causes intense irritation due to surface tension.",
+   "key": "irritation"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚀",
+   "text": "Fluid can be a hazard",
+   "line": "The tricky part? If the water bubble grows too big, it can pool across your face and cause breathing risks.",
+   "key": "breathing"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Could you live without gravity?",
+   "line": "So drop a comment if you could handle crying without tears, and let's see",
+   "key": "handle"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "Smithsonian Magazine",
+  "BBC Science Focus"
+ ],
+ "youtube": {
+  "keyword": "can astronauts cry in space",
+  "title": "Can Astronauts Cry in Space? The Surprising Danger #shorts",
+  "description": "Can astronauts cry in space? Without gravity, tears do not fall down your face. Instead, they pool into a stinging water bubble over your eye that can blur your vision. Discover what really happens to human body fluids in microgravity during NASA space missions. Sources: NASA, Smithsonian Magazine. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "can astronauts cry in space",
+   "crying in space",
+   "microgravity body effects",
+   "astronaut tears",
+   "space station facts",
+   "what happens in space",
+   "nasa astronaut life",
+   "space survival",
+   "human body in space",
+   "zero gravity effects",
+   "space facts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected exaggerated suffocation claim to accurately reflect microgravity fluid behavior.",
+ "brand": "CURIOUS UNIVERSE"
+}
