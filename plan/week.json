@@ -1,6 +1,6 @@
 {
  "week": "2026-12-17..2026-12-23",
- "note": "Plan for the 5-a-day science Shorts task. Facts listed under 'verify' MUST be checked before use; title/hook may be refined.",
+ "note": "Plan for the 5-a-day science Shorts task. Facts listed under 'verify' MUST be checked before use; title/hook may be refined. Audience is the United States: prefer American places, people and history, US units and dollars.",
  "items": [
   {
    "date": "2026-12-17",
@@ -163,24 +163,26 @@
    "slot_et": "18:15",
    "run_et": "17:43",
    "type": "animals",
-   "title": "What If a Box Jellyfish Stung You? #shorts",
-   "keyword": "what if a box jellyfish stung you",
-   "hook": "This jellyfish can stop a heart in minutes.",
-   "hook_type": "urgent warning",
-   "description": "What if a box jellyfish stung you? Its tentacles fire millions of tiny venom darts, and a bad sting can be deadly in minutes. Vinegar helps, but rubbing makes it worse.",
-   "verify": "venom speed; vinegar first aid guidance"
+   "title": "Can a Bull Shark Swim Up the Mississippi? #shorts",
+   "keyword": "bull shark in the mississippi river",
+   "hook": "This shark can live in fresh water.",
+   "hook_type": "bold claim",
+   "description": "Can a bull shark swim up the Mississippi River? Bull sharks can handle fresh water, and one was caught near Alton, Illinois in 1937, almost 1,800 miles from the Gulf of Mexico.",
+   "verify": "1937 Alton IL bull shark record; bull shark osmoregulation; distance from Gulf",
+   "us": "Mississippi River, Illinois, Gulf of Mexico"
   },
   {
    "date": "2026-12-19",
    "slot_et": "21:15",
    "run_et": "20:43",
    "type": "history",
-   "title": "Is the Christmas Truce of 1914 Real? #shorts",
-   "keyword": "christmas truce 1914",
-   "hook": "Enemy soldiers played soccer on Christmas Day.",
-   "hook_type": "myth callout",
-   "description": "Was the Christmas Truce of 1914 real? Along parts of the Western Front, British and German soldiers stopped shooting, swapped gifts and buried their dead. Some even kicked a ball around.",
-   "verify": "1914 truce accounts; soccer accounts"
+   "title": "Why Did Washington Attack on Christmas Night? #shorts",
+   "keyword": "washington crossing the delaware",
+   "hook": "Washington attacked on Christmas night.",
+   "hook_type": "outcome tease",
+   "description": "Why did George Washington cross the Delaware on Christmas night 1776? His army was losing and enlistments were about to run out, so he crossed an icy river in a storm and surprised the Hessians at Trenton.",
+   "verify": "Dec 25-26 1776 crossing; weather; Trenton result; famous painting inaccuracies (1851 Leutze, wrong flag)",
+   "us": "American Revolution, Trenton NJ"
   },
   {
    "date": "2026-12-20",
@@ -199,12 +201,13 @@
    "slot_et": "12:15",
    "run_et": "11:43",
    "type": "history",
-   "title": "What Is Chernobyl's Elephant's Foot? #shorts",
-   "keyword": "chernobyl elephant's foot",
-   "hook": "Standing next to this could kill you.",
-   "hook_type": "urgent warning",
-   "description": "What is the Elephant's Foot at Chernobyl? It's a hardened lump of melted reactor fuel, concrete and sand from 1986, and when it was found it was deadly in minutes.",
-   "verify": "1986 dose rates; corium composition"
+   "title": "Johnstown Flood: Why Was It So Deadly? #shorts",
+   "keyword": "johnstown flood",
+   "hook": "A wall of water hit this town.",
+   "hook_type": "outcome tease",
+   "description": "Why was the 1889 Johnstown Flood so deadly? A neglected dam owned by a rich men's fishing club failed, sending a wall of water and debris into a Pennsylvania town. More than 2,200 people died.",
+   "verify": "May 31 1889; South Fork Dam; South Fork Fishing and Hunting Club; 2,209 deaths; wave height",
+   "us": "Johnstown, Pennsylvania"
   },
   {
    "date": "2026-12-20",
@@ -259,12 +262,13 @@
    "slot_et": "12:15",
    "run_et": "11:43",
    "type": "animals",
-   "title": "What If a Cassowary Attacked You? #shorts",
-   "keyword": "what if a cassowary attacked you",
-   "hook": "This bird has a dagger on each foot.",
-   "hook_type": "urgent warning",
-   "description": "What if a cassowary attacked you? This flightless bird can run around 30 mph and has a long, sharp claw on its inner toe. Here's how to survive one.",
-   "verify": "claw length; speed; 2019 Florida fatal attack"
+   "title": "What If a Portuguese Man o' War Stung You? #shorts",
+   "keyword": "portuguese man o war sting",
+   "hook": "This isn't even one animal.",
+   "hook_type": "secret reveal",
+   "description": "What if a Portuguese man o' war stung you? They wash up on Florida and Gulf Coast beaches, and their tentacles still sting even when they're dead on the sand. And it's not a jellyfish: it's a colony of tiny animals.",
+   "verify": "siphonophore colony; tentacle length; stings after death; Florida/Texas beach warnings; first aid",
+   "us": "Florida and Gulf Coast beaches"
   },
   {
    "date": "2026-12-21",
