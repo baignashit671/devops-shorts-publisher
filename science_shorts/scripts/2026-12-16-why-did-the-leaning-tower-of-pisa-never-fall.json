@@ -1,0 +1,120 @@
+{
+ "topic": "Why Did the Leaning Tower of Pisa Never Fall?",
+ "category": "engineering",
+ "slug": "2026-12-16-why-did-the-leaning-tower-of-pisa-never-fall",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏛️",
+   "text": "WHY DOESN'T PISA FALL?",
+   "line": "Why hasn't the Leaning Tower of Pisa finally tipped over and crashed?",
+   "key": "Leaning"
+  },
+  {
+   "type": "stat",
+   "emoji": "📐",
+   "value": "13",
+   "unit": "feet",
+   "label": "current lean distance",
+   "line": "It leans about thirteen feet off center, which defies normal engineering rules completely.",
+   "cue": "thirteen",
+   "key": "engineering"
+  },
+  {
+   "type": "journey",
+   "from": "🏗️",
+   "to": "⏳",
+   "label": "centuries of tilting",
+   "line": "Builders started construction in eleven seventy-three, but the soft soil immediately betrayed them.",
+   "key": "construction"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌍",
+   "inner": "mud and clay",
+   "label": "unstable river silt",
+   "line": "One side of the foundation sits on dense clay, while the other rests on loose river mud.",
+   "key": "foundation"
+  },
+  {
+   "type": "myth",
+   "myth": "It was built crooked on purpose",
+   "fact": "Soil failure caused the leaning",
+   "line": "Many people believe it was built crooked on purpose, but accidental soil failure caused it.",
+   "key": "accidental"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⛏️",
+     "text": "soil extraction"
+    },
+    {
+     "emoji": "⚓",
+     "text": "lead weights"
+    },
+    {
+     "emoji": "🔩",
+     "text": "steel anchors"
+    }
+   ],
+   "cues": [
+    "extraction",
+    "weights",
+    "anchors"
+   ],
+   "line": "Engineers finally saved it using soil extraction, six hundred metric tons of lead, and steel anchors.",
+   "key": "extraction"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛡️",
+   "text": "Soil-structure interaction saved it",
+   "line": "The craziest part is that the soft ground actually cushioned the tower from earthquake vibrations.",
+   "key": "earthquake"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Would you climb to the top?",
+   "line": "Would you climb to the top, or why hasn't this crashed?",
+   "key": "crashed"
+  }
+ ],
+ "sources": [
+  "Opera della Primaziale Pisana",
+  "BBC Science",
+  "University of Bristol Engineering Study"
+ ],
+ "youtube": {
+  "keyword": "why did the leaning tower of pisa never fall",
+  "title": "Why Did the Leaning Tower of Pisa Never Fall? The Secret #shorts",
+  "description": "Why did the Leaning Tower of Pisa never fall over despite leaning for centuries? Discover the surprising engineering science and soil mechanics that saved this famous Italian landmark from a total collapse. Learn how unstable mud, modern soil extraction, and earthquake physics keep the structure standing today. Sources: Pisa Opera, University of Bristol. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #engineering #architecture #history #science",
+  "hashtags": [
+   "engineering",
+   "architecture",
+   "history",
+   "science"
+  ],
+  "tags": [
+   "why did the leaning tower of pisa never fall",
+   "leaning tower of pisa history",
+   "how does pisa stay up",
+   "pisa tower engineering",
+   "famous structures",
+   "engineering marvels",
+   "science shorts",
+   "what if",
+   "how things run",
+   "pisa lean angle",
+   "earthquake physics",
+   "soil mechanics",
+   "historical buildings",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected the lean distance from 19 feet to ~13 feet and the construction start year from 1273 to 1173.",
+ "brand": "HOW THINGS RUN"
+}
