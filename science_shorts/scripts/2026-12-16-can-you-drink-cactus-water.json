@@ -1,0 +1,127 @@
+{
+ "topic": "Can you actually drink cactus water to survive?",
+ "category": "survival",
+ "slug": "2026-12-16-can-you-drink-cactus-water",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌵",
+   "text": "CAN YOU DRINK CACTUS WATER?",
+   "line": "Can you really drink cactus water if you're stranded in the desert?",
+   "key": "desert"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌡️",
+   "label": "DEHYDRATION RISK",
+   "value": 0.9,
+   "line": "When your water runs out, that cactus looks like a life-saving canteen.",
+   "key": "canteen"
+  },
+  {
+   "type": "myth",
+   "myth": "Cactus juice is pure water",
+   "fact": "Most cactus juice causes illness",
+   "line": "But don't be fooled by the movies; most cactus sap is not pure water.",
+   "key": "fooled"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧪",
+   "value": "2",
+   "unit": "alkaloids",
+   "label": "chemical toxins",
+   "cue": "alkaloids",
+   "line": "Many species are packed with bitter alkaloids and acids that make you vomit.",
+   "key": "alkaloids"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🤮",
+     "text": "causes violent vomiting"
+    },
+    {
+     "emoji": "💧",
+     "text": "loses body fluids"
+    },
+    {
+     "emoji": "💀",
+     "text": "accelerates fatal dehydration"
+    }
+   ],
+   "cues": [
+    "vomiting",
+    "fluids",
+    "dehydration"
+   ],
+   "line": "Drinking it causes violent vomiting, which makes you lose precious fluids, accelerating fatal dehydration.",
+   "key": "dehydration"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌵",
+    "label": "Cactus sap",
+    "value": 0
+   },
+   "b": {
+    "emoji": "💧",
+    "label": "Safe water",
+    "value": 1
+   },
+   "unit": "drinkable",
+   "line": "Very few cacti provide liquid that won't make you sick, and most will.",
+   "key": "provide"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🏜️",
+   "text": "YOUR BODY NEEDS WATER, FAST",
+   "line": "The craziest part is that your body just doesn't have the stomach for it.",
+   "key": "stomach"
+  },
+  {
+   "type": "cta",
+   "emoji": "🥤",
+   "text": "WOULD YOU RISK IT?",
+   "line": "Would you risk drinking it if you were lost, or stick to searching for springs?",
+   "key": "springs"
+  }
+ ],
+ "sources": [
+  "National Park Service (Desert Survival Guide)",
+  "Arizona-Sonora Desert Museum"
+ ],
+ "youtube": {
+  "keyword": "can you drink cactus water",
+  "title": "Can You Drink Cactus Water To Survive? #shorts",
+  "description": "Can you drink cactus water to survive in the desert? Many survival movies suggest cutting open a cactus for a drink, but the reality is much more dangerous. Most cactus sap is filled with bitter compounds that cause violent vomiting and diarrhea, which will dehydrate you even faster in extreme heat. We explain why drinking cactus juice is a survival myth that could cost you your life, and which rare species are actually safe. Learn the truth about desert survival and water sources. Sources: National Park Service, Arizona-Sonora Desert Museum. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #survival #desert #science",
+  "hashtags": [
+   "survival",
+   "desert",
+   "science"
+  ],
+  "tags": [
+   "can you drink cactus water",
+   "cactus water survival myth",
+   "desert survival tips",
+   "drinking cactus juice",
+   "survival myths",
+   "desert survival guide",
+   "how to find water in desert",
+   "science shorts",
+   "what if",
+   "survival facts",
+   "nature facts",
+   "desert dangers",
+   "cactus facts",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Changed specific claim about Fishhook Barrel Cactus to a general statement for strict factual accuracy regarding survival risks.",
+ "brand": "HOW THINGS RUN"
+}
