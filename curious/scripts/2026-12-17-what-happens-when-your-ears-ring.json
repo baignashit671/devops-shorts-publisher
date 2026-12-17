@@ -1,0 +1,118 @@
+{
+ "topic": "What Happens When Your Ears Ring After a Concert?",
+ "category": "body",
+ "slug": "2026-12-17-what-happens-when-your-ears-ring",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎧",
+   "text": "WHY DO EARS RING?",
+   "line": "Ever leave a loud concert with that annoying ringing in your ears?",
+   "key": "annoying"
+  },
+  {
+   "type": "stat",
+   "emoji": "🎸",
+   "value": "110",
+   "unit": "dB",
+   "label": "Concert Volume Level",
+   "cue": "hundred",
+   "line": "That concert hits a staggering one hundred ten decibels right by the speakers.",
+   "key": "staggering"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👂",
+   "inner": "sensory hair cells bent and strained",
+   "label": "Inside Your Cochlea",
+   "cue": "strained",
+   "line": "Inside your inner ear, delicate microscopic hair cells get temporarily bent and strained by the sound.",
+   "key": "microscopic"
+  },
+  {
+   "type": "meter",
+   "emoji": "🚨",
+   "label": "DAMAGE LEVEL",
+   "value": 0.85,
+   "line": "That ringing is actually your stressed auditory nerve cells firing abnormal signals of distress.",
+   "key": "actually"
+  },
+  {
+   "type": "myth",
+   "myth": "Ringing means permanent deafness instantly",
+   "fact": "Cells bounce back if you rest",
+   "line": "Many people mistakenly believe this ringing means permanent deafness will happen to them instantly.",
+   "key": "mistakenly"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛋️",
+     "text": "Quiet room"
+    },
+    {
+     "emoji": "⏳",
+     "text": "Forty eight hours"
+    },
+    {
+     "emoji": "🌿",
+     "text": "Cells recover"
+    }
+   ],
+   "cues": [
+    "quiet",
+    "hours",
+    "recover"
+   ],
+   "line": "If you sit in a quiet room for forty eight hours, most of those strained cells can often recover.",
+   "key": "strained"
+  },
+  {
+   "type": "reveal",
+   "emoji": "📉",
+   "text": "Repeated ringing harms your high frequency hearing",
+   "line": "Repeated ringing harms your high frequency hearing",
+   "key": "frequency"
+  },
+  {
+   "type": "cta",
+   "emoji": "🔊",
+   "text": "Do you wear earplugs at concerts?",
+   "line": "Do you wear earplugs at concerts?",
+   "key": "earplugs"
+  }
+ ],
+ "sources": [
+  "CDC Noise and Hearing Loss",
+  "Mayo Clinic Tinnitus Overview",
+  "NIH National Institute on Deafness"
+ ],
+ "youtube": {
+  "keyword": "what happens when your ears ring",
+  "title": "What Happens When Your Ears Ring After a Concert? #shorts",
+  "description": "Ever leave a loud show with that annoying ringing in your ears? Discover what is actually happening to the microscopic hair cells in your inner ear when loud music strains them. Learn why that high pitched whine is a sign of cellular distress and how long it takes your hearing to recover. Sources: CDC, Mayo Clinic. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #ears #hearing #science",
+  "hashtags": [
+   "ears",
+   "hearing",
+   "science"
+  ],
+  "tags": [
+   "what happens when your ears ring",
+   "ear ringing after concert",
+   "tinnitus science",
+   "how hearing works",
+   "loud music ear damage",
+   "cochlear hair cells",
+   "auditory health",
+   "science shorts",
+   "what if",
+   "human body facts",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected exaggerated claims about hair cells being 'crushed flat' and neurons 'dying' to scientifically accurate descriptions of cellular strain and temporary stress.",
+ "brand": "CURIOUS UNIVERSE"
+}
