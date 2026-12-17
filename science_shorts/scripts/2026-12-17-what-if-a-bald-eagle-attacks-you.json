@@ -1,0 +1,127 @@
+{
+ "topic": "What happens if a bald eagle attacks you?",
+ "category": "nature",
+ "slug": "2026-12-17-what-if-a-bald-eagle-attacks-you",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦅",
+   "text": "BALD EAGLE ATTACK",
+   "line": "What happens if a wild bald eagle decides to attack you?",
+   "key": "wild"
+  },
+  {
+   "type": "stat",
+   "emoji": "✊",
+   "value": "400",
+   "unit": "PSI",
+   "label": "Grip crushing force",
+   "cue": "four",
+   "line": "Their massive talons snap down with four hundred pounds of pressure per square inch.",
+   "key": "pressure"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦅",
+    "label": "Eagle talon",
+    "value": 2.0
+   },
+   "b": {
+    "emoji": "🔪",
+    "label": "Pocket knife",
+    "value": 3.0
+   },
+   "unit": "inches long",
+   "line": "Those back talons can grow up to two inches long, piercing deep like sharp blades.",
+   "key": "piercing"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "DEFENSE RATING",
+   "value": 0.85,
+   "line": "Most aggressive strikes happen near nesting sites during early spring when protecting chicks.",
+   "key": "aggressive"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🚶",
+     "text": "Walk away"
+    },
+    {
+     "emoji": "🎒",
+     "text": "Shield head"
+    },
+    {
+     "emoji": "🏃",
+     "text": "Never run"
+    }
+   ],
+   "cues": [
+    "walk",
+    "shield",
+    "run"
+   ],
+   "line": "If one swoops, you need to walk backward slowly while shielding your face.",
+   "key": "shielding"
+  },
+  {
+   "type": "myth",
+   "myth": "They hunt humans",
+   "fact": "Usually just a warning dive",
+   "line": "People think they hunt humans, but it is almost always just a fierce territorial warning.",
+   "key": "territorial"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚖️",
+   "text": "Federal law protects them from you",
+   "line": "The craziest part? Harming one of these federally protected birds can land you in federal prison.",
+   "key": "federally"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Could you win a bird fight?",
+   "line": "Could you survive a bird fight, or what wild animal attacks you next?",
+   "key": "survive"
+  }
+ ],
+ "sources": [
+  "US Fish and Wildlife Service",
+  "National Audubon Society",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "what if a bald eagle attacks you",
+  "title": "What Happens If a Bald Eagle Attacks You? The Real Danger #shorts",
+  "description": "What happens if a bald eagle attacks you? Discover the surprising reality of America's national bird and its incredible grip strength. While bald eagle attacks are rare, their talons pack a massive punch. Learn how these powerful raptors defend their nests and what you should do if you encounter an aggressive bird in the wild. Sources: US Fish and Wildlife Service, National Audubon Society. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #baldeagle #animals #wildlife #science",
+  "hashtags": [
+   "baldeagle",
+   "animals",
+   "wildlife"
+  ],
+  "tags": [
+   "what if a bald eagle attacks you",
+   "bald eagle attack",
+   "bird attack",
+   "raptor defense",
+   "wild animals us",
+   "animal facts",
+   "nature facts",
+   "us fish and wildlife",
+   "bird of prey",
+   "dangerous animals",
+   "science shorts",
+   "what if",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Corrected bald eagle rear talon length from 2.5 inches to the scientifically accurate maximum of around 2 inches.",
+ "brand": "HOW THINGS RUN"
+}

@@ -140,3 +140,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-16 | Standing on a neutron star / 12 miles wide, up to 2 solar masses, sugar cube = 1 billion tons (NASA), gravity ~200 billion x crushes you flat, 3-ft fall hits at millions of mph, gold forged in neutron star mergers (GW170817 kilonova 2017) | deep-dive | What If You Stood on a Neutron Star? #shorts | https://www.youtube.com/watch?v=gs7S1BjT6ak
 - 2026-12-17 | What happens if you hold in a fart? | gh-template | What Happens If You Hold In A Fart? The Science Of Gas #shorts | https://www.youtube.com/watch?v=Z4Y46FZad-I
 - 2026-12-17 | What happens if lightning strikes your car? | gh-template | What Happens If Lightning Strikes Your Car? #shorts | https://www.youtube.com/watch?v=KdEiFM8Oorw
+- 2026-12-18 | What happens if a bald eagle attacks you? | gh-template | What Happens If a Bald Eagle Attacks You? The Real Danger #shorts | https://www.youtube.com/watch?v=s2hRDtQh2J4
