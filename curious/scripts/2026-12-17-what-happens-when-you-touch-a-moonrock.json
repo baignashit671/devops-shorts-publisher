@@ -1,0 +1,111 @@
+{
+ "topic": "What happens when you touch a moonrock?",
+ "category": "space",
+ "slug": "2026-12-17-what-happens-when-you-touch-a-moonrock",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌕",
+   "text": "TOUCHING A MOONROCK",
+   "line": "What actually happens if you touch a real rock from the Moon?",
+   "key": "actually"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌵",
+   "value": "0",
+   "unit": "%",
+   "label": "moisture inside the sample",
+   "line": "Unlike Earth rocks, moonrocks contain zero moisture and are extremely abrasive to human skin.",
+   "cue": "zero",
+   "key": "moonrocks"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🪨",
+   "inner": "sharp glass shards",
+   "label": "microscopic jagged edges",
+   "line": "Under a microscope, they aren't smooth pebbles at all, but razor-sharp volcanic glass shards.",
+   "key": "microscope"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "👃",
+     "text": "smells like gunpowder"
+    },
+    {
+     "emoji": "🧤",
+     "text": "sticks to suits"
+    },
+    {
+     "emoji": "⚠️",
+     "text": "causes lunar hayfever"
+    }
+   ],
+   "line": "Apollo astronauts reported the dust smells like spent gunpowder, clings to suits via static, and triggers sneezing fits.",
+   "cues": [
+    "gunpowder",
+    "gloves",
+    "sneezing"
+   ],
+   "key": "astronauts"
+  },
+  {
+   "type": "myth",
+   "myth": "Moonrocks are radioactive",
+   "fact": "Safe to touch in a lab",
+   "line": "Moonrocks are not dangerously radioactive, but they are handled in labs to prevent contamination.",
+   "key": "dangerously"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💨",
+   "text": "Breathing dust ruins lungs",
+   "line": "The real danger is inhaling the fine dust, which can cause severe respiratory irritation.",
+   "key": "inhaling"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌕",
+   "text": "Would you touch a moonrock?",
+   "line": "Would you dare touch a piece of the Moon if you had the chance?",
+   "key": "chance"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum",
+  "Lunar and Planetary Institute"
+ ],
+ "youtube": {
+  "keyword": "what happens if you touch a moonrock",
+  "title": "What Happens If You Touch a Moonrock? The Hidden Danger #shorts",
+  "description": "What happens if you touch a moonrock? While moonrocks are safe to handle in a lab, they hold surprising secrets. Apollo astronauts discovered that lunar dust smells like spent gunpowder, sticks to suits with static electricity, and features razor-sharp volcanic glass shards that can irritate your lungs. Learn the real science behind handling samples from the Moon. Sources: NASA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #moon #nasa #science",
+  "hashtags": [
+   "space",
+   "moon",
+   "nasa"
+  ],
+  "tags": [
+   "what happens if you touch a moonrock",
+   "moon rock smell",
+   "lunar dust danger",
+   "apollo moon rocks",
+   "what does the moon smell like",
+   "space facts",
+   "nasa missions",
+   "moon dust glass",
+   "touching moon rocks",
+   "apollo astronaut stories",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected the claim about skin oils, clarified handling protocols, and adjusted the lung irritation description for accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
