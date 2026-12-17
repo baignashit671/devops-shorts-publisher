@@ -29,3 +29,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-16 | Can a whale swallow you / humpback scooped up Cape Cod lobster diver Michael Packard 2021, ~30 s in mouth, throat fist-sized, spat out | deep-dive | Can a Whale Swallow You Whole? #shorts | https://www.youtube.com/watch?v=DoKBqq8rfDQ
 - 2026-12-17 | Can astronauts cry in space? | gh-template | Can Astronauts Cry in Space? The Surprising Danger #shorts | https://www.youtube.com/watch?v=nt29r2KcLRU
 - 2026-12-17 | What happens when you touch a moonrock? | gh-template | What Happens If You Touch a Moonrock? The Hidden Danger #shorts | https://www.youtube.com/watch?v=u5kixDZnTMU
+- 2026-12-18 | What should you do if a deer jumps in front of your car? | gh-template | What If a Deer Jumps in Front of Your Car? #shorts | https://www.youtube.com/watch?v=9EbmpYXN1s0

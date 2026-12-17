@@ -1,0 +1,136 @@
+{
+ "topic": "What should you do if a deer jumps in front of your car?",
+ "category": "survival",
+ "slug": "2026-12-17-what-if-a-deer-jumps-in-front-of-your-car",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦌",
+   "text": "DEER JUMPS IN FRONT OF CAR?",
+   "line": "If a deer jumps in your headlights, your instinct is dead wrong.",
+   "key": "wrong"
+  },
+  {
+   "type": "stat",
+   "emoji": "🚗",
+   "value": "1.5",
+   "unit": "MILLION",
+   "label": "US CRASHES PER YEAR",
+   "cue": "million",
+   "line": "Over one point five million deer crashes hit American roads each year.",
+   "key": "million"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦌",
+    "label": "HIT DEER",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🌲",
+    "label": "SWERVE TREE",
+    "value": 10
+   },
+   "unit": "x DANGER",
+   "line": "Your brain screams to swerve, but hitting trees or oncoming traffic is far deadlier.",
+   "key": "swerve"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "BRAKE HARD"
+    },
+    {
+     "emoji": "↔️",
+     "text": "STAY STRAIGHT"
+    },
+    {
+     "emoji": "🔒",
+     "text": "HOLD FIRM"
+    }
+   ],
+   "cues": [
+    "brake",
+    "straight",
+    "lane"
+   ],
+   "line": "Instead, brake hard and stay completely straight in your lane.",
+   "key": "straight"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚙",
+   "inner": "🔻",
+   "label": "HOLD BRAKES DOWN",
+   "line": "Braking hard through impact bleeds off critical crash energy.",
+   "key": "energy"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💥",
+   "text": "NEVER RELEASE BRAKE",
+   "line": "Releasing the brake right before impact makes collisions far deadlier.",
+   "key": "deadlier"
+  },
+  {
+   "type": "meter",
+   "emoji": "🛡️",
+   "label": "SURVIVAL RATE",
+   "value": 0.99,
+   "line": "Keep your antilock brakes pinned completely until you stop.",
+   "key": "pinned"
+  },
+  {
+   "type": "journey",
+   "from": "⚡",
+   "to": "🛑",
+   "label": "SPEED DROPS FAST",
+   "line": "Lower speed lets your vehicle's crumple zone absorb the blow.",
+   "key": "absorb"
+  },
+  {
+   "type": "cta",
+   "emoji": "👀",
+   "text": "COULD YOU NOT SWERVE?",
+   "line": "If you saw glowing eyes tonight, could you avoid swerving?",
+   "key": "swerving"
+  }
+ ],
+ "sources": [
+  "Insurance Institute for Highway Safety (IIHS)",
+  "National Highway Traffic Safety Administration (NHTSA)",
+  "AAA Foundation for Traffic Safety"
+ ],
+ "youtube": {
+  "keyword": "hit a deer while driving",
+  "title": "What If a Deer Jumps in Front of Your Car? #shorts",
+  "description": "What should you do if a deer jumps in front of your car? Over one million drivers hit a deer while driving every single year across America, especially during fall and winter months. While your immediate panic instinct is to swerve, highway safety physics prove swerving into trees or opposing traffic causes the vast majority of fatal collisions. Instead, braking straight in your lane and holding the pedal down firmly bleeds off deadly crash energy, allowing your vehicle's crumple zone to absorb the impact. Sources: IIHS, NHTSA, AAA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #survival #drivingtips #science",
+  "hashtags": [
+   "survival",
+   "drivingtips",
+   "science"
+  ],
+  "tags": [
+   "hit a deer while driving",
+   "what to do if you hit a deer",
+   "deer jumps in front of car",
+   "deer car accident survival",
+   "should you swerve for a deer",
+   "winter driving safety tips",
+   "deer vehicle collision physics",
+   "antilock braking system",
+   "defensive driving deer",
+   "science shorts",
+   "what if",
+   "survival science",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected dangerous myth advising drivers to release brakes before impact; NHTSA and AAA instruct drivers to brake firmly through impact.",
+ "brand": "CURIOUS UNIVERSE"
+}
