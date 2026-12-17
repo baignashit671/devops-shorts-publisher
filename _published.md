@@ -141,3 +141,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-17 | What happens if you hold in a fart? | gh-template | What Happens If You Hold In A Fart? The Science Of Gas #shorts | https://www.youtube.com/watch?v=Z4Y46FZad-I
 - 2026-12-17 | What happens if lightning strikes your car? | gh-template | What Happens If Lightning Strikes Your Car? #shorts | https://www.youtube.com/watch?v=KdEiFM8Oorw
 - 2026-12-18 | What happens if a bald eagle attacks you? | gh-template | What Happens If a Bald Eagle Attacks You? The Real Danger #shorts | https://www.youtube.com/watch?v=s2hRDtQh2J4
+- 2026-12-17 | Polar bear hunting humans / smell a seal 0.6+ mi away under 3 ft of snow, predatory in most of 73 attacks (1870-2014), nearly invisible to infrared cameras | deep-dive | What If a Polar Bear Hunted You? #shorts | https://www.youtube.com/watch?v=dRGuYz9rQPY
