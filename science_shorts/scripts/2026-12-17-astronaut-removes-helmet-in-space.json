@@ -1,0 +1,128 @@
+{
+ "topic": "What happens if an astronaut removes their helmet in space?",
+ "category": "space",
+ "slug": "2026-12-17-astronaut-removes-helmet-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧑‍🚀",
+   "text": "WHAT IF YOU REMOVED YOUR HELMET?",
+   "line": "WHAT IF YOU REMOVED YOUR HELMET?",
+   "key": "REMOVED"
+  },
+  {
+   "type": "stat",
+   "emoji": "💨",
+   "value": "15",
+   "unit": "seconds",
+   "label": "until you pass out",
+   "cue": "fifteen",
+   "line": "You only have about fifteen seconds of consciousness before you completely pass out.",
+   "key": "consciousness"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌬️",
+     "text": "air rushes out"
+    },
+    {
+     "emoji": "🌡️",
+     "text": "saliva boils away"
+    },
+    {
+     "emoji": "💤",
+     "text": "oxygen drops fast"
+    }
+   ],
+   "cues": [
+    "air",
+    "saliva",
+    "oxygen"
+   ],
+   "line": "Every drop of air rushes out of your lungs instantly.",
+   "key": "instantly"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌍",
+    "label": "Earth PSI",
+    "value": 14.7
+   },
+   "b": {
+    "emoji": "🌌",
+    "label": "Space PSI",
+    "value": 0.0
+   },
+   "unit": "PSI",
+   "line": "Earth provides fourteen pounds of pressure, while deep space drops down to near zero.",
+   "key": "provides"
+  },
+  {
+   "line": "With zero outside pressure, gases and water in your tissues expand.",
+   "type": "zoom",
+   "emoji": "🩸",
+   "inner": "bubbles form",
+   "label": "blood pressure drop",
+   "key": "pressure"
+  },
+  {
+   "type": "myth",
+   "myth": "you instantly freeze solid",
+   "fact": "heat leaves body very slowly",
+   "line": "Most people think you freeze solid, but heat actually leaves very slowly.",
+   "key": "actually"
+  },
+  {
+   "type": "reveal",
+   "emoji": "😲",
+   "text": "your body doubles in size",
+   "line": "your body can double in size",
+   "key": "double"
+  },
+  {
+   "line": "The craziest part is your body swells up like a giant balloon.",
+   "type": "cta",
+   "emoji": "🚀",
+   "text": "Could you survive ninety seconds?",
+   "key": "swells"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "Smithsonian Air and Space Museum",
+  "ESA"
+ ],
+ "youtube": {
+  "keyword": "what happens if you remove your helmet in space",
+  "title": "What Happens If You Remove Your Helmet in Space? #shorts",
+  "description": "What happens if you remove your helmet in space? You might think you instantly freeze or explode, but the reality of a space vacuum is much weirder. Discover how your body reacts to zero pressure within seconds and what actually happens to your blood and skin. Sources: NASA, ESA. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "what happens if you remove your helmet in space",
+   "astronaut helmet in space",
+   "space vacuum human body",
+   "what happens in space without a suit",
+   "space exposure facts",
+   "astronaut facts",
+   "zero gravity body changes",
+   "space survival",
+   "nasa space facts",
+   "astronomy shorts",
+   "science shorts",
+   "what if space",
+   "how things run",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected 'absolute zero' (temperature, not pressure) to 'near zero', replaced inaccurate claim of 'overheating first' with slow radiative heat loss, and clarified tissue swelling rather than blood boiling/skin doubling.",
+ "brand": "HOW THINGS RUN"
+}
