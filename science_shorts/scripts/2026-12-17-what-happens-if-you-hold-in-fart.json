@@ -1,0 +1,120 @@
+{
+ "topic": "What happens if you hold in a fart?",
+ "category": "body",
+ "slug": "2026-12-17-what-happens-if-you-hold-in-fart",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "💨",
+   "text": "WHAT IF YOU HOLD IT IN?",
+   "line": "WHAT IF YOU HOLD IT IN?",
+   "key": "WHAT"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🧠",
+     "text": "Brain signals hold"
+    },
+    {
+     "emoji": "🫁",
+     "text": "Gas travels up"
+    },
+    {
+     "emoji": "👃",
+     "text": "Exhaled through lungs"
+    }
+   ],
+   "cues": [
+    "hold",
+    "travels",
+    "lungs"
+   ],
+   "line": "Your brain tells muscles to hold the trapped gas inside your body.",
+   "key": "muscles"
+  },
+  {
+   "type": "stat",
+   "emoji": "🎈",
+   "value": "0.5",
+   "unit": "liters",
+   "label": "daily gas production",
+   "cue": "liters",
+   "line": "Your gut produces about zero point five liters of gas every single day.",
+   "key": "produces"
+  },
+  {
+   "type": "meter",
+   "emoji": "📈",
+   "label": "PRESSURE BUILDUP LEVEL",
+   "value": 0.7,
+   "line": "Internal pressure starts to build up slightly inside your digestive tract now.",
+   "key": "digestive"
+  },
+  {
+   "type": "myth",
+   "myth": "It disappears into thin air",
+   "fact": "Gas must exit somewhere else",
+   "line": "Many people think it just vanishes into thin air, but that is false.",
+   "key": "vanishes"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🩸",
+   "inner": "Gas enters blood",
+   "label": "the bloodstream absorption",
+   "line": "Instead, some gas can be absorbed into your circulating bloodstream instead.",
+   "key": "circulating"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🤢",
+   "text": "IT COMES OUT YOUR BREATH",
+   "line": "IT COMES OUT YOUR BREATH",
+   "key": "BREATH"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "DO YOU HOLD IT IN?",
+   "line": "DO YOU HOLD IT IN?",
+   "key": "HOLD"
+  }
+ ],
+ "sources": [
+  "National Institutes of Health",
+  "University of Copenhagen",
+  "BBC Science Focus"
+ ],
+ "youtube": {
+  "keyword": "what happens if you hold in a fart",
+  "title": "What Happens If You Hold In A Fart? The Science Of Gas #shorts",
+  "description": "What happens if you hold in a fart? It might feel polite to keep it in, but your body has to deal with that trapped gas somehow. Contrary to popular belief, it does not just disappear. Science shows that when you suppress flatulence, some gas can be absorbed into your bloodstream and eventually expelled through your lungs as you breathe. It sounds bizarre, but it is the biological reality of how your digestive system processes gas when you refuse to let it out. Learn how your body manages this pressure. Sources: NIH, University of Copenhagen. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #science #humanbody #facts",
+  "hashtags": [
+   "science",
+   "humanbody",
+   "facts"
+  ],
+  "tags": [
+   "what happens if you hold in a fart",
+   "is it bad to hold in gas",
+   "digestive system facts",
+   "human body science",
+   "science shorts",
+   "what if",
+   "biology facts",
+   "how digestion works",
+   "trapped gas",
+   "flatulence science",
+   "body curiosities",
+   "science for adults",
+   "health myths explained",
+   "funny science facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Clarified that pressure builds slightly and only some gas is absorbed into the bloodstream for complete scientific accuracy.",
+ "brand": "HOW THINGS RUN"
+}
