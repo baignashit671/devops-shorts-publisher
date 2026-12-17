@@ -31,3 +31,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-17 | What happens when you touch a moonrock? | gh-template | What Happens If You Touch a Moonrock? The Hidden Danger #shorts | https://www.youtube.com/watch?v=u5kixDZnTMU
 - 2026-12-18 | What should you do if a deer jumps in front of your car? | gh-template | What If a Deer Jumps in Front of Your Car? #shorts | https://www.youtube.com/watch?v=9EbmpYXN1s0
 - 2026-12-18 | What Happens When Your Ears Ring After a Concert? | gh-template | What Happens When Your Ears Ring After a Concert? #shorts | https://www.youtube.com/watch?v=sY0DWFDM9DY
+- 2026-12-17 | Exploding trees / frost cracks in extreme cold | deep-dive | Can Trees Explode in the Cold? #shorts | https://www.youtube.com/watch?v=CZtOa_B7OPo
