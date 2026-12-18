@@ -1,0 +1,136 @@
+{
+ "topic": "What happens if you touch dry ice with bare skin?",
+ "category": "body",
+ "slug": "2026-12-18-what-if-you-touch-dry-ice",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧊",
+   "text": "WHAT IF YOU TOUCH DRY ICE?",
+   "line": "What actually happens if you touch dry ice with your bare skin?",
+   "key": "touch"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "109.3",
+   "unit": "°F",
+   "label": "DRY ICE TEMPERATURE",
+   "line": "Well, dry ice is solid carbon dioxide chilling at negative one hundred nine point three degrees.",
+   "cue": "nine",
+   "key": "chilling"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🖐️",
+     "text": "Contact occurs"
+    },
+    {
+     "emoji": "❄️",
+     "text": "Rapid freezing"
+    },
+    {
+     "emoji": "🩹",
+     "text": "Cell damage"
+    }
+   ],
+   "cues": [
+    "contact",
+    "freezing",
+    "damage"
+   ],
+   "line": "The moment of contact triggers rapid freezing, which causes immediate damage to your skin cells.",
+   "key": "immediate"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "FROSTBITE RISK",
+   "value": 0.9,
+   "line": "Your body's moisture instantly turns to ice, creating a deep burn that feels like fire.",
+   "key": "instantly"
+  },
+  {
+   "type": "myth",
+   "myth": "It is just like regular ice",
+   "fact": "It causes severe cryogenic freeze burns",
+   "line": "Don't mistake it for regular ice cubes, because this causes severe cryogenic freeze burns.",
+   "key": "cryogenic"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🧊",
+    "label": "DRY ICE",
+    "value": -109.3
+   },
+   "b": {
+    "emoji": "❄️",
+    "label": "WATER ICE",
+    "value": 32
+   },
+   "unit": "°F",
+   "line": "That is over one hundred forty degrees colder than the ice sitting in your soda.",
+   "key": "forty"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🔬",
+   "inner": "Cellular rupture",
+   "label": "WHAT HAPPENS TO CELLS",
+   "line": "Your surface cells actually crystallize and fracture, leaving you with a permanent scar or worse.",
+   "key": "crystallize"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🧤",
+   "text": "ALWAYS USE THICK INSULATED GLOVES",
+   "line": "The craziest part is that even brief contact can cause painful blistering and nerve injury.",
+   "key": "blistering"
+  },
+  {
+   "type": "cta",
+   "emoji": "🧤",
+   "text": "WOULD YOU EVER HOLD THIS?",
+   "line": "Would you ever try to hold a block of this stuff with your bare hands?",
+   "key": "hold"
+  }
+ ],
+ "sources": [
+  "CDC National Institute for Occupational Safety and Health",
+  "University of Washington Environmental Health and Safety",
+  "NIH MedlinePlus"
+ ],
+ "youtube": {
+  "keyword": "what happens if you touch dry ice",
+  "title": "What Happens If You Touch Dry Ice With Bare Skin #shorts",
+  "description": "What happens if you touch dry ice with bare skin? This science experiment might seem cool, but the results are actually dangerous. Dry ice is frozen carbon dioxide at negative one hundred nine point three degrees Fahrenheit, which causes rapid frostbite and cellular damage upon contact. Unlike regular water ice, this substance causes severe cryogenic freeze burns that can leave permanent scarring. Learn why safety equipment is mandatory when handling extreme temperatures in the lab or at home. Sources: CDC, NIH. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #science #dryice #safety",
+  "hashtags": [
+   "science",
+   "dryice",
+   "safety"
+  ],
+  "tags": [
+   "what happens if you touch dry ice",
+   "dry ice burn",
+   "what happens to your skin",
+   "is dry ice dangerous",
+   "science experiment safety",
+   "extreme cold",
+   "frostbite",
+   "how things run",
+   "science facts",
+   "chemistry",
+   "what if",
+   "science shorts",
+   "educational video",
+   "dry ice facts",
+   "body safety"
+  ]
+ },
+ "factcheck": "Corrected 'chemical burn' to cryogenic freeze burn/frostbite, updated temperature stat value to -109.3°F, and adjusted the comparison to 140 degrees colder.",
+ "brand": "HOW THINGS RUN"
+}
