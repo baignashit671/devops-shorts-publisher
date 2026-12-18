@@ -35,3 +35,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-18 | What happens if you hold your pee for too long? | gh-template | Can Your Bladder Actually Burst? The Truth #shorts | https://www.youtube.com/watch?v=wKozTIL8jZQ
 - 2026-12-19 | What happens if a box jellyfish stings you? | gh-template | What If a Box Jellyfish Stung You? 2 Minutes #shorts | https://www.youtube.com/watch?v=DfZqKwGgtQY
 - 2026-12-19 | What happens if you use metal utensils in a microwave? | gh-template | What Happens If You Microwave Metal? The Science of Sparks #shorts | https://www.youtube.com/watch?v=Yckkdz2-Qn0
+- 2026-12-18 | Moon moving away from Earth / 1.5 in a year, Apollo 11 laser mirror, tides slow Earth's spin, total eclipses end in ~600 million years | deep-dive | Why Is the Moon Moving Away From Earth? #shorts | https://www.youtube.com/watch?v=whmRB4ihd7k
