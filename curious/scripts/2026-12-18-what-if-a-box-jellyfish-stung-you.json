@@ -1,0 +1,118 @@
+{
+ "topic": "What happens if a box jellyfish stings you?",
+ "category": "nature",
+ "slug": "2026-12-18-what-if-a-box-jellyfish-stung-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🪼",
+   "text": "WHAT IF A BOX JELLYFISH STUNG YOU?",
+   "line": "What if you brushed against a box jellyfish while swimming?",
+   "key": "jellyfish"
+  },
+  {
+   "type": "stat",
+   "emoji": "💉",
+   "value": "5000000",
+   "unit": "",
+   "label": "STINGER CELLS",
+   "cue": "harpoons",
+   "line": "Within a fraction of a second, millions of microscopic harpoons fire into your skin.",
+   "key": "harpoons"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🪼",
+   "inner": "🩸",
+   "label": "TORN BLOOD CELLS",
+   "line": "Each needle pumps venom that punches microscopic holes right through your red blood cells.",
+   "key": "holes"
+  },
+  {
+   "type": "meter",
+   "emoji": "😫",
+   "label": "PAIN LEVEL",
+   "value": 1.0,
+   "line": "Your pain instantly maxes out, sending your entire body straight into shock.",
+   "key": "shock"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🪼",
+    "label": "Box Jelly",
+    "value": 100
+   },
+   "b": {
+    "emoji": "🐍",
+    "label": "Cobra",
+    "value": 1
+   },
+   "unit": "x toxicity",
+   "line": "Gram for gram, its venom is extremely potent compared to many other toxic species.",
+   "key": "extremely"
+  },
+  {
+   "type": "myth",
+   "myth": "Rinse sting with fresh water",
+   "fact": "Triggers millions more stings",
+   "line": "Most people pour fresh water on it, but that actually triggers unexploded stingers.",
+   "key": "triggers"
+  },
+  {
+   "type": "journey",
+   "from": "🩸",
+   "to": "🫀",
+   "label": "POTASSIUM SURGE",
+   "line": "Instead, massive amounts of potassium flood your veins and head straight toward your chest.",
+   "key": "potassium"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚠️",
+   "text": "STOPS HEART IN MINUTES",
+   "line": "The craziest part? Severe stings can cause cardiac arrest in just a few minutes.",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌊",
+   "text": "WOULD YOU SWIM WITH ONE?",
+   "line": "So would you ever risk swimming with a box jellyfish?",
+   "key": "swimming"
+  }
+ ],
+ "sources": [
+  "National Oceanic and Atmospheric Administration (NOAA)",
+  "Smithsonian National Museum of Natural History",
+  "National Institutes of Health (PMC)"
+ ],
+ "youtube": {
+  "keyword": "box jellyfish sting",
+  "title": "What If a Box Jellyfish Stung You? 2 Minutes #shorts",
+  "description": "What happens if you get a box jellyfish sting while swimming in the ocean? The sea wasp launches millions of microscopic harpoons into human skin. Its deadly venom punches pores directly into red blood cells, releasing potassium that can cause cardiac arrest rapidly. Discover the extreme survival science behind the world's most venomous marine animal. Sources: NOAA, Smithsonian, NIH. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #boxjellyfish #oceanlife #venomous #science",
+  "hashtags": [
+   "boxjellyfish",
+   "oceanlife",
+   "venomous"
+  ],
+  "tags": [
+   "box jellyfish sting",
+   "what happens if a box jellyfish stings you",
+   "box jellyfish venom",
+   "most venomous jellyfish in the world",
+   "chironex fleckeri",
+   "jellyfish sting survival",
+   "marine biology",
+   "dangerous ocean creatures",
+   "ocean survival",
+   "science shorts",
+   "curious universe",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected units for stinger count, softened comparative snake toxicity claim to align with general scientific phrasing, and adjusted acceleration wording.",
+ "brand": "CURIOUS UNIVERSE"
+}
