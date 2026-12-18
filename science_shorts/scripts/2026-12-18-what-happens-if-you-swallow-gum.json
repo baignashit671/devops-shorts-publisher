@@ -1,0 +1,111 @@
+{
+ "topic": "What happens if you swallow chewing gum?",
+ "category": "body",
+ "slug": "2026-12-18-what-happens-if-you-swallow-gum",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🍬",
+   "text": "WHAT IF YOU SWALLOW GUM?",
+   "line": "What actually happens inside your body if you swallow your chewing gum?",
+   "key": "swallow"
+  },
+  {
+   "type": "myth",
+   "myth": "Stays in stomach for seven years",
+   "fact": "Passes right through in days",
+   "line": "Forget that old myth about it sticking around in your stomach for seven years.",
+   "key": "myth"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧪",
+   "inner": "gastric acid and enzymes",
+   "label": "Stomach Acid Attack",
+   "line": "Your stomach acid breaks down the sugar and flavorings inside minutes, but the synthetic rubber base resists digestion.",
+   "key": "rubber"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "40",
+   "unit": "hours",
+   "label": "Average Transit Time",
+   "line": "So instead of staying forever, natural peristalsis pushes the gum base through your entire digestive tract in about forty hours.",
+   "key": "forty"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "👄",
+     "text": "Chew gum"
+    },
+    {
+     "emoji": "🍽️",
+     "text": "Swallow down"
+    },
+    {
+     "emoji": "🚽",
+     "text": "Pass it out"
+    }
+   ],
+   "cues": [
+    "chew",
+    "swallow",
+    "pass"
+   ],
+   "line": "You just chew it, swallow it by accident, and your body handles it like any other insoluble fiber.",
+   "key": "insoluble"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚠️",
+   "text": "Too much causes intestinal blockage",
+   "line": "The craziest part? Swallowing multiple pieces at once can actually cause a dangerous bowel blockage in young kids.",
+   "key": "blockage"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "DID YOU SWALLOW GUM AS A KID?",
+   "line": "Did you believe the seven year myth as a kid? Drop a comment below and subscribe!",
+   "key": "comment"
+  }
+ ],
+ "sources": [
+  "Mayo Clinic",
+  "Cleveland Clinic",
+  "American Academy of Pediatrics"
+ ],
+ "youtube": {
+  "keyword": "what happens if you swallow gum",
+  "title": "What Happens If You Swallow Gum? The Real Truth #shorts",
+  "description": "What happens if you swallow gum? We explore the surprising truth behind the famous seven year digestion myth. While stomach acid dissolves the sweeteners and flavorings, the synthetic rubber base cannot be broken down by human enzymes. Instead, normal digestive contractions move it through your system in days. Discover why swallowing multiple pieces at once can actually lead to medical complications. Sources: Mayo Clinic, Cleveland Clinic. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #body #science #health",
+  "hashtags": [
+   "body",
+   "science",
+   "health"
+  ],
+  "tags": [
+   "what happens if you swallow gum",
+   "swallowing gum myth",
+   "does gum stay in your stomach",
+   "digestive system facts",
+   "how digestion works",
+   "body science shorts",
+   "medical myths",
+   "stomach acid digestion",
+   "what if",
+   "science channel",
+   "human body facts",
+   "health myths debunked",
+   "science shorts",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "HOW THINGS RUN"
+}
