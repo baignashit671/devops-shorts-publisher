@@ -1,0 +1,121 @@
+{
+ "topic": "What happens if a spacesuit punctures on a spacewalk?",
+ "category": "space",
+ "slug": "2026-12-18-what-if-a-spacesuit-punctures",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👨‍🚀",
+   "text": "WHAT IF A SPACESUIT PUNCTURES",
+   "line": "What happens if a spacesuit punctures during a spacewalk in orbit?",
+   "key": "punctures"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌬️",
+   "value": "4.3",
+   "unit": "PSI",
+   "label": "Internal suit pressure",
+   "cue": "pressure",
+   "line": "Your suit holds four point three pounds per square inch of pure oxygen.",
+   "key": "pounds"
+  },
+  {
+   "type": "steps",
+   "emoji": "⚠️",
+   "text": "Rapid air loss",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "Air hisses out"
+    },
+    {
+     "emoji": "🌡️",
+     "text": "Temp drops"
+    },
+    {
+     "emoji": "😵",
+     "text": "Oxygen drops"
+    }
+   ],
+   "cues": [
+    "hisses",
+    "drops",
+    "oxygen"
+   ],
+   "line": "If a micrometeoroid tears the fabric, air immediately hisses out into the vacuum.",
+   "key": "micrometeoroid"
+  },
+  {
+   "type": "myth",
+   "myth": "You instantly explode in space",
+   "fact": "Skin is elastic enough",
+   "line": "Movie myths say you explode, but your tough skin stops you from expanding apart.",
+   "key": "expanding"
+  },
+  {
+   "type": "meter",
+   "emoji": "⏱️",
+   "label": "CONSCIOUSNESS TIME",
+   "value": 1.0,
+   "line": "You have about fifteen seconds of useful consciousness before oxygen starvation hits.",
+   "key": "consciousness"
+  },
+  {
+   "type": "zoom",
+   "emoji": "💧",
+   "inner": "Saliva boils at body temp",
+   "label": "Body moisture boils",
+   "line": "Without atmospheric pressure, the saliva on your tongue literally starts to boil away.",
+   "key": "atmospheric"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛡️",
+   "text": "Backup oxygen buys time",
+   "line": "The craziest part? Modern suits lack self-sealing fabric, relying on emergency purge oxygen instead.",
+   "key": "emergency"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Could you survive a spacewalk leak?",
+   "line": "Could you stay calm during a decompression emergency? Tell us in the comments, because",
+   "key": "decompression"
+  }
+ ],
+ "sources": [
+  "NASA EVA Operations Manual",
+  "Smithsonian National Air and Space Museum",
+  "NASA Johnson Space Center"
+ ],
+ "youtube": {
+  "keyword": "what happens if a spacesuit punctures",
+  "title": "What If a Spacesuit Punctures in Orbit? #shorts",
+  "description": "What happens if a spacesuit punctures during a spacewalk? Discover the surprising science of suit depressurization, vacuum exposure, and how astronauts survive micro-tears in orbit. Learn how modern NASA spacesuits handle emergency pressure loss and what really happens to the human body in the vacuum of space. Sources: NASA, Smithsonian. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "what happens if a spacesuit punctures",
+   "spacesuit puncture in space",
+   "what happens in space without a suit",
+   "spacewalk emergency",
+   "nasa spacesuit design",
+   "vacuum of space body effects",
+   "space survival facts",
+   "iss spacewalk",
+   "astronaut suit pressure",
+   "micrometeoroid space hazard",
+   "science shorts",
+   "what if",
+   "how things run",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected 'pressurized air' to 'pure oxygen' (NASA EMUs operate on 100% O2) and replaced the myth of self-sealing fabric/patch kits with emergency secondary oxygen purge packs.",
+ "brand": "HOW THINGS RUN"
+}

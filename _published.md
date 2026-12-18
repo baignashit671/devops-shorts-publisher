@@ -146,3 +146,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-18 | What happens if an astronaut removes their helmet in space? | gh-template | What Happens If You Remove Your Helmet in Space? #shorts | https://www.youtube.com/watch?v=iARZkqWWjZQ
 - 2026-12-18 | What happens if you crack your neck? | gh-template | What Happens If You Crack Your Neck? The Surprising Truth #shorts | https://www.youtube.com/watch?v=PMB-2DlkIx8
 - 2026-12-17 | Tacoma Narrows Bridge collapse / Galloping Gertie, 42 mph wind, deck twisted up to 45 degrees, torsional flutter not resonance, only death Tubby the dog, 129 days after opening | deep-dive | Why Did the Tacoma Narrows Bridge Collapse? #shorts | https://www.youtube.com/watch?v=P6M1QU_tdv0
+- 2026-12-18 | What happens if a spacesuit punctures on a spacewalk? | gh-template | What If a Spacesuit Punctures in Orbit? #shorts | https://www.youtube.com/watch?v=RiRYG5kqeiw
