@@ -154,3 +154,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-18 | Reindeer eyes turn blue in winter / tapetum gold in summer, deep blue in polar night (dilated pupils, eye pressure squeezes the mirror), more light-sensitive; UV vision makes lichen look black on snow | deep-dive | Why Do Reindeer Eyes Turn Blue in Winter? #shorts | https://www.youtube.com/watch?v=lk4f9yzeqac
 - 2026-12-19 | What happens if you touch dry ice with bare skin? | gh-template | What Happens If You Touch Dry Ice With Bare Skin #shorts | https://www.youtube.com/watch?v=0EsASIc9JoI
 - 2026-12-19 | What should you do if your car hits black ice? | gh-template | What If You Hit Black Ice? Don't Brake #shorts | https://www.youtube.com/watch?v=7XmClROVG58
+- 2026-12-18 | 1925 serum run to Nome (Togo vs Balto) | deep-dive | 1925 Serum Run: How Did Sled Dogs Save Nome? #shorts | https://www.youtube.com/watch?v=TdWtYOWFUt0
