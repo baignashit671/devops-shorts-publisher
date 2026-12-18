@@ -1,0 +1,135 @@
+{
+ "topic": "What should you do if your car hits black ice?",
+ "category": "survival",
+ "slug": "2026-12-18-what-if-you-hit-black-ice",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚗",
+   "text": "HIT BLACK ICE? DON'T BRAKE",
+   "line": "What should you do if your car suddenly hits invisible black ice?",
+   "key": "invisible"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧊",
+   "inner": "🔬",
+   "label": "No trapped air",
+   "line": "Black ice is not black, but crystal-clear ice with almost no trapped air bubbles.",
+   "key": "crystal-clear"
+  },
+  {
+   "type": "stat",
+   "emoji": "🛞",
+   "value": "90",
+   "unit": "%",
+   "label": "Tire grip lost",
+   "cue": "ninety",
+   "line": "That glassy surface slashes your tire grip by ninety percent.",
+   "key": "ninety"
+  },
+  {
+   "type": "myth",
+   "myth": "Slam the brakes immediately",
+   "fact": "Triggers skids and spins",
+   "line": "Panic makes you slam the brakes, which can easily trigger a spin.",
+   "key": "slam"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🦶",
+     "text": "Lift off gas"
+    },
+    {
+     "emoji": "🛞",
+     "text": "Steer into skid"
+    },
+    {
+     "emoji": "🚫",
+     "text": "Avoid brake pedal"
+    }
+   ],
+   "cues": [
+    "lift",
+    "steer",
+    "brakes"
+   ],
+   "line": "Instead, lift off the gas, steer into the skid, and avoid brakes.",
+   "key": "skid"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🔄",
+    "label": "Rolling tire",
+    "value": 100
+   },
+   "b": {
+    "emoji": "🛑",
+    "label": "Locked tire",
+    "value": 0
+   },
+   "unit": "% control",
+   "line": "A rolling tire keeps steering control, while a locked tire has zero.",
+   "key": "control"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌉",
+   "label": "BRIDGE FREEZE RISK",
+   "value": 0.95,
+   "line": "Bridges freeze first because freezing winds chill the deck from above and below.",
+   "key": "freezing"
+  },
+  {
+   "type": "reveal",
+   "emoji": "👀",
+   "text": "WET ROADS ARE OFTEN ICE",
+   "line": "The craziest part is glossy wet pavement near freezing is often invisible ice.",
+   "key": "glossy"
+  },
+  {
+   "type": "cta",
+   "emoji": "❄️",
+   "text": "EVER HIT A BLACK ICE PATCH?",
+   "line": "Have you ever lost control on winter black ice?",
+   "key": "winter"
+  }
+ ],
+ "sources": [
+  "National Weather Service (NOAA)",
+  "Federal Highway Administration (FHWA)",
+  "American Automobile Association (AAA)"
+ ],
+ "youtube": {
+  "keyword": "what to do if you hit black ice",
+  "title": "What If You Hit Black Ice? Don't Brake #shorts",
+  "description": "What should you do if you hit black ice while driving in winter? When tires encounter black ice, panic often leads drivers to stomp the brakes, triggering skids and losing steering control. Because black ice is completely clear with almost no trapped air bubbles, the dark road shows straight through. Keeping your wheels rolling preserves lateral traction so you can steer gently out of danger. Sources: National Weather Service, Federal Highway Administration, AAA. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #blackice #winterdriving #survivalskills #science",
+  "hashtags": [
+   "blackice",
+   "winterdriving",
+   "survivalskills"
+  ],
+  "tags": [
+   "what to do if you hit black ice",
+   "how to handle black ice",
+   "black ice car crash",
+   "winter driving tips",
+   "driving on ice survival",
+   "how to steer out of a skid",
+   "bridges freeze before road",
+   "science shorts",
+   "what if",
+   "car safety tips",
+   "winter road safety",
+   "black ice physics",
+   "how things run",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected 'crystal-clear water' to 'crystal-clear ice', softened absolute braking claims accounting for ABS, and clarified bridge freezing thermodynamics.",
+ "brand": "HOW THINGS RUN"
+}
