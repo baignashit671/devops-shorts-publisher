@@ -1,0 +1,134 @@
+{
+ "topic": "What happens if you hold your pee for too long?",
+ "category": "body",
+ "slug": "2026-12-18-can-your-bladder-actually-burst",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "line": "What happens if you refuse to pee for hours?",
+   "key": "refuse",
+   "emoji": "🚽",
+   "text": "CAN YOUR BLADDER ACTUALLY BURST?"
+  },
+  {
+   "type": "stat",
+   "line": "Your bladder is built to comfortably hold about sixteen ounces of liquid.",
+   "key": "sixteen",
+   "emoji": "💧",
+   "value": "16",
+   "unit": "oz",
+   "label": "AVERAGE BLADDER CAPACITY",
+   "cue": "sixteen"
+  },
+  {
+   "type": "journey",
+   "line": "Once it hits half full, stretch receptors send early signals straight to your brain.",
+   "key": "signals",
+   "from": "💧",
+   "to": "🧠",
+   "label": "STRETCH SIGNAL TO BRAIN"
+  },
+  {
+   "type": "steps",
+   "line": "Ignore that signal, and your pelvic muscles clamp shut to hold back the flood.",
+   "key": "clamp",
+   "items": [
+    {
+     "emoji": "💧",
+     "text": "BLADDER FILLS"
+    },
+    {
+     "emoji": "⚡",
+     "text": "NERVES FIRE"
+    },
+    {
+     "emoji": "🔒",
+     "text": "SPHINCTER CLAMPS"
+    }
+   ],
+   "cues": [
+    "signal",
+    "muscles",
+    "shut"
+   ]
+  },
+  {
+   "type": "myth",
+   "line": "Most people think holding it long enough will pop your bladder like a balloon.",
+   "key": "balloon",
+   "myth": "YOUR BLADDER WILL EXPLODE",
+   "fact": "BRAIN OVERRIDES AND LEAKS"
+  },
+  {
+   "type": "compare",
+   "line": "In reality, your brain triggers an override, forcing you to wet yourself first.",
+   "key": "override",
+   "a": {
+    "emoji": "🧠",
+    "label": "Brain reflex",
+    "value": 100
+   },
+   "b": {
+    "emoji": "🔒",
+    "label": "Willpower",
+    "value": 0
+   },
+   "unit": "%"
+  },
+  {
+   "type": "meter",
+   "line": "Still, doing this regularly stretches the muscle out, weakening bladder control over time.",
+   "key": "regularly",
+   "emoji": "⚠️",
+   "label": "CHRONIC TISSUE DAMAGE",
+   "value": 0.85
+  },
+  {
+   "type": "reveal",
+   "line": "The craziest part? If heavy drinking numbs your brain, your bladder actually can rupture.",
+   "key": "rupture",
+   "emoji": "💥",
+   "text": "ALCOHOL CAN CAUSE RUPTURE"
+  },
+  {
+   "type": "cta",
+   "line": "So how long have you ever held it on a road trip?",
+   "key": "held",
+   "emoji": "🚗",
+   "text": "HOW LONG HAVE YOU HELD IT?"
+  }
+ ],
+ "sources": [
+  "NIH / MedlinePlus",
+  "Cleveland Clinic",
+  "Mayo Clinic"
+ ],
+ "youtube": {
+  "keyword": "can your bladder burst",
+  "title": "Can Your Bladder Actually Burst? The Truth #shorts",
+  "description": "Can your bladder burst if you hold your pee for too long? A healthy human bladder comfortably stores about sixteen ounces of liquid before stretch receptors beg your brain for a bathroom break. While your nervous system will usually trigger an automatic emergency leak before tissue tears, chronic holding can weaken your bladder muscles over time. In rare cases involving heavy drinking or physical trauma, severe urinary retention can lead to an actual rupture. Sources: NIH, Cleveland Clinic, Mayo Clinic. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #sciencefacts #biology #science",
+  "hashtags": [
+   "humanbody",
+   "sciencefacts",
+   "biology"
+  ],
+  "tags": [
+   "can your bladder burst",
+   "what happens if you hold your pee",
+   "holding pee too long",
+   "can your bladder pop",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "bladder rupture",
+   "how long can you hold your pee",
+   "why do we pee",
+   "anatomy facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected 'urgent signals' at half-full to 'early signals' and replaced the exaggerated claim 'wrecking your bladder forever' with 'weakening bladder control over time'.",
+ "brand": "CURIOUS UNIVERSE"
+}
