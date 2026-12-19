@@ -1,0 +1,110 @@
+{
+ "topic": "What happens to astronaut poop in space?",
+ "category": "space",
+ "slug": "2026-12-19-what-happens-to-astronaut-poop",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌠",
+   "text": "WHERE DOES ASTRONAUT POOP GO?",
+   "line": "Ever made a wish on a brilliant shooting star in the night sky?",
+   "key": "wish"
+  },
+  {
+   "type": "myth",
+   "myth": "Dumped loose into outer space",
+   "fact": "Packed inside unmanned cargo ships",
+   "line": "Movies show astronauts dumping solid waste into the vacuum, but space agencies forbid that.",
+   "key": "astronauts"
+  },
+  {
+   "type": "journey",
+   "from": "🚽",
+   "to": "🚀",
+   "label": "Toilet to cargo ship",
+   "line": "Instead, suction toilets vacuum solid waste into canisters packed onto return cargo ships.",
+   "key": "canisters"
+  },
+  {
+   "type": "stat",
+   "emoji": "📦",
+   "value": "6000",
+   "unit": "lbs",
+   "label": "Trash per cargo burn",
+   "cue": "six",
+   "line": "Every few months, a freighter carries over six thousand pounds of station trash away.",
+   "key": "thousand"
+  },
+  {
+   "type": "stat",
+   "emoji": "🔥",
+   "value": "17500",
+   "unit": "mph",
+   "label": "Atmospheric reentry speed",
+   "cue": "seventeen",
+   "line": "The craft plunges into Earth's atmosphere at seventeen thousand five hundred miles per hour.",
+   "key": "seventeen"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "☄️",
+    "label": "Real Meteor",
+    "value": 1
+   },
+   "b": {
+    "emoji": "💩",
+    "label": "Cargo Burn",
+    "value": 1
+   },
+   "unit": "streak",
+   "line": "Atmospheric compression superheats the air until the entire ship vaporizes into a blazing fireball.",
+   "key": "vaporizes"
+  },
+  {
+   "type": "reveal",
+   "emoji": "✨",
+   "text": "IT BURNS LIKE A SHOOTING STAR",
+   "line": "The craziest part? That streak looks identical to a meteor, though it burns safely over open ocean.",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌠",
+   "text": "WILL YOU STILL MAKE A WISH?",
+   "line": "So next time you look up, will you still make a wish?",
+   "key": "wish"
+  }
+ ],
+ "sources": [
+  "NASA International Space Station Waste Management Documentation",
+  "Smithsonian National Air and Space Museum",
+  "European Space Agency (ESA) Automated Transfer Vehicle Reentry Reports"
+ ],
+ "youtube": {
+  "keyword": "what happens to astronaut poop",
+  "title": "Where Does Astronaut Poop Go? The Truth #shorts",
+  "description": "Have you ever wondered what happens to astronaut poop aboard the International Space Station? NASA cannot dump solid waste into space, so human waste is sealed into unmanned cargo freighters alongside used gear. When these disposable supply ships drop out of orbit at seventeen thousand five hundred miles per hour, intense atmospheric compression incinerates everything into a bright fireball over the remote ocean. That incandescent re-entry streak looks identical to a shooting star. Sources: NASA, Smithsonian National Air and Space Museum. Subscribe for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "what happens to astronaut poop",
+   "how do astronauts poop in space",
+   "where does space station trash go",
+   "astronaut waste disposal",
+   "shooting star astronaut poop",
+   "space station toilet",
+   "nasa space facts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected friction to atmospheric compression, specified solid waste disposal rules, and noted deorbits burn over remote ocean so people don't actually wish on them.",
+ "brand": "CURIOUS UNIVERSE"
+}
