@@ -1,0 +1,134 @@
+{
+ "topic": "How do traffic lights know your car is waiting?",
+ "category": "engineering",
+ "slug": "2026-12-19-how-traffic-lights-know-you-are-waiting",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚦",
+   "text": "HOW DO TRAFFIC LIGHTS SEE YOU?",
+   "line": "Ever wonder how traffic lights know your car is waiting at midnight?",
+   "key": "midnight"
+  },
+  {
+   "type": "myth",
+   "myth": "SCALES WEIGH YOUR CAR UNDERGROUND",
+   "fact": "NO WEIGHT SENSORS EXIST THERE",
+   "line": "You are not sitting on a giant scale, and cameras rarely care.",
+   "key": "scale"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛣️",
+   "inner": "COPPER WIRE COIL",
+   "label": "INDUCTION LOOP SENSOR",
+   "line": "Look closely at the asphalt to spot those thin tar-sealed cuts.",
+   "key": "cuts"
+  },
+  {
+   "type": "journey",
+   "from": "⚡",
+   "to": "🧲",
+   "label": "MAGNETIC FIELD CREATED",
+   "line": "Inside those lines sits an insulated copper coil pulsing with electrical current.",
+   "key": "current"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧲",
+   "value": "2",
+   "unit": "INCHES",
+   "label": "DEPTH UNDERGROUND",
+   "cue": "inches",
+   "line": "Buried just two inches under the surface, it acts like a metal detector.",
+   "key": "detector"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🚗",
+     "text": "STEEL ENTERS FIELD"
+    },
+    {
+     "emoji": "💻",
+     "text": "COMPUTER ALERTS"
+    },
+    {
+     "emoji": "🟢",
+     "text": "LIGHT TURNS GREEN"
+    }
+   ],
+   "cues": [
+    "disrupts",
+    "computer",
+    "green"
+   ],
+   "line": "Your car disrupts the magnetic field, signaling the intersection computer to turn green.",
+   "key": "disrupts"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "CAR STEEL",
+    "value": 4000
+   },
+   "b": {
+    "emoji": "🏍️",
+    "label": "BIKE STEEL",
+    "value": 400
+   },
+   "unit": "LBS",
+   "line": "Lightweight motorcycles and bicycles often lack enough steel to trip the sensor.",
+   "key": "sensor"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🏍️",
+   "text": "STATES LEGALLY ALLOW PROCEEDING",
+   "line": "The craziest part? Over twenty states passed laws letting riders proceed safely.",
+   "key": "riders"
+  },
+  {
+   "type": "cta",
+   "emoji": "⏱️",
+   "text": "EVER TRAPPED AT A LIGHT?",
+   "line": "Which means without that hidden loop, you could be stuck waiting forever.",
+   "key": "forever"
+  }
+ ],
+ "sources": [
+  "Federal Highway Administration (FHWA Traffic Detector Handbook)",
+  "American Motorcyclist Association (Safe-on-Red Laws)",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "how traffic lights detect cars",
+  "title": "How Do Traffic Lights Know You Are There? #shorts",
+  "description": "How do traffic lights detect cars when you pull up to an intersection? Many drivers think traffic signals use weight scales or overhead cameras, but the real secret is an inductive loop buried under the asphalt. When thousands of pounds of steel pass overhead, it disrupts a magnetic field and triggers the switch. Because small motorcycles often cannot trip these metal detectors, over twenty states passed dead-red laws letting them proceed safely. Sources: Federal Highway Administration, American Motorcyclist Association. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #trafficlights #howthingswork #science",
+  "hashtags": [
+   "engineering",
+   "trafficlights",
+   "howthingswork"
+  ],
+  "tags": [
+   "how traffic lights detect cars",
+   "how do traffic lights work",
+   "traffic light inductive loop",
+   "dead red law motorcycle",
+   "traffic signal sensors",
+   "traffic light metal detector",
+   "how traffic lights know you are there",
+   "how intersection sensors work",
+   "science shorts",
+   "what if",
+   "engineering marvels",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Updated state count from sixteen to over twenty for accuracy regarding dead-red laws, and changed running red to proceeding safely for safety guidelines.",
+ "brand": "CURIOUS UNIVERSE"
+}
