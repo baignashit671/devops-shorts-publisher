@@ -5,69 +5,21 @@
   [
    0,
    3
-  ],
-  [
-   7,
-   4
-  ],
-  [
-   9,
-   5
-  ],
-  [
-   11,
-   6
-  ],
-  [
-   13,
-   7
-  ],
-  [
-   15,
-   8
-  ],
-  [
-   17,
-   9
-  ],
-  [
-   19,
-   10
-  ],
-  [
-   21,
-   11
-  ],
-  [
-   23,
-   12
-  ],
-  [
-   25,
-   13
-  ],
-  [
-   27,
-   14
-  ],
-  [
-   29,
-   15
   ]
  ],
  "paused": false,
  "privacy": "public",
  "slots_et": [
+  "20:30",
+  "17:30",
+  "11:30",
   "19:30",
   "13:30",
   "16:30",
-  "20:30",
   "10:30",
   "22:30",
   "07:30",
-  "17:30",
   "14:30",
-  "11:30",
   "08:30",
   "18:30",
   "15:30",
@@ -75,5 +27,5 @@
   "12:30"
  ],
  "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times.",
- "_ramp_note": "Gradual ramp: +1 GitHub-made Short every 2 days, 3 (Dec 16) -> 15 (Jan 8). Each is scheduled into a US Eastern slot (slots_et)."
+ "_ramp_note": "2026-12-19: ramp stopped at 3 GitHub-made Shorts a day (more Shorts per day were splitting views; Claude-made deep-dive Shorts fell from ~1,200 to ~900 views at 24-48 h). The 3 go public at 11:30 AM, 5:30 PM and 8:30 PM ET, 1.5 h away from the Claude Shorts (10 AM, 1, 4, 7, 10 PM ET). To grow again later, add rows to 'ramp'."
 }
