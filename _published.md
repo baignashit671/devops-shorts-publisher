@@ -156,3 +156,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-19 | What should you do if your car hits black ice? | gh-template | What If You Hit Black Ice? Don't Brake #shorts | https://www.youtube.com/watch?v=7XmClROVG58
 - 2026-12-18 | 1925 serum run to Nome (Togo vs Balto) | deep-dive | 1925 Serum Run: How Did Sled Dogs Save Nome? #shorts | https://www.youtube.com/watch?v=TdWtYOWFUt0
 - 2026-12-19 | Why your stomach growls / gut muscle squeezes gas and fluid, louder when empty, cleanup wave ~2 h after eating, often the small intestine, borborygmi | deep-dive | Why Does Your Stomach Growl? #shorts | https://www.youtube.com/watch?v=-wnBNKkW7uI
+- 2026-12-19 | How does a gas pump know when your tank is full? | gh-template | How Does a Gas Pump Know It's Full? #shorts | https://www.youtube.com/watch?v=lsMwb_2Btv4

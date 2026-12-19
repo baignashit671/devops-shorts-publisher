@@ -1,0 +1,124 @@
+{
+ "topic": "How does a gas pump know when your tank is full?",
+ "category": "engineering",
+ "slug": "2026-12-19-how-gas-pumps-know-to-stop",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "⛽",
+   "text": "HOW DO GAS PUMPS KNOW?",
+   "line": "Have you ever wondered how a gas pump knows when your tank is full?",
+   "key": "full"
+  },
+  {
+   "type": "myth",
+   "myth": "Pumps use smart electronic sensors",
+   "fact": "Mechanical physics handle the shutoff safely",
+   "line": "Most people assume there is a tiny electric computer inside the nozzle.",
+   "key": "computer"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚙️",
+   "label": "MECHANICAL DESIGN",
+   "value": 1.0,
+   "line": "Instead of delicate electronics, purely mechanical fluid dynamics prevent any spark hazards.",
+   "key": "electronics"
+  },
+  {
+   "type": "zoom",
+   "emoji": "⛽",
+   "inner": "🔬",
+   "label": "TINY VENTURI TUBE",
+   "line": "Instead, the spout hides a second tiny airway called a venturi tube.",
+   "key": "venturi"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⛽",
+     "text": "Fuel rushes through"
+    },
+    {
+     "emoji": "💨",
+     "text": "Air gets sucked"
+    },
+    {
+     "emoji": "🛑",
+     "text": "Inlet gets blocked"
+    }
+   ],
+   "cues": [
+    "fuel",
+    "sucks",
+    "opening"
+   ],
+   "line": "As fuel rushes past, it constantly draws air through that microscopic opening.",
+   "key": "microscopic"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "💨",
+    "label": "Open Air",
+    "value": 1
+   },
+   "b": {
+    "emoji": "⛽",
+    "label": "Fuel Block",
+    "value": 0
+   },
+   "unit": "flow",
+   "line": "The exact millisecond rising gasoline covers the tip, airflow is choked.",
+   "key": "choked"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚙️",
+   "text": "ZERO ELECTRONICS ARE INSIDE NOZZLES",
+   "line": "That sudden pressure change shifts an internal diaphragm, mechanically snapping the trigger shut.",
+   "key": "mechanically"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚗",
+   "text": "DID YOU THINK IT WAS DIGITAL?",
+   "line": "So tell us, did you think gas pumps used smart electronics?",
+   "key": "electronics"
+  }
+ ],
+ "sources": [
+  "American Petroleum Institute (API)",
+  "Society of Automotive Engineers (SAE International)",
+  "US Department of Energy (Alternative Fuels Data Center)"
+ ],
+ "youtube": {
+  "keyword": "how gas pumps know when to stop",
+  "title": "How Does a Gas Pump Know It's Full? #shorts",
+  "description": "How does a gas pump know when to stop? While most drivers assume modern fuel dispensers rely on digital chips, standard fuel nozzles run on brilliant fluid dynamics using the Venturi effect. A secondary air tube senses rising liquid, creating a pressure change that mechanically clicks the handle off safely. Sources: American Petroleum Institute, Society of Automotive Engineers, US Department of Energy. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #engineering #cars #physics #science",
+  "hashtags": [
+   "engineering",
+   "cars",
+   "physics"
+  ],
+  "tags": [
+   "how gas pumps know when to stop",
+   "how does a gas pump work",
+   "why gas pump clicks off",
+   "gas pump venturi effect",
+   "how gas nozzles shut off",
+   "gas pump automatic shut off",
+   "gas station nozzle mechanism",
+   "science shorts",
+   "what if",
+   "how things run",
+   "everyday engineering",
+   "gas pump physics",
+   "science facts"
+  ]
+ },
+ "factcheck": "Refined phrasing on explosion risk and diaphragm mechanics for scientific accuracy.",
+ "brand": "HOW THINGS RUN"
+}
