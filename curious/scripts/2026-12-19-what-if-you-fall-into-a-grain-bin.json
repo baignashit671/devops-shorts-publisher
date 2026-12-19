@@ -1,0 +1,129 @@
+{
+ "topic": "What happens if you fall into a grain bin?",
+ "category": "survival",
+ "slug": "2026-12-19-what-if-you-fall-into-a-grain-bin",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌽",
+   "text": "FALLING INTO A GRAIN BIN",
+   "line": "What actually happens if you fall into a grain bin?",
+   "key": "grain"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "4",
+   "unit": "seconds",
+   "label": "TIME TO ENTRAPMENT",
+   "cue": "four",
+   "line": "In just four seconds, flowing corn drags you down past your knees.",
+   "key": "knees"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🏊",
+    "label": "Water Drag",
+    "value": 50
+   },
+   "b": {
+    "emoji": "🌽",
+    "label": "Grain Friction",
+    "value": 400
+   },
+   "unit": "lbs",
+   "line": "Unlike fifty pounds in water, grain friction exerts four hundred pounds of drag.",
+   "key": "friction"
+  },
+  {
+   "type": "stat",
+   "emoji": "🚜",
+   "value": "400",
+   "unit": "lbs",
+   "label": "FORCE TO PULL OUT",
+   "cue": "four",
+   "line": "Buried to your waist, escaping takes over four hundred pounds of pulling force.",
+   "key": "force"
+  },
+  {
+   "type": "myth",
+   "myth": "YANK THEM OUT BY ROPE",
+   "fact": "CAUSES SEVERE INJURY",
+   "line": "Tying a rope to yank someone out can cause severe spinal and physical injury.",
+   "key": "physical"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "Cut power"
+    },
+    {
+     "emoji": "🛡️",
+     "text": "Drop rescue tube"
+    },
+    {
+     "emoji": "🪣",
+     "text": "Scoop grain out"
+    }
+   ],
+   "cues": [
+    "shut",
+    "tube",
+    "scoop"
+   ],
+   "line": "Rescuers must shut the auger, sink a rescue tube around you, and scoop.",
+   "key": "tube"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🫁",
+   "text": "CUP HANDS FOR AIR POCKET",
+   "line": "The craziest part? Cupping your hands over your mouth can create an air pocket.",
+   "key": "pocket"
+  },
+  {
+   "type": "cta",
+   "emoji": "⚠️",
+   "text": "DID YOU KNOW CORN SUFFOCATES?",
+   "line": "So would you know how to survive if you fell into a grain bin?",
+   "key": "survive"
+  }
+ ],
+ "sources": [
+  "Purdue University Agricultural Safety and Health Program",
+  "OSHA Grain Handling Hazards Standard",
+  "National Institute for Occupational Safety and Health (NIOSH)"
+ ],
+ "youtube": {
+  "keyword": "fall into a grain bin",
+  "title": "What If You Fall Into a Grain Bin? The 4-Second Trap #shorts",
+  "description": "What happens if you fall into a grain bin? Flowing grain behaves like quicksand, pulling a person under within seconds. Once buried to your waist, friction requires over 400 pounds of force to pull you out, meaning a rescue rope can cause severe injury without a grain cofferdam. Cupping your hands over your mouth helps build an emergency breathing pocket until help cuts the auger. Sources: Purdue University Agricultural Safety, OSHA, and NIOSH. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #survival #farming #science",
+  "hashtags": [
+   "survival",
+   "farming",
+   "science"
+  ],
+  "tags": [
+   "fall into a grain bin",
+   "grain bin entrapment",
+   "grain bin accident",
+   "what happens in a grain silo",
+   "grain engulfment",
+   "quicksand corn",
+   "grain rescue tube",
+   "farm survival",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "survival science",
+   "grain silo danger",
+   "science facts"
+  ]
+ },
+ "factcheck": "Changed spine dislocation to severe injury and softened absolute air pocket claim to reflect realistic survival advice.",
+ "brand": "CURIOUS UNIVERSE"
+}
