@@ -1,0 +1,127 @@
+{
+ "topic": "What should you do if you get trapped in a crowd crush?",
+ "category": "survival",
+ "slug": "2026-12-19-what-if-trapped-in-crowd-crush",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👥",
+   "text": "TRAPPED IN A CROWD CRUSH?",
+   "line": "What should you actually do if you're trapped in a crowd crush?",
+   "key": "trapped"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🏟️",
+   "inner": "🌊",
+   "label": "FLUID CROWD WAVES",
+   "line": "At packed events, once density tops six people per square meter, crowds flow like water.",
+   "key": "water"
+  },
+  {
+   "type": "myth",
+   "myth": "Victims get trampled to death",
+   "fact": "Most die standing upright",
+   "line": "Most people assume victims get trampled to death underfoot.",
+   "key": "trampled"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚠️",
+   "value": "1000",
+   "unit": "lbs",
+   "label": "CRUSHING FORCE",
+   "cue": "thousand",
+   "line": "In reality, over one thousand pounds of horizontal force squeezes your body.",
+   "key": "force"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🫁",
+    "label": "Normal breath",
+    "value": 100
+   },
+   "b": {
+    "emoji": "📦",
+    "label": "Under crush",
+    "value": 0
+   },
+   "unit": "% air",
+   "line": "That sheer pressure suffocates you while you're still standing upright.",
+   "key": "suffocates"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "Do not push"
+    },
+    {
+     "emoji": "🤫",
+     "text": "Save oxygen"
+    },
+    {
+     "emoji": "🌊",
+     "text": "Sway diagonally"
+    }
+   ],
+   "cues": [
+    "fight",
+    "flow",
+    "oxygen"
+   ],
+   "line": "So never fight the flow or scream, which wastes your oxygen.",
+   "key": "oxygen"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛡️",
+   "text": "BOXER ARMS SHIELD RIBS",
+   "line": "The craziest part? Crossing your arms in front of your chest creates a protective cage.",
+   "key": "cage"
+  },
+  {
+   "type": "cta",
+   "emoji": "🗣️",
+   "text": "EVER FELT A DANGEROUS CROWD?",
+   "line": "That breathing pocket keeps your lungs moving if you're ever trapped in a crowd crush.",
+   "key": "pocket"
+  }
+ ],
+ "sources": [
+  "CDC - Mass Gatherings and Crowd Safety",
+  "Fruin, J. - The Causes and Prevention of Crowd Disasters",
+  "The Lancet - Crowd crush mechanics and compressive asphyxiation"
+ ],
+ "youtube": {
+  "keyword": "trapped in a crowd crush",
+  "title": "What If You Get Trapped in a Crowd Crush? #shorts",
+  "description": "What should you actually do if you're trapped in a crowd crush? Most people assume crowd disasters kill by trampling, but crowd crush science shows most victims die standing completely upright from compressive asphyxiation. When crowd density reaches extreme levels, human crowds behave like fluid waves, exerting over a thousand pounds of crushing force. Crossing your arms like a boxer protects your chest so your lungs can still expand. Sources: CDC, Dr. John Fruin crowd dynamics studies, The Lancet. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #survival #science #physics",
+  "hashtags": [
+   "survival",
+   "science",
+   "physics"
+  ],
+  "tags": [
+   "trapped in a crowd crush",
+   "crowd crush survival",
+   "how to survive a crowd crush",
+   "crowd surge science",
+   "compressive asphyxiation",
+   "crowd crush myth",
+   "stampede survival tips",
+   "crowd dynamics physics",
+   "what to do in a crowd crush",
+   "science shorts",
+   "what if",
+   "survival science",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Verified crowd crush dynamics and forces; updated density threshold from square yard to square meter to match John Fruin's crowd safety benchmark.",
+ "brand": "HOW THINGS RUN"
+}
