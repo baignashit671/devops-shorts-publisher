@@ -157,3 +157,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-18 | 1925 serum run to Nome (Togo vs Balto) | deep-dive | 1925 Serum Run: How Did Sled Dogs Save Nome? #shorts | https://www.youtube.com/watch?v=TdWtYOWFUt0
 - 2026-12-19 | Why your stomach growls / gut muscle squeezes gas and fluid, louder when empty, cleanup wave ~2 h after eating, often the small intestine, borborygmi | deep-dive | Why Does Your Stomach Growl? #shorts | https://www.youtube.com/watch?v=-wnBNKkW7uI
 - 2026-12-19 | How does a gas pump know when your tank is full? | gh-template | How Does a Gas Pump Know It's Full? #shorts | https://www.youtube.com/watch?v=lsMwb_2Btv4
+- 2026-12-19 | Lost in the woods at night / walking in circles, STOP rule, hug-a-tree | deep-dive | What If You Got Lost in the Woods at Night? #shorts | https://www.youtube.com/watch?v=OJhpFGKJyh0
