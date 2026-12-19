@@ -1,0 +1,134 @@
+{
+ "topic": "What if a cassowary attacked you?",
+ "category": "nature",
+ "slug": "2026-12-19-what-if-a-cassowary-attacked-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦖",
+   "text": "WHAT IF A CASSOWARY ATTACKED YOU?",
+   "line": "What if you ran into the world's most dangerous bird?",
+   "key": "dangerous"
+  },
+  {
+   "type": "stat",
+   "emoji": "🗡️",
+   "value": "4",
+   "unit": "in",
+   "label": "DAGGER CLAW LENGTH",
+   "cue": "dagger",
+   "line": "Cassowaries pack a four-inch razor dagger on each inner toe.",
+   "key": "dagger"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🏃",
+    "label": "HUMAN",
+    "value": 27
+   },
+   "b": {
+    "emoji": "🦤",
+    "label": "CASSOWARY",
+    "value": 31
+   },
+   "unit": "mph",
+   "line": "Running is hopeless, because this heavy beast sprints at up to thirty-one miles per hour.",
+   "key": "sprints"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "STRIKE THREAT",
+   "value": 0.95,
+   "line": "Worse yet, it can leap up to five feet straight up into the air.",
+   "key": "leap"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦶",
+   "inner": "🗡️",
+   "label": "LETHAL JUMP KICK",
+   "line": "When it strikes, powerful feet kick forward together to deliver severe slash wounds.",
+   "key": "powerful"
+  },
+  {
+   "type": "myth",
+   "myth": "RUN AWAY FAST",
+   "fact": "NEVER TURN BACK",
+   "line": "Never turn and run, because most aggressive encounters happen when victims try to flee.",
+   "key": "aggressive"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🎒",
+     "text": "SHIELD CHEST"
+    },
+    {
+     "emoji": "👀",
+     "text": "MAINTAIN SIGHT"
+    },
+    {
+     "emoji": "🚶",
+     "text": "BACK OFF SLOWLY"
+    }
+   ],
+   "cues": [
+    "backpack",
+    "facing",
+    "away"
+   ],
+   "line": "Instead, hold a backpack against your chest and back away while facing it.",
+   "key": "backpack"
+  },
+  {
+   "type": "reveal",
+   "emoji": "👑",
+   "text": "HEAD CREST HELPS REGULATE HEAT",
+   "line": "The craziest part? That giant head crest likely helps regulate body temperature.",
+   "key": "crest"
+  },
+  {
+   "type": "cta",
+   "emoji": "👀",
+   "text": "COULD YOU STAND YOUR GROUND?",
+   "line": "So if you saw one charging, could you hold your ground?",
+   "key": "ground"
+  }
+ ],
+ "sources": [
+  "Australian Museum",
+  "Queensland Department of Environment and Science",
+  "Guinness World Records"
+ ],
+ "youtube": {
+  "keyword": "cassowary attack",
+  "title": "What If a Cassowary Attacked You? Dangerous Bird #shorts",
+  "description": "What If a Cassowary Attacked You? Often dubbed one of the most dangerous birds in the world, the southern cassowary packs four-inch dagger claws and a fast thirty-mile-per-hour charge. If you ever encounter one in the wild, turning your back to flee is a major mistake. Understanding animal defense behavior and staying calm can save your life. Sources: Queensland Department of Environment and Science, Australian Museum, Guinness World Records. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #cassowary #dangerousanimals #wildlife #science",
+  "hashtags": [
+   "cassowary",
+   "dangerousanimals",
+   "wildlife"
+  ],
+  "tags": [
+   "cassowary attack",
+   "most dangerous bird in the world",
+   "what if a cassowary attacked you",
+   "southern cassowary kick",
+   "deadliest bird on earth",
+   "cassowary claw",
+   "animal attacks",
+   "how to survive a cassowary attack",
+   "wildlife survival tips",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected max speed to 31 mph, max vertical leap to 5 feet, removed unverified sound-radar claim for cassowary casque and replaced with thermoregulation theory, adjusted phrasing on deadliest bird and fatal attacks for strict factual accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
