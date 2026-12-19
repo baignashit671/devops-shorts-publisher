@@ -40,3 +40,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-19 | How do traffic lights know your car is waiting? | gh-template | How Do Traffic Lights Know You Are There? #shorts | https://www.youtube.com/watch?v=xvAZ-Z1-u8Q
 - 2026-12-20 | What happens to astronaut poop in space? | gh-template | Where Does Astronaut Poop Go? The Truth #shorts | https://www.youtube.com/watch?v=9f1HkFF3bWg
 - 2026-12-20 | What if a cassowary attacked you? | gh-template | What If a Cassowary Attacked You? Dangerous Bird #shorts | https://www.youtube.com/watch?v=84M1E9KIUog
+- 2026-12-19 | Why the Statue of Liberty is green / copper patina | deep-dive | Why Is the Statue of Liberty Green? It's Armor #shorts | https://www.youtube.com/watch?v=j_NAd0DYPwk
