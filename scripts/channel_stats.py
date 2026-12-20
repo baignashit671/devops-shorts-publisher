@@ -21,7 +21,7 @@ for line in open('_published.md', encoding='utf-8'):
 
 ids = []
 for f in sorted(glob.glob('results/*.json')):
-    r = json.load(open(f)); vid = r.get('url', '').split('v=')[-1]
+    r = json.load(open(f)); vid = (r.get('url') or '').split('v=')[-1]
     if vid and r.get('privacy', 'public') == 'public' and vid not in ids: ids.append(vid)
 for vid in log:
     if vid not in ids: ids.append(vid)
@@ -48,7 +48,7 @@ long_ids = []
 for f in sorted(glob.glob('results/long/*.json')):
     try: r = json.load(open(f))
     except Exception: continue
-    vid = r.get('url', '').split('v=')[-1]
+    vid = (r.get('url') or '').split('v=')[-1]
     if vid and not r.get('dry_run') and vid not in long_ids: long_ids.append(vid)
 for vid in long_log:
     if vid not in long_ids: long_ids.append(vid)
