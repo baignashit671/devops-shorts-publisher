@@ -1,0 +1,111 @@
+{
+ "topic": "Why do fighter jets accelerate to full throttle when landing on an aircraft carrier?",
+ "category": "engineering",
+ "slug": "2026-12-20-why-fighter-jets-speed-up-landing",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "✈️",
+   "text": "WHY DO LANDING JETS ACCELERATE?",
+   "line": "Why do fighter jets hit maximum throttle the instant they touch down on an aircraft carrier?",
+   "key": "throttle"
+  },
+  {
+   "type": "myth",
+   "myth": "Pilots brake on carrier landing",
+   "fact": "They slam full power",
+   "line": "You might expect pilots to cut power and brake before the short flight deck runs out.",
+   "key": "expect"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛩️",
+   "inner": "steel arresting cable",
+   "label": "TAILHOOK TRAP",
+   "line": "Instead, the jet lowers a steel tailhook to snag a heavy arresting cable.",
+   "key": "tailhook"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚓",
+   "value": "2",
+   "unit": "sec",
+   "label": "STOPPING TIME",
+   "cue": "seconds",
+   "line": "Advanced arresting gear below deck halts fifty thousand pounds in just two seconds flat.",
+   "key": "two"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "Car Crash",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🛩️",
+    "label": "Carrier Trap",
+    "value": 4
+   },
+   "unit": "G",
+   "line": "That violent stop hits the pilot with roughly four Gs of intense deceleration force.",
+   "key": "force"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌊",
+   "text": "MISSED WIRE MEANS OCEAN CRASH",
+   "line": "The crucial reason? If that tailhook misses the wire, they could plunge into the sea.",
+   "key": "tailhook"
+  },
+  {
+   "type": "journey",
+   "from": "🚢",
+   "to": "☁️",
+   "label": "BOLTER ABORT",
+   "line": "So full military power gives the jet enough thrust to fly right back up safely.",
+   "key": "military"
+  },
+  {
+   "type": "cta",
+   "emoji": "🪖",
+   "text": "COULD YOU SURVIVE A TRAP?",
+   "line": "Could you handle that brutal landing shock? Well, that explains...",
+   "key": "shock"
+  }
+ ],
+ "sources": [
+  "Naval Air Systems Command (NAVAIR)",
+  "Smithsonian National Air and Space Museum",
+  "Popular Mechanics Engineering"
+ ],
+ "youtube": {
+  "keyword": "aircraft carrier jet landing",
+  "title": "Why Do Fighter Jets Speed Up When Landing? #shorts",
+  "description": "Why do fighter jets speed up during an aircraft carrier jet landing? While it looks like a recipe for disaster, navy pilots push their engines to full military power the instant their wheels touch the flight deck. If the arresting gear cable fails to catch the tailhook, an event called a bolter, the plane needs instant airspeed to fly off the deck rather than plummeting into the sea. Sources: NAVAIR, Smithsonian Air and Space Museum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #aviation #engineering #fighterjet #science",
+  "hashtags": [
+   "aviation",
+   "engineering",
+   "fighterjet"
+  ],
+  "tags": [
+   "aircraft carrier jet landing",
+   "why jets speed up landing",
+   "aircraft carrier arresting gear",
+   "bolter landing aircraft carrier",
+   "fighter jet tailhook",
+   "navy pilot landing",
+   "carrier trap physics",
+   "how aircraft carriers work",
+   "military aviation secrets",
+   "fighter jet full throttle landing",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Clarified that arresting gear uses hydraulic-pneumatic systems, adjusted touch-down terminology, and corrected inaccurate mechanical engine descriptions to reflect proper naval aviation facts.",
+ "brand": "CURIOUS UNIVERSE"
+}
