@@ -1,0 +1,174 @@
+# Curious Universe LONG videos (copy of publish-long.yml for channel UCn0yhDpf0yy_wtlcQUqtZyw).
+# How Things Run LONG videos (16:9, 9-10 min). The manual Claude run builds the chapter projects and pushes a branch
+# long/<name> made FROM main with long_job/ (job.json, metadata.json, thumbnail.jpg, shared/, ch01..chNN/).
+# This workflow renders every chapter in 32-second parts IN PARALLEL (software GL, no GPU needed), joins them with
+# each chapter's audio, adds YouTube chapter timestamps to the description, uploads with the custom thumbnail,
+# writes curious/results/long/<name>.json + a curious/long_published.md line on main, and deletes the branch.
+# job.json "dry_run": true -> render + join only; the MP4 is kept as an artifact (3 days) and nothing is uploaded.
+name: Publish Long Video (Curious Universe)
+
+on:
+  push:
+    branches: ["curious-long/**"]
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "curious-long/<name> branch to (re)build"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curious-long-${{ inputs.branch || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  BRANCH: ${{ inputs.branch || github.ref_name }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+      name: ${{ steps.p.outputs.name }}
+      skip: ${{ steps.p.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.BRANCH }}", sparse-checkout: "long_job/job.json\ncurious/results/long" , sparse-checkout-cone-mode: false }
+      - id: p
+        run: |
+          python3 - <<'PY'
+          import json, os, math
+          name = os.environ['BRANCH'].split('/', 1)[1]
+          job = json.load(open('long_job/job.json')); step = job.get('part_sec', 32); fps = job.get('fps', 24)
+          parts = []
+          for c in job['chapters']:
+              n = max(1, math.ceil(c['duration'] / step - 1e-6))
+              for i in range(n):
+                  a0 = i * step; a1 = min(c['duration'], (i + 1) * step)
+                  if a1 - a0 < 1 / fps: continue
+                  parts.append({'ch': c['dir'], 'i': i, 'a0': a0, 'a1': round(a1, 3), 'id': f"{c['dir']}-{i:02d}"})
+          skip = os.path.exists(f'curious/results/long/{name}.json')
+          print(f"{name}: {len(job['chapters'])} chapters, {job['total']/60:.2f} min, {len(parts)} parts, skip={skip}")
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"parts={json.dumps(parts)}\nname={name}\nskip={'true' if skip else 'false'}\n")
+          PY
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.skip == 'false'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.BRANCH }}", sparse-checkout: "long_job/job.json\nlong_job/shared\nlong_job/${{ matrix.part.ch }}", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Render ${{ matrix.part.id }} (${{ matrix.part.a0 }}-${{ matrix.part.a1 }} s)
+        run: |
+          set -e
+          read FPS RES < <(python3 -c "import json;j=json.load(open('long_job/job.json'));print(j.get('fps',24), j.get('res',0.6))")
+          cd "long_job/${{ matrix.part.ch }}"
+          cp -r ../shared/vendor ../shared/fonts .
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          SOFTWARE_GL=1 QS="&res=$RES&aa=0&shadow=1024" FPS=$FPS CHROME=/usr/bin/google-chrome \
+            node tools/capture.mjs video "$GITHUB_WORKSPACE/out/${{ matrix.part.id }}.mp4" ${{ matrix.part.a0 }} ${{ matrix.part.a1 }}
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$GITHUB_WORKSPACE/out/${{ matrix.part.id }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part.id }}", path: "out/${{ matrix.part.id }}.mp4", retention-days: 1, compression-level: 0 }
+
+  publish:
+    needs: [plan, render]
+    if: needs.plan.outputs.skip == 'false'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      NAME: ${{ needs.plan.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: main }
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.BRANCH }}", path: branch, sparse-checkout: "long_job/job.json\nlong_job/metadata.json\nlong_job/thumbnail.jpg\nlong_job/ch*/data/mix.flac", sparse-checkout-cone-mode: false }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Join chapters + audio, add chapter timestamps
+        id: join
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, glob
+          J = 'branch/long_job'; job = json.load(open(f'{J}/job.json')); os.makedirs('pub', exist_ok=True)
+          run = lambda *a: subprocess.run(list(a), check=True)
+          dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
+          chs, t, stamps = [], 0.0, []
+          for c in job['chapters']:
+              ps = sorted(glob.glob(f"parts/{c['dir']}-*.mp4"))
+              open('l.txt', 'w').write(''.join(f"file '{p}'\n" for p in ps))
+              run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'l.txt', '-map', '0:v', '-c', 'copy', 'v.mp4')
+              o = f"{c['dir']}.mp4"
+              run('ffmpeg', '-v', 'error', '-y', '-i', 'v.mp4', '-i', f"{J}/{c['dir']}/data/mix.flac", '-map', '0:v', '-map', '1:a',
+                  '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-shortest', o)
+              m, s = divmod(int(round(t)), 60); stamps.append(f"{m}:{s:02d} {c['title']}"); t += dur(o); chs.append(o)
+          open('l.txt', 'w').write(''.join(f"file '{o}'\n" for o in chs))
+          run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'l.txt', '-c', 'copy', '-movflags', '+faststart', 'pub/final.mp4')
+          total = dur('pub/final.mp4'); size = os.path.getsize('pub/final.mp4') / 1e6
+          meta = json.load(open(f'{J}/metadata.json'))
+          meta['description'] = meta['description'].replace('{{CHAPTERS}}', '\n'.join(stamps))
+          json.dump(meta, open('pub/metadata.json', 'w'), indent=1)
+          if os.path.exists(f'{J}/thumbnail.jpg'): run('cp', f'{J}/thumbnail.jpg', 'pub/thumbnail.jpg')
+          print(f'final.mp4: {total/60:.2f} min, {size:.0f} MB'); print('\n'.join(stamps))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"dry={'true' if job.get('dry_run') else 'false'}\nminutes={total/60:.2f}\n")
+          PY
+      - name: Keep the MP4 (dry run)
+        if: steps.join.outputs.dry == 'true'
+        uses: actions/upload-artifact@v4
+        with: { name: "long-${{ env.NAME }}", path: "pub/", retention-days: 3, compression-level: 0 }
+      - uses: actions/setup-python@v5
+        if: steps.join.outputs.dry == 'false'
+        with: { python-version: "3.12" }
+      - name: Upload to YouTube (Curious Universe)
+        if: steps.join.outputs.dry == 'false'
+        id: yt
+        env:
+          YT_CLIENT_ID: 1056301021713-l5rbm8n9jp8nch4af0482phm968dht8a.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.CU_YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.CU_YT_REFRESH_TOKEN }}
+          EXPECTED_CHANNEL_ID: UCn0yhDpf0yy_wtlcQUqtZyw
+        run: |
+          pip install -q google-api-python-client google-auth
+          python main/scripts/upload_long.py pub
+      - name: Record the result on main
+        env:
+          URL: ${{ steps.yt.outputs.url }}
+          LIVE: ${{ steps.yt.outputs.live }}
+          DRY: ${{ steps.join.outputs.dry }}
+          MIN: ${{ steps.join.outputs.minutes }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          cd main && mkdir -p curious/results/long
+          python3 - <<'PY'
+          import json, os, datetime
+          m = json.load(open('../pub/metadata.json')); n = os.environ['NAME']; d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          res = {'name': n, 'title': m['title'], 'minutes': float(os.environ['MIN']), 'date': d, 'run': os.environ['RUN_URL']}
+          if os.environ['DRY'] == 'true': res['dry_run'] = True
+          else:
+              res.update(url=os.environ['URL'], live=os.environ['LIVE'])
+              open('curious/long_published.md', 'a').write(f"- {d} | {m.get('topic','')} | {res['minutes']:.1f} min | {m['title']} | {res['url']}\n")
+          json.dump(res, open(f'curious/results/long/{n}.json', 'w'), indent=1)
+          PY
+          git config user.name "shorts-bot"; git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -m "curious long: $NAME ${URL:-dry-run}"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: Delete the long branch
+        if: always() && steps.join.outcome == 'success' && steps.join.outputs.dry == 'false'
+        run: git -C main push origin --delete "$BRANCH" || true
