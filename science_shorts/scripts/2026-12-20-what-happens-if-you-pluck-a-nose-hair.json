@@ -1,0 +1,128 @@
+{
+ "topic": "What happens if you pluck a nose hair?",
+ "category": "body",
+ "slug": "2026-12-20-what-happens-if-you-pluck-a-nose-hair",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👃",
+   "text": "NEVER PLUCK A NOSE HAIR?",
+   "line": "What actually happens if you yank out a nose hair?",
+   "key": "yank"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👃",
+   "inner": "🦠",
+   "label": "BACTERIA IN NOSTRIL",
+   "line": "Inside your nose, every hair follicle sits surrounded by millions of bacteria.",
+   "key": "bacteria"
+  },
+  {
+   "type": "myth",
+   "myth": "PLUCKING IS COMPLETELY HARMLESS",
+   "fact": "LEAVES AN OPEN WOUND",
+   "line": "Plucking feels harmless, but ripping the root tears open microscopic tissue.",
+   "key": "tears"
+  },
+  {
+   "type": "journey",
+   "from": "👃",
+   "to": "🧠",
+   "label": "DANGER TRIANGLE PATH",
+   "line": "Your nose sits right inside what doctors call the facial Danger Triangle.",
+   "key": "Triangle"
+  },
+  {
+   "type": "stat",
+   "emoji": "🩸",
+   "value": "0",
+   "unit": "valves",
+   "label": "ONE-WAY VEIN VALVES",
+   "cue": "valves",
+   "line": "Unlike other body veins, the blood vessels here often lack effective valves.",
+   "key": "valves"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "BRAIN INFECTION RISK",
+   "value": 0.8,
+   "line": "That means invading bacteria can drain backward straight toward your skull.",
+   "key": "skull"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🧠",
+   "text": "INFECTION TRAVELS TO YOUR BRAIN",
+   "line": "The craziest part? It can rarely trigger a severe blood clot inside your brain.",
+   "key": "clot"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "✂️",
+     "text": "Trim with scissors"
+    },
+    {
+     "emoji": "🪒",
+     "text": "Use electric clippers"
+    },
+    {
+     "emoji": "❌",
+     "text": "Never yank roots"
+    }
+   ],
+   "cues": [
+    "scissors",
+    "clippers",
+    "yank"
+   ],
+   "line": "Doctors warn you should only trim with scissors or clippers, never yank.",
+   "key": "trim"
+  },
+  {
+   "type": "cta",
+   "emoji": "✂️",
+   "text": "DO YOU PLUCK OR TRIM?",
+   "line": "So, will you ever pluck a nose hair again?",
+   "key": "pluck"
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic",
+  "MedlinePlus",
+  "National Institutes of Health (NIH)"
+ ],
+ "youtube": {
+  "keyword": "pluck a nose hair",
+  "title": "What Happens If You Pluck a Nose Hair? Don't Do It #shorts",
+  "description": "What happens if you pluck a nose hair? It feels like routine grooming, but ripping out a nasal hair leaves an open microscopic wound inside a cavern teeming with bacteria. Your nose lies in the danger triangle of the face, where facial veins can lack valves. If bacteria from an infected hair follicle enter these vessels, they can travel directly into the cavernous sinus beneath your brain, triggering severe infections or rare blood clots. That is why medical experts strongly recommend trimming instead of plucking. Sources: Cleveland Clinic, MedlinePlus, National Institutes of Health. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #humanbody #biology #health #science",
+  "hashtags": [
+   "humanbody",
+   "biology",
+   "health"
+  ],
+  "tags": [
+   "pluck a nose hair",
+   "what happens if you pluck a nose hair",
+   "danger triangle of the face",
+   "plucking nose hair dangerous",
+   "can plucking nose hair kill you",
+   "nose hair infection",
+   "cavernous sinus thrombosis",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "medical mysteries",
+   "body reflexes",
+   "grooming mistakes",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Refined vein valve accuracy and softened rare fatality claim to match verified medical consensus.",
+ "brand": "HOW THINGS RUN"
+}
