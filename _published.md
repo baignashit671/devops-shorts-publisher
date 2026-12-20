@@ -169,3 +169,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-20 | falling through thin ice / 1-10-1 rule survival | deep-dive | What If You Fell Through Thin Ice? #shorts | https://www.youtube.com/watch?v=hGi7WV2-1Qo
 - 2026-12-20 | What If an Orca Chased You? | gh-template | What If an Orca Chased You? The Surprising Truth #shorts | https://www.youtube.com/watch?v=KNpEg4MDwx0
 - 2026-12-20 | standing on Saturn's moon Titan / -290F, methane rain, no oxygen, no pressure suit needed, fly with wings in thick air + 1/7 gravity | deep-dive | What If You Stood on Titan? You Could Fly #shorts | https://www.youtube.com/watch?v=3PCM0cI7oM0
+- 2026-12-20 | Chernobyl Elephant's Foot radiation | deep-dive | What If You Stood by Chernobyl's Elephant's Foot? #shorts | https://www.youtube.com/watch?v=9Dm3wGzTKFQ
