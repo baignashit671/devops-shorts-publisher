@@ -165,3 +165,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-20 | Why do paper cuts hurt so much? | gh-template | Why Do Paper Cuts Hurt So Much? The Hidden Trap #shorts | https://www.youtube.com/watch?v=BbxyUiCUoxs
 - 2026-12-20 | bleeding in space / blood domes on the cut, space anemia 3 million red cells per second (+54%) | deep-dive | Can You Bleed in Space? Your Blood Won't Drip #shorts | https://www.youtube.com/watch?v=q-lx7hyxY1c
 - 2026-12-20 | What happens if you pluck a nose hair? | gh-template | What Happens If You Pluck a Nose Hair? Don't Do It #shorts | https://www.youtube.com/watch?v=SEK6hsLEuxg
+- 2026-12-20 | black widow bite / neurotoxin cramps, rigid belly, venom 15x rattlesnake but tiny dose, deaths rare, recover 24-48 h | deep-dive | What If a Black Widow Bit You? #shorts | https://www.youtube.com/watch?v=IvWaJhFkSbs
