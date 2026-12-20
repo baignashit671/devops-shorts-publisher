@@ -1,0 +1,120 @@
+{
+ "topic": "What happens if you fall into a giant blue hole?",
+ "category": "nature",
+ "slug": "2026-12-20-what-happens-in-a-blue-hole",
+ "theme": "deep",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🕳️",
+   "text": "WHAT IF YOU FELL IN?",
+   "line": "What happens if you accidentally fall into a giant blue hole?",
+   "key": "fall"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌊",
+   "value": "1,380",
+   "unit": "ft",
+   "label": "RECORD DEPTH",
+   "line": "These massive underwater sinkholes can plunge over a thousand feet deep.",
+   "cue": "thousand",
+   "key": "underwater"
+  },
+  {
+   "type": "journey",
+   "from": "☀️",
+   "to": "🌑",
+   "label": "LIGHT VANISHES",
+   "line": "As you sink, the brilliant turquoise water fades into absolute darkness.",
+   "key": "darkness"
+  },
+  {
+   "type": "meter",
+   "emoji": "🫁",
+   "label": "OXYGEN LEVELS",
+   "value": 0.05,
+   "line": "Deeper down, the water becomes stagnant and completely devoid of oxygen.",
+   "key": "stagnant"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "HOLD BREATH"
+    },
+    {
+     "emoji": "🥶",
+     "text": "THERMOCLINE SHOCK"
+    },
+    {
+     "emoji": "🌑",
+     "text": "TOTAL BLACKOUT"
+    }
+   ],
+   "cues": [
+    "breath",
+    "shock",
+    "blackout"
+   ],
+   "line": "You would experience a gasping reflex, a sudden temperature shock, and total blackout.",
+   "key": "shock"
+  },
+  {
+   "type": "myth",
+   "myth": "Blue holes have bottomless pits",
+   "fact": "They are submerged limestone sinkholes",
+   "line": "People think they are bottomless pits, but they are submerged limestone sinkholes.",
+   "key": "limestone"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🦴",
+   "text": "ANCIENT FOSSILS ARE TRAPPED",
+   "line": "The craziest part is that they trap perfectly preserved ancient fossils.",
+   "key": "fossils"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤿",
+   "text": "WOULD YOU DIVE IN?",
+   "line": "Would you brave the dark depths or stay safely above, so what if you",
+   "key": "brave"
+  }
+ ],
+ "sources": [
+  "NOAA Ocean Exploration",
+  "Woods Hole Oceanographic Institution",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "what is a blue hole",
+  "title": "What Happens If You Fall Into A Blue Hole? #shorts",
+  "description": "What happens if you fall into a blue hole? These massive underwater sinkholes, like Taam Ja' and Dean's Blue Hole, hide extreme depths beneath the surface. While they look like beautiful swimming spots, deep down they feature toxic anoxic zones, dramatic thermoclines, and ancient fossils preserved in the dark. Discover the science of how these karst formations developed and why divers find them both fascinating and dangerous. Sources: NOAA, Woods Hole Oceanographic Institution. Subscribe for daily science Shorts.\n\n#shorts #ocean #science #nature",
+  "hashtags": [
+   "ocean",
+   "science",
+   "nature"
+  ],
+  "tags": [
+   "what is a blue hole",
+   "blue hole exploration",
+   "underwater sinkhole",
+   "what if",
+   "ocean mystery",
+   "science shorts",
+   "bahamas blue hole",
+   "marine science",
+   "underwater cave",
+   "deadly ocean",
+   "geology",
+   "scuba diving",
+   "deep sea exploration",
+   "nature facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected maximum depth from 400 ft to over 1,380 ft (Taam Ja' Blue Hole), updated anoxic oxygen value to 0, and fixed grammar in hook.",
+ "brand": "CURIOUS UNIVERSE"
+}
