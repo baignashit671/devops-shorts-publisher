@@ -1,0 +1,117 @@
+{
+ "topic": "Can a contact lens get lost behind your eye?",
+ "category": "body",
+ "slug": "2026-12-20-can-contacts-get-lost-behind-eyes",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👁️",
+   "text": "CAN CONTACTS GO BEHIND YOUR EYE?",
+   "line": "Can a contact lens actually slip behind your eyeball?",
+   "key": "eyeball"
+  },
+  {
+   "type": "myth",
+   "myth": "Contacts slide behind your eye",
+   "fact": "Physically impossible to pass through",
+   "line": "Most people secretly panic that it slides straight into your brain.",
+   "key": "panic"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👁️",
+   "inner": "🔬",
+   "label": "SEALED CONJUNCTIVA TISSUE",
+   "line": "Well, your eye has a hidden biological dead end.",
+   "key": "biological"
+  },
+  {
+   "type": "journey",
+   "from": "👀",
+   "to": "🛑",
+   "label": "INNER LID TO SCLERA",
+   "line": "The conjunctiva lines your inner eyelid and folds directly onto your eye.",
+   "key": "folds"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": "0.5",
+   "unit": "inches",
+   "label": "MAX POCKET DEPTH",
+   "cue": "deep",
+   "line": "That creates a continuous sealed pocket barely zero point five inches deep.",
+   "key": "pocket"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔄",
+     "text": "Fold tightly"
+    },
+    {
+     "emoji": "📦",
+     "text": "Bunch up"
+    },
+    {
+     "emoji": "🛑",
+     "text": "Get trapped"
+    }
+   ],
+   "cues": [
+    "fold",
+    "bunch",
+    "trapped"
+   ],
+   "line": "So trapped objects simply fold, bunch up, and stay trapped under your lid.",
+   "key": "trapped"
+  },
+  {
+   "type": "reveal",
+   "emoji": "😲",
+   "text": "DOCTORS REMOVED 27 CONTACT LENSES",
+   "line": "The craziest part? Doctors once pulled twenty-seven lost lenses out of one patient.",
+   "key": "twenty-seven"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "EVER LOST A CONTACT LENS?",
+   "line": "Have you ever panicked about this, or wondered...",
+   "key": "wondered"
+  }
+ ],
+ "sources": [
+  "American Academy of Ophthalmology (AAO)",
+  "British Medical Journal (BMJ) 2017 Case Report",
+  "Cleveland Clinic Eye Health Center"
+ ],
+ "youtube": {
+  "keyword": "can a contact lens go behind your eye",
+  "title": "Can a Contact Lens Get Lost Behind Your Eye? The Truth #shorts",
+  "description": "Can a contact lens go behind your eye? If you wear contacts or get an eyelash trapped under your eyelid, you might fear it can slip behind your eyeball and into your head. Human anatomy makes that physically impossible thanks to a sealed mucus membrane called the conjunctiva. In fact, a famous British Medical Journal case proved just how much can safely hide in that upper fold. Sources: American Academy of Ophthalmology, BMJ Case Reports, Cleveland Clinic. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #eyehealth #sciencefacts #science",
+  "hashtags": [
+   "humanbody",
+   "eyehealth",
+   "sciencefacts"
+  ],
+  "tags": [
+   "can a contact lens go behind your eye",
+   "can contacts go behind your eye",
+   "lost contact lens in eye",
+   "eyeball anatomy conjunctiva",
+   "contact lens stuck under eyelid",
+   "what happens if contact goes behind eye",
+   "contact lens behind eyeball myth",
+   "human eye facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected scene label 'INNER LID TO CORNEA' to 'INNER LID TO SCLERA' because the bulbar conjunctiva covers the sclera and terminates at the corneal limbus.",
+ "brand": "CURIOUS UNIVERSE"
+}
