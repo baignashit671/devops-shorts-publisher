@@ -77,6 +77,16 @@ if long_videos:
             a = by.get(x['id'])
             if a: x.update({'watch_minutes': a.get('estimatedMinutesWatched'), 'avg_view_sec': a.get('averageViewDuration'),
                             'avg_view_pct': round(a.get('averageViewPercentage') or 0, 1), 'subs_gained': a.get('subscribersGained')})
+        # audience retention curve (share of viewers still watching at 0%, 10%, ... 100% of the video)
+        for x in long_videos:
+            try:
+                rr = ya.reports().query(ids='channel==MINE', startDate=start, endDate=now.strftime('%Y-%m-%d'),
+                                        dimensions='elapsedVideoTimeRatio', metrics='audienceWatchRatio',
+                                        filters='video==' + x['id']).execute().get('rows', [])
+                curve = {round(r[0], 2): r[1] for r in rr}
+                x['retention'] = {f"{int(k*100)}%": round(curve[min(curve, key=lambda c: abs(c - k))] * 100) for k in [i / 10 for i in range(11)]} if curve else None
+            except Exception:
+                x['retention'] = None
     except Exception as e:
         analytics_note = 'analytics unavailable: ' + str(e)[:160]
         print(analytics_note)
