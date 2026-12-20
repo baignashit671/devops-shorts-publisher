@@ -162,3 +162,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-19 | What should you do if you get trapped in a crowd crush? | gh-template | What If You Get Trapped in a Crowd Crush? #shorts | https://www.youtube.com/watch?v=-43A6eDnsHg
 - 2026-12-19 | Falling through a hole through the Earth / 38 min (Klotz real density), ~18,000 mph, core ~ Sun's surface, from the US you exit in the Indian Ocean SW of Australia, not China; pendulum back and forth | deep-dive | What If You Fell Through the Earth? #shorts | https://www.youtube.com/watch?v=NiytWYCFHrI
 - 2026-12-19 | Sleep deprivation / Randy Gardner 11 days awake, 24 h awake = BAC 0.10%, microsleeps | deep-dive | What Happens If You Don't Sleep for 11 Days? #shorts | https://www.youtube.com/watch?v=OP1KLlsol20
+- 2026-12-20 | Why do paper cuts hurt so much? | gh-template | Why Do Paper Cuts Hurt So Much? The Hidden Trap #shorts | https://www.youtube.com/watch?v=BbxyUiCUoxs

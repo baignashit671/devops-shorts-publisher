@@ -1,0 +1,127 @@
+{
+ "topic": "Why do paper cuts hurt so much?",
+ "category": "body",
+ "slug": "2026-12-19-why-do-paper-cuts-hurt-so-much",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📄",
+   "text": "WHY PAPER CUTS HURT SO BAD",
+   "line": "Why does a tiny paper cut hurt way worse than a clean knife slice?",
+   "key": "knife"
+  },
+  {
+   "type": "zoom",
+   "emoji": "📄",
+   "inner": "🔬",
+   "label": "MICROSCOPIC JAGGED EDGE",
+   "line": "Under a microscope, paper is not sharp—it is a dull, jagged saw.",
+   "key": "saw"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🔪",
+    "label": "KITCHEN KNIFE",
+    "value": 1
+   },
+   "b": {
+    "emoji": "📄",
+    "label": "PAPER TEAR",
+    "value": 5
+   },
+   "unit": "tissue damage",
+   "line": "A blade slices cleanly, but rough wood fibers chew through your skin.",
+   "key": "chew"
+  },
+  {
+   "type": "stat",
+   "emoji": "☝️",
+   "value": "100",
+   "unit": "per cm²",
+   "label": "PAIN RECEPTORS",
+   "cue": "hundred",
+   "line": "Plus, your fingertips pack over one hundred pain receptors in every square centimeter.",
+   "key": "fingertips"
+  },
+  {
+   "type": "myth",
+   "myth": "DEEPER CUTS ALWAYS HURT WORSE",
+   "fact": "PAIN NERVES CLUSTER AT SURFACE",
+   "line": "You would think deeper cuts hurt more, but surface nerves trigger sharp, intense pain.",
+   "key": "surface"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🪵",
+     "text": "WOOD PULP"
+    },
+    {
+     "emoji": "🧪",
+     "text": "HARSH CHEMICALS"
+    },
+    {
+     "emoji": "🔥",
+     "text": "CHEMICAL BURNING"
+    }
+   ],
+   "cues": [
+    "pulp",
+    "chemicals",
+    "burn"
+   ],
+   "line": "Paper also leaves behind irritating wood pulp and harsh chemicals that burn.",
+   "key": "burn"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🩸",
+   "text": "NO BLOOD MEANS MORE PAIN",
+   "line": "The craziest part? Because the cut is so shallow, you barely bleed.",
+   "key": "bleed"
+  },
+  {
+   "type": "cta",
+   "emoji": "🩹",
+   "text": "DO YOU BANDAGE PAPER CUTS?",
+   "line": "Without a blood clot, air constantly tortures your raw nerves, leaving you wondering...",
+   "key": "tortures"
+  }
+ ],
+ "sources": [
+  "Scientific American",
+  "UCLA Health",
+  "BBC Science Focus"
+ ],
+ "youtube": {
+  "keyword": "why do paper cuts hurt so much",
+  "title": "Why Do Paper Cuts Hurt So Much? The Hidden Trap #shorts",
+  "description": "Why do paper cuts hurt so much? A microscopic view reveals that paper does not cut cleanly like a blade; it acts like a jagged saw tearing open your skin. Even worse, your fingertips have the highest density of pain receptors on your body, and paper leaves behind irritating wood pulp and bleaching chemicals. Because the cut is shallow, it rarely bleeds, meaning no blood clot forms to protect your raw nerve endings from the open air. Sources: Scientific American, UCLA Health, BBC Science Focus. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #humanbody #sciencefacts #anatomy #science",
+  "hashtags": [
+   "humanbody",
+   "sciencefacts",
+   "anatomy"
+  ],
+  "tags": [
+   "why do paper cuts hurt so much",
+   "why paper cuts hurt",
+   "science of paper cuts",
+   "why do cuts on fingers hurt so much",
+   "how paper cuts work",
+   "pain receptors in fingertips",
+   "human body science",
+   "why do small cuts hurt worse",
+   "nociceptors",
+   "how things run",
+   "science shorts",
+   "what if",
+   "body facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Clarified the kitchen knife comparison to a clean slice and corrected the neurophysiology myth that nerves 'fire strongest' to dense superficial nerve clustering.",
+ "brand": "HOW THINGS RUN"
+}
