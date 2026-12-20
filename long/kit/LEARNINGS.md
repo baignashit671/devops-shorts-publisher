@@ -2,7 +2,8 @@
 
 Kept up to date by the weekly "long-video review" task from real numbers (stats/latest.json "long_videos",
 results/long/*.json, the owner's Studio screenshots). Newest section first. Where this file and LONGFORM.md
-disagree, THIS file wins. Keep it short: rules, not essays (max ~120 lines; merge or drop stale points).
+disagree, THIS file wins. The numbers are How Things Run's; Curious Universe runs use only the general
+thumbnail/retention rules here (their own hero, not Max). Keep it short: rules, not essays (max ~120 lines; merge or drop stale points).
 
 ## Goal
 More views AND people watching to the end: CTR ≥ 6 %, average view duration ≥ 50 % of the video,
