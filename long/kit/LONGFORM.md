@@ -1,5 +1,8 @@
 # LONGFORM.md: How Things Run long videos (16:9, 9-10 min)
 
+> **FIRST read `long/kit/LEARNINGS.md` in full** (data-driven rules from the weekly review). Where it and this playbook disagree, LEARNINGS.md wins.
+
+
 Same look as the channel's Deep Dive 3D Shorts (sculpted 3D people, sunlit sets, glowing x-ray bodies, macro journeys),
 but built for watch time: a US viewer who clicked from a Short or from search should still be watching at minute 9.
 
