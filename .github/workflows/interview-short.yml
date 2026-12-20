@@ -1,10 +1,15 @@
 # Daily "mock interview" DevOps Short (interview_shorts/): topics.txt -> Gemini script -> render -> YouTube + Instagram Reel.
 # Daily cron REMOVED 2026-12-02: the channel's Shorts are science-only now (interview Shorts got ~40 views vs
 # ~1,000-20,000 for science). Still runs by hand (Run workflow), or when interview_shorts/run.txt is edited on main.
+# 2026-12-21 (owner): DevOps Shorts are INSTAGRAM-ONLY now. A daily cron makes a NEW interview Short and posts it
+# ONLY as an Instagram Reel (@devopsgeniuszone); YouTube is NOT touched (the YouTube channel is science-only).
 # Reuses scripts/upload_youtube.py + scripts/upload_instagram.py and records results/<name>.json + _published.md like publish-short.yml.
 name: DevOps Interview Short
 
 on:
+  schedule:
+    # Once a day, ~11:30 AM US Eastern (16:23 UTC = ~9:53 PM IST): Instagram-only Reel.
+    - cron: "23 16 * * *"
   push:
     branches: [main]
     paths: ["interview_shorts/run.txt"]
@@ -16,6 +21,9 @@ on:
       privacy:
         description: "public | unlisted | private"
         default: "public"
+      target:
+        description: "instagram = new Short as an Instagram Reel only (default) | both = YouTube + Instagram"
+        default: "instagram"
 
 permissions:
   contents: write
@@ -34,9 +42,12 @@ jobs:
       - name: Settings
         id: cfg
         run: |
-          SCRIPT=next; PRIVACY=public; GTEST=0; IGONLY=0
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          SCRIPT=next; PRIVACY=public; GTEST=0; IGONLY=0; NEWIG=0
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            NEWIG=1
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             SCRIPT="${{ inputs.script }}"; PRIVACY="${{ inputs.privacy }}"
+            [ "${{ inputs.target }}" = "both" ] || NEWIG=1
           elif [ "${{ github.event_name }}" = "push" ]; then
             v() { grep -E "^$1=" interview_shorts/run.txt | tail -1 | cut -d= -f2- | tr -d '[:space:]'; }
             SCRIPT=$(v script); PRIVACY=$(v privacy); GTEST=$(v gemini_test); IGONLY=$(v instagram_only)
@@ -45,7 +56,9 @@ jobs:
           echo "privacy=${PRIVACY:-public}" >> "$GITHUB_OUTPUT"
           echo "gtest=${GTEST:-0}"        >> "$GITHUB_OUTPUT"
           echo "igonly=${IGONLY:-0}"      >> "$GITHUB_OUTPUT"
-          echo "script=${SCRIPT:-next} privacy=${PRIVACY:-public} gemini_test=${GTEST:-0}"
+          echo "newig=${NEWIG:-0}"        >> "$GITHUB_OUTPUT"
+          [ "${NEWIG:-0}" = "1" ] && [ "${PRIVACY:-public}" != "public" ] && { echo "Instagram-only needs privacy=public"; exit 1; }
+          echo "script=${SCRIPT:-next} privacy=${PRIVACY:-public} gemini_test=${GTEST:-0} instagram_only_new=${NEWIG:-0}"
 
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
@@ -127,7 +140,7 @@ jobs:
           retention-days: 14
 
       - name: Upload to YouTube
-        if: steps.pick.outputs.skip != 'true' && steps.cfg.outputs.igonly != '1'
+        if: steps.pick.outputs.skip != 'true' && steps.cfg.outputs.igonly != '1' && steps.cfg.outputs.newig != '1'
         id: yt
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -138,7 +151,7 @@ jobs:
 
       - name: Post Reel to Instagram (public only)
         id: ig
-        if: steps.pick.outputs.skip != 'true' && (steps.yt.outcome == 'success' || steps.cfg.outputs.igonly == '1')
+        if: steps.pick.outputs.skip != 'true' && (steps.yt.outcome == 'success' || steps.cfg.outputs.igonly == '1' || steps.cfg.outputs.newig == '1')
         continue-on-error: true
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -153,6 +166,7 @@ jobs:
           URL: ${{ steps.yt.outputs.url }}
           IG_URL: ${{ steps.ig.outputs.ig_url }}
           IGONLY: ${{ steps.cfg.outputs.igonly }}
+          NEWIG: ${{ steps.cfg.outputs.newig }}
         run: |
           python - <<'PY'
           import json, os, datetime
@@ -162,6 +176,12 @@ jobs:
               if os.environ.get('IG_URL'): res['instagram_url'] = os.environ['IG_URL']
               json.dump(res, open(p, 'w'), indent=1); raise SystemExit(0)
           d = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          if os.environ.get('NEWIG') == '1':
+              if not os.environ.get('IG_URL'): raise SystemExit('Instagram post failed: nothing recorded (see the Post Reel step)')
+              res = {'name': name, 'url': None, 'instagram_url': os.environ['IG_URL'], 'platform': 'instagram',
+                     'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'interview'}
+              os.makedirs('results', exist_ok=True); json.dump(res, open(f'results/{name}.json', 'w'), indent=1)
+              raise SystemExit(0)  # not a YouTube upload: no _published.md line
           res = {'name': name, 'url': url, 'title': m['title'], 'privacy': m['privacy'], 'date': d, 'style': 'interview'}
           if os.environ.get('IG_URL'): res['instagram_url'] = os.environ['IG_URL']
           os.makedirs('results', exist_ok=True); json.dump(res, open(f'results/{name}.json', 'w'), indent=1)
