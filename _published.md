@@ -175,3 +175,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-21 | What should you do if your tire blows out at 70 mph? | gh-template | What If Your Tire Blows Out at 70 MPH? Don't Brake #shorts | https://www.youtube.com/watch?v=ifx-Vehsvpw
 - 2026-12-21 | Jumping from the edge of space / Baumgartner 843 mph spin, Kittinger leaking glove hand swelled 2x | deep-dive | What If You Jumped From the Edge of Space? #shorts | https://www.youtube.com/watch?v=JF3JsnM5c9w
 - 2026-12-21 | Portuguese man o' war sting | deep-dive | What If a Portuguese Man o' War Stung You? #shorts | https://www.youtube.com/watch?v=CQvfOGanno8
+- 2026-12-21 | getting sick in space / Apollo 7 colds, mucus can't drain, 53% of astronauts reactivate dormant viruses incl. chickenpox | deep-dive | Can You Get Sick in Space? It's Way Worse #shorts | https://www.youtube.com/watch?v=u8Zg-0LhGUk
