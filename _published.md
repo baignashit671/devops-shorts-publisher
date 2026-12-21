@@ -173,3 +173,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-21 | What happens if you step on a stonefish? | gh-template | What If You Stepped on a Stonefish? Use Hot Water #shorts | https://www.youtube.com/watch?v=RYcHSEbtA7o
 - 2026-12-21 | Everest death zone / 1/3 oxygen per breath, black out in minutes without bottled O2, HACE/HAPE, 2007 record-low blood oxygen at 27,559 ft like dying patients | deep-dive | What Happens If You Enter Everest's Death Zone? #shorts | https://www.youtube.com/watch?v=H9uNP05x2Xw
 - 2026-12-21 | What should you do if your tire blows out at 70 mph? | gh-template | What If Your Tire Blows Out at 70 MPH? Don't Brake #shorts | https://www.youtube.com/watch?v=ifx-Vehsvpw
+- 2026-12-21 | Jumping from the edge of space / Baumgartner 843 mph spin, Kittinger leaking glove hand swelled 2x | deep-dive | What If You Jumped From the Edge of Space? #shorts | https://www.youtube.com/watch?v=JF3JsnM5c9w
