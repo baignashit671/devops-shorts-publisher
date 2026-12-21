@@ -3,3 +3,4 @@
 - 2026-12-18 | why the Titanic sank (rivets, bulkheads, lifeboats) | 8.5 min | Why Did the Titanic Sink? It Wasn't a Giant Gash | https://www.youtube.com/watch?v=2ENgq1_IGiY
 - 2026-12-19 | polar bear hunting humans / what to do in a polar bear attack | 8.4 min | What If a Polar Bear Hunted You? Don't Play Dead | https://www.youtube.com/watch?v=5VlLkZq3h0k
 - 2026-12-20 | falling into a black hole (Sagittarius A*) | 8.3 min | What If You Fell Into a Black Hole? Time Breaks | https://www.youtube.com/watch?v=4wAxa7PqGL8
+- 2026-12-21 | falling through ice / cold shock, swim failure, self-rescue, rescue collapse | 8.2 min | What If You Fell Through the Ice? You Have 1 Minute | https://www.youtube.com/watch?v=u5SRSPB-3Ew
