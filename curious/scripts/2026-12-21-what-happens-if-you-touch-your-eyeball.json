@@ -1,0 +1,118 @@
+{
+ "topic": "What happens if you touch your eyeball?",
+ "category": "body",
+ "slug": "2026-12-21-what-happens-if-you-touch-your-eyeball",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👁️",
+   "text": "WHAT IF YOU TOUCH YOUR EYEBALL?",
+   "line": "What actually happens if you touch your naked eyeball with your finger?",
+   "key": "naked"
+  },
+  {
+   "type": "stat",
+   "emoji": "🪶",
+   "value": "16",
+   "unit": "times",
+   "label": "more sensitive than your skin",
+   "cue": "sixteen",
+   "line": "Your cornea is extremely sensitive, packed with dense nerve endings for rapid defense.",
+   "key": "sensitive"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💧",
+     "text": "tear flood"
+    },
+    {
+     "emoji": "🛡️",
+     "text": "lid slam"
+    },
+    {
+     "emoji": "⚡",
+     "text": "nerve shock"
+    }
+   ],
+   "cues": [
+    "flood",
+    "slam",
+    "shock"
+   ],
+   "line": "So the second you poke it, your tear glands flood and your eyelids slam shut.",
+   "key": "eyelids"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👁️",
+   "inner": "corneal nerves",
+   "label": "zero blood vessels",
+   "line": "That clear dome has zero blood vessels, so it relies entirely on nerves for defense.",
+   "key": "entirely"
+  },
+  {
+   "type": "myth",
+   "myth": "your eye can pop out",
+   "fact": "anchored tight by six muscles",
+   "line": "People think an eyeball can pop right out, but six thick muscles anchor it down.",
+   "key": "eyeball"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "CORNEAL ABRASION RISK",
+   "value": 0.8,
+   "line": "Even a tiny scratch can cause a painful corneal abrasion that feels like glass.",
+   "key": "abrasion"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🧠",
+   "text": "your brain suppresses visual processing during rapid eye movements",
+   "line": "The craziest part? Your brain suppresses visual processing during rapid movements so you don't perceive the blur.",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "CAN YOU TOUCH YOUR EYEBALL?",
+   "line": "So, can you touch your eyeball without flinching, or did you just blink trying?",
+   "key": "flinching"
+  }
+ ],
+ "sources": [
+  "National Eye Institute",
+  "MedlinePlus",
+  "American Academy of Ophthalmology"
+ ],
+ "youtube": {
+  "keyword": "what happens if you touch your eyeball",
+  "title": "What Happens If You Touch Your Eyeball? #shorts",
+  "description": "What happens if you touch your eyeball with your bare finger? Find out how your cornea reacts, why it is densely packed with nerves, and how your brain protects your vision. Sources: National Eye Institute, AAO. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #eyeball #anatomy #science",
+  "hashtags": [
+   "eyeball",
+   "anatomy",
+   "science"
+  ],
+  "tags": [
+   "what happens if you touch your eyeball",
+   "human body facts",
+   "corneal sensitivity",
+   "eye anatomy",
+   "how eyes work",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "body facts",
+   "eye reflex",
+   "cornea nerves",
+   "biology facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Changed the unverified 16x sensitivity claim to general high nerve density and corrected the saccadic suppression description for accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}

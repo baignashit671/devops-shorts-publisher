@@ -46,3 +46,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-21 | Why do fighter jets accelerate to full throttle when landing on an aircraft carrier? | gh-template | Why Do Fighter Jets Speed Up When Landing? #shorts | https://www.youtube.com/watch?v=k0JIbEMpttM
 - 2026-12-20 | Shortest day of the year / winter solstice: sunsets already getting later, solar day ~30 s longer, earliest sunset ~Dec 7, latest sunrise ~Jan 5, perihelion in January | deep-dive | Shortest Day of the Year? Sunsets Already Later #shorts | https://www.youtube.com/watch?v=LcnzI_8e_hE
 - 2026-12-21 | How does an elevator brake work if the cable snaps? | gh-template | What Happens If An Elevator Cable Snaps? #shorts | https://www.youtube.com/watch?v=V21syJ6Cy2s
+- 2026-12-21 | What happens if you touch your eyeball? | gh-template | What Happens If You Touch Your Eyeball? #shorts | https://www.youtube.com/watch?v=XVGyvNf6T6Y
