@@ -1,0 +1,119 @@
+{
+ "topic": "Can smoke trigger fire sprinklers?",
+ "category": "engineering",
+ "slug": "2026-12-21-can-smoke-trigger-fire-sprinklers",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "text": "DO FIRE SPRINKLERS DETECT SMOKE?",
+   "line": "In movies, one puff of smoke triggers every sprinkler in the building.",
+   "key": "smoke"
+  },
+  {
+   "type": "myth",
+   "myth": "SMOKE SETS OFF SPRINKLERS",
+   "fact": "ONLY HEAT CAN TRIGGER THEM",
+   "line": "Well, Hollywood lied, because smoke alarms and sprinklers are not even connected.",
+   "key": "connected"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚿",
+   "inner": "🧪",
+   "label": "GLYCERIN GLASS BULB",
+   "line": "Each sprinkler head is held shut by a tiny glass bulb of colored liquid.",
+   "key": "bulb"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔥",
+     "text": "AIR HEATS UP"
+    },
+    {
+     "emoji": "🧪",
+     "text": "LIQUID EXPANDS"
+    },
+    {
+     "emoji": "💥",
+     "text": "GLASS BURSTS"
+    }
+   ],
+   "cues": [
+    "air",
+    "liquid",
+    "bursts"
+   ],
+   "line": "When hot air rises, that liquid expands until the glass suddenly bursts.",
+   "key": "expands"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "155",
+   "unit": "°F",
+   "label": "ACTIVATION TEMPERATURE",
+   "cue": "one",
+   "line": "Most red bulbs shatter the second ceiling heat hits one hundred fifty-five degrees.",
+   "key": "shatter"
+  },
+  {
+   "type": "meter",
+   "emoji": "🏢",
+   "label": "PULL-STATION TRIGGER RATE",
+   "value": 0.05,
+   "line": "So pulling a wall alarm will never make it rain indoors.",
+   "key": "never"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💧",
+   "text": "JUST ONE OR TWO HEADS",
+   "line": "The craziest part? Ninety percent of fires are controlled by just one or two sprinkler heads.",
+   "key": "ninety"
+  },
+  {
+   "type": "cta",
+   "emoji": "🎬",
+   "text": "WHICH MOVIE TRICKED YOU?",
+   "line": "Which Hollywood movie tricked you into thinking they all spray at once?",
+   "key": "tricked"
+  }
+ ],
+ "sources": [
+  "National Fire Protection Association (NFPA)",
+  "American Fire Sprinkler Association (AFSA)",
+  "Smithsonian Institution"
+ ],
+ "youtube": {
+  "keyword": "can smoke trigger fire sprinklers",
+  "title": "Can Smoke Trigger Fire Sprinklers? Movies Lied #shorts",
+  "description": "Can smoke trigger fire sprinklers? In movies, pulling an alarm or blowing a puff of smoke drenches an entire building, but real fire sprinkler systems work completely differently. Each individual fire sprinkler head contains a heat-sensitive glass bulb filled with glycerin. When a fire raises ceiling temperatures to around one hundred fifty-five degrees, the expanding liquid shatters the glass to unleash water. Smoke alarms and sprinklers are not even wired together, meaning ninety percent of building fires are controlled by just one or two sprinkler heads.\n\nSources: National Fire Protection Association, American Fire Sprinkler Association, Smithsonian Institution.\n\nSubscribe to How Things Run for a new science Short every day.\n\n#shorts #engineering #firefighter #science",
+  "hashtags": [
+   "engineering",
+   "firefighter",
+   "science"
+  ],
+  "tags": [
+   "can smoke trigger fire sprinklers",
+   "how do fire sprinklers work",
+   "fire sprinkler glass bulb",
+   "what triggers a fire sprinkler",
+   "do fire sprinklers detect smoke",
+   "fire sprinkler myth",
+   "fire sprinkler head",
+   "engineering marvels",
+   "science shorts",
+   "how things run",
+   "what if",
+   "fire safety science",
+   "nfpa sprinkler facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected NFPA stat from 90% controlled by one head to one or two heads, and clarified pull-station trigger meter to 0%.",
+ "brand": "HOW THINGS RUN"
+}
