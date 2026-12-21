@@ -1,0 +1,103 @@
+{
+ "topic": "What happens if you step on a stonefish?",
+ "category": "nature",
+ "slug": "2026-12-21-what-if-you-stepped-on-the-stonefish",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐟",
+   "text": "STEPPING ON A STONEFISH?",
+   "line": "What happens if you step on the world's most venomous fish?",
+   "key": "venomous"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🪨",
+   "inner": "13 venom spines",
+   "label": "HIDDEN SPINES",
+   "line": "Camouflaged like a harmless rock, the stonefish hides thirteen needle-sharp dorsal spines.",
+   "key": "spines"
+  },
+  {
+   "type": "stat",
+   "emoji": "👟",
+   "value": "13",
+   "unit": "spines",
+   "label": "DORSAL NEEDLES",
+   "cue": "thirteen",
+   "line": "When your foot presses down, these sharp spines can punch through many standard shoes.",
+   "key": "shoes"
+  },
+  {
+   "type": "meter",
+   "emoji": "💉",
+   "label": "PAIN LEVEL",
+   "value": 1.0,
+   "line": "Glands at the spine base instantly pump potent protein venom deep into the tissue.",
+   "key": "instantly"
+  },
+  {
+   "type": "journey",
+   "from": "🦶",
+   "to": "🦵",
+   "label": "SPREADING VENOM",
+   "line": "Within seconds, severe agony surges from the puncture site and spreads rapidly.",
+   "key": "agony"
+  },
+  {
+   "type": "myth",
+   "myth": "ICE SOOTHES VENOM",
+   "fact": "HEAT IS THE REAL FIX",
+   "line": "Some people instinctively grab an ice pack, but cold treatment does not neutralize this toxin.",
+   "key": "instinctively"
+  },
+  {
+   "type": "reveal",
+   "emoji": "♨️",
+   "text": "HOT WATER NEUTRALIZES TOXIN",
+   "line": "The key first aid step? Soaking your foot in hot water helps denature the venom proteins.",
+   "key": "denature"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌊",
+   "text": "WOULD YOU WEAR THICK BOOTS?",
+   "line": "So before you wade into a rocky ocean reef, always remember...",
+   "key": "reef"
+  }
+ ],
+ "sources": [
+  "Australian Institute of Marine Science",
+  "National Institutes of Health (PubMed)",
+  "Guinness World Records"
+ ],
+ "youtube": {
+  "keyword": "stepping on a stonefish",
+  "title": "What If You Stepped on a Stonefish? Use Hot Water #shorts",
+  "description": "What happens if you step on a stonefish? Hidden perfectly against coral reefs, the stonefish is the world's most venomous fish. Its dorsal spines can pierce footwear, injecting painful toxins into the body. While some people might mistakenly reach for ice, cold temperatures do not help. Because the venom contains heat-sensitive proteins, immersing the wound in hot water neutralizes the toxin and relieves agony before professional medical treatment.\n\nSources: Australian Institute of Marine Science, NIH, Guinness World Records.\n\nSubscribe for more science content.\n\n#shorts #stonefish #venomousanimals #oceanlife #science",
+  "hashtags": [
+   "stonefish",
+   "venomousanimals",
+   "oceanlife"
+  ],
+  "tags": [
+   "stepping on a stonefish",
+   "stonefish sting symptoms",
+   "most venomous fish in the world",
+   "what if you step on a stonefish",
+   "stonefish first aid hot water",
+   "stonefish venom",
+   "dangerous ocean creatures",
+   "deadliest sea animals",
+   "marine envenomation",
+   "science shorts",
+   "what if",
+   "ocean survival tips",
+   "science facts",
+   "how things run"
+  ]
+ },
+ "factcheck": "Adjusted shoe penetration claim for accuracy, clarified venom delivery mechanics, and ensured hot water is correctly framed as first aid rather than a total cure.",
+ "brand": "HOW THINGS RUN"
+}
