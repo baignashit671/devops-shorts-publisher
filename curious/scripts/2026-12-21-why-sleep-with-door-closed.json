@@ -1,0 +1,128 @@
+{
+ "topic": "Why should you always sleep with your bedroom door closed?",
+ "category": "survival",
+ "slug": "2026-12-21-why-sleep-with-door-closed",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚪",
+   "text": "DOOR OPEN OR CLOSED TONIGHT?",
+   "line": "Do you sleep with your bedroom door open or closed?",
+   "key": "closed"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "3",
+   "unit": "min",
+   "label": "ESCAPE TIME TODAY",
+   "cue": "three",
+   "line": "Decades ago you had seventeen minutes to escape, but today barely three.",
+   "key": "three"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛋️",
+   "inner": "🛢️",
+   "label": "SYNTHETIC MATERIALS",
+   "line": "Modern synthetic furnishings burn fast and fill hallways with toxic smoke and gases.",
+   "key": "furnishings"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🔥",
+    "label": "OPEN DOOR",
+    "value": 1000
+   },
+   "b": {
+    "emoji": "🛏️",
+    "label": "CLOSED DOOR",
+    "value": 100
+   },
+   "unit": "°F",
+   "line": "In safety tests, an open door lets heat spike past one thousand degrees.",
+   "key": "thousand"
+  },
+  {
+   "type": "meter",
+   "emoji": "🚪",
+   "label": "SURVIVAL WINDOW",
+   "value": 0.9,
+   "line": "Simply shutting a standard interior door keeps your bedroom significantly cooler.",
+   "key": "shutting"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🚪",
+     "text": "Check door heat"
+    },
+    {
+     "emoji": "🧎",
+     "text": "Crawl under smoke"
+    },
+    {
+     "emoji": "🪟",
+     "text": "Exit through window"
+    }
+   ],
+   "cues": [
+    "heat",
+    "crawl",
+    "window"
+   ],
+   "line": "If alarms sound, feel the door for heat, crawl low, and find a window.",
+   "key": "crawl"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛡️",
+   "text": "A CLOSED DOOR BUYS TIME",
+   "line": "That simple bedroom door acts as a thermal barrier, buying crucial survival time.",
+   "key": "survival"
+  },
+  {
+   "type": "cta",
+   "emoji": "🛌",
+   "text": "WILL YOU CLOSE IT TONIGHT?",
+   "line": "So look down your hallway tonight, and ask yourself...",
+   "key": "yourself"
+  }
+ ],
+ "sources": [
+  "UL Firefighter Safety Research Institute (Close Before You Doze)",
+  "National Fire Protection Association (NFPA)",
+  "National Institute of Standards and Technology (NIST)"
+ ],
+ "youtube": {
+  "keyword": "sleep with your door closed",
+  "title": "Why Sleep With Your Door Closed? 900° Difference #shorts",
+  "description": "Why should you sleep with your door closed every single night? Decades ago, natural materials gave families seventeen minutes to escape a burning house. Today, synthetic materials burn faster, cutting your house fire survival time down to under three minutes. Research from fire safety scientists proves that a shut bedroom door blocks deadly smoke, keeps bedroom temperatures much lower while hallways hit one thousand degrees, and buys you precious time to escape.\n\nSources: UL Firefighter Safety Research Institute, NFPA.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #firesafety #survival #science",
+  "hashtags": [
+   "firesafety",
+   "survival",
+   "science"
+  ],
+  "tags": [
+   "sleep with your door closed",
+   "house fire survival",
+   "close before you doze",
+   "why sleep with door shut",
+   "fire safety tips",
+   "how to survive a house fire",
+   "closed door fire test",
+   "ul fire safety research",
+   "survival science",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "home safety",
+   "science facts"
+  ]
+ },
+ "factcheck": "Removed specific mention of cyanide gas and adjusted wording on door insulation for scientific accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
