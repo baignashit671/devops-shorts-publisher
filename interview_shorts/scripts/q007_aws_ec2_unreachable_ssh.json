@@ -1,0 +1,163 @@
+{
+  "slug": "q007_aws_ec2_unreachable_ssh",
+  "tag": "AWS · INTERVIEW Q7",
+  "title": "AWS EC2 Unreachable",
+  "title_highlight": "SSH Blocked?",
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Why is your AWS EC2 instance completely unreachable over SSH even though your security group allows port twenty-two?",
+      "label": "Interview question",
+      "text": "AWS EC2 instance unreachable over SSH with port 22 open?",
+      "highlight": [
+        "unreachable",
+        "SSH"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "AWS Network Debugging",
+        "meta": "vpc: prod-us-east-1",
+        "chart_label": "PORT 22",
+        "trend": "down"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Interviewers test if you check the full path. We must evaluate security groups, network ACLs, route tables, and instance state.",
+      "label": "The 4 Layers",
+      "label_icon": "shield",
+      "items": [
+        {
+          "icon": "shield",
+          "tone": "warn",
+          "title": "Security Groups",
+          "sub": "Stateful firewall",
+          "cue": "evaluate"
+        },
+        {
+          "icon": "lock",
+          "tone": "bad",
+          "title": "NACLs",
+          "sub": "Stateless subnets",
+          "cue": "security"
+        },
+        {
+          "icon": "branch",
+          "tone": "neutral",
+          "title": "Route Tables",
+          "sub": "Gateway routes",
+          "cue": "networks"
+        },
+        {
+          "icon": "cloud",
+          "tone": "info",
+          "title": "Instance State",
+          "sub": "Running or stopped",
+          "cue": "instance"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Run aws ec2 describe instance status, then check network reachability using reachability analyzer to trace the packet drop.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ aws ec2 describe-instance-status --instance-ids i-0abcd1234efgh",
+        "  InstanceStatus: impaired",
+        "! StatusCheckFailed: [System Check]",
+        "$ aws ec2 create-network-insights-analysis --source i-0abcd --destination i-9999",
+        "+ Finding: NACL denies inbound port 22 traffic"
+      ],
+      "note": "NACLs are stateless and block return traffic.",
+      "note_highlight": [
+        "stateless"
+      ],
+      "cues": [
+        "describe",
+        "analyzer"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Security groups are stateful, but NACLs are stateless. If you open inbound port twenty-two, you must also allow ephemeral ports outbound in the NACL.",
+      "label": "Strong answer",
+      "title": "Stateful vs Stateless Rules",
+      "highlight": [
+        "stateless"
+      ],
+      "points": [
+        "Security groups auto-allow return traffic",
+        "NACLs require explicit outbound ephemeral ports",
+        "Verify internet gateway route table associations"
+      ],
+      "cues": [
+        "stateless",
+        "ephemeral",
+        "gateway"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "How would you debug a total subnet outage during a region failover? Comment your answer below, and follow for a new DevOps interview question every day.",
+      "title": "Subnet outage during failover?",
+      "highlight": [
+        "failover"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q8 · On-call incident: website down",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "aws ec2 unreachable over ssh",
+    "secondary": [
+      "aws troubleshooting ec2 ssh",
+      "security group vs nacl",
+      "aws network reachability analyzer",
+      "fix ec2 connection timed out"
+    ],
+    "title": "How To Fix AWS EC2 Unreachable Over SSH #shorts",
+    "description": "Why is your AWS EC2 instance unreachable over SSH even during a valid deployment? Many candidates confuse security groups with NACLs when debugging aws ec2 unreachable over ssh issues. You need to inspect security groups, evaluate stateless NACL rules for ephemeral return ports, and check route table associations. Subscribe for a new DevOps interview question every day.\n\n#shorts #aws #devops #devopsinterview",
+    "hashtags": [
+      "aws",
+      "devops"
+    ],
+    "tags": [
+      "aws ec2 unreachable over ssh",
+      "aws troubleshooting ec2 ssh",
+      "security group vs nacl",
+      "aws network reachability analyzer",
+      "fix ec2 connection timed out",
+      "aws networking interview questions",
+      "devops interview questions",
+      "aws ec2 ssh troubleshooting",
+      "nacl ephemeral ports",
+      "aws cloud engineer interview",
+      "vpc routing tables",
+      "aws security groups",
+      "senior devops interview",
+      "cloud architecture",
+      "devops interview questions and answers"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}

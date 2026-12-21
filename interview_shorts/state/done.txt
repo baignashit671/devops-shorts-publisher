@@ -3,3 +3,4 @@ Kubernetes pod running but app returns 503 — the readiness probe path
 Kubernetes affinity spread — topologySpreadConstraints for high availability
 Jenkins or GitHub Actions pipeline takes 40 minutes — how to speed it up
 CMD vs ENTRYPOINT in 45 seconds
+AWS EC2 unreachable over SSH — security groups, NACLs and route tables
