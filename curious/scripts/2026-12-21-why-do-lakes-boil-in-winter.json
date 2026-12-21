@@ -1,0 +1,133 @@
+{
+ "topic": "Why do some lakes seem to boil in the winter?",
+ "category": "nature",
+ "slug": "2026-12-21-why-do-lakes-boil-in-winter",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "❄️",
+   "text": "WHY DO LAKES BOIL IN WINTER?",
+   "line": "Why does a frozen lake look like it is boiling in the middle of winter?",
+   "key": "boiling"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "32",
+   "unit": "°F",
+   "label": "FREEZING POINT",
+   "line": "The air is 32 degrees or colder, but the water underneath remains liquid.",
+   "cue": "thirty",
+   "key": "underneath"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌊",
+   "inner": "💨",
+   "label": "METHANE GAS RELEASE",
+   "line": "Decaying organic matter on the lake floor releases trapped methane gas bubbles.",
+   "key": "bubbles"
+  },
+  {
+   "type": "meter",
+   "emoji": "🔥",
+   "label": "FLAMMABILITY LEVEL",
+   "value": 0.8,
+   "line": "That gas is methane, which is highly flammable if released in sufficient concentrations.",
+   "key": "methane"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🧊",
+    "label": "SURFACE ICE",
+    "value": 32
+   },
+   "b": {
+    "emoji": "🔥",
+    "label": "GAS TEMPERATURE",
+    "value": 39
+   },
+   "unit": "°F",
+   "line": "The gas rises through the water column, preventing ice from forming in that specific spot.",
+   "key": "preventing"
+  },
+  {
+   "type": "myth",
+   "myth": "IT IS ACTUALLY BOILING WATER",
+   "fact": "IT IS RISING METHANE GAS",
+   "line": "It looks like a boiling pot, but it is really just gas preventing ice formation.",
+   "key": "preventing"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🍂",
+     "text": "PLANTS DECAY"
+    },
+    {
+     "emoji": "🫧",
+     "text": "GAS RISES"
+    },
+    {
+     "emoji": "💥",
+     "text": "ICE PREVENTED"
+    }
+   ],
+   "cues": [
+    "decay",
+    "rises",
+    "shatters"
+   ],
+   "line": "Plants decay, gas rises, and the constant flow prevents ice from sealing the surface.",
+   "key": "constant"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚠️",
+   "text": "THOSE BUBBLES ARE DANGEROUS",
+   "line": "These methane pockets can be dangerous; avoid igniting them as they can cause flash burns.",
+   "key": "dangerous"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "WOULD YOU LIGHT A BUBBLE?",
+   "line": "Would you ever try to light one of these frozen bubbles on fire in the woods?",
+   "key": "fire"
+  }
+ ],
+ "sources": [
+  "National Snow and Ice Data Center",
+  "USGS Gas Hydrates Project"
+ ],
+ "youtube": {
+  "keyword": "why do lakes bubble in winter",
+  "title": "Why Do Lakes Look Like They Are Boiling In Winter? #shorts",
+  "description": "Why do lakes look like they are boiling in winter? It is a common phenomenon in cold regions involving trapped methane gas. We investigate why these bubbles form under ice and why they prevent ice from freezing over. Discover the science behind these beautiful but potentially dangerous ice formations. Sources: NSIDC, USGS. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #science #nature #winter",
+  "hashtags": [
+   "science",
+   "nature",
+   "winter"
+  ],
+  "tags": [
+   "why do lakes bubble in winter",
+   "frozen methane bubbles",
+   "how ice forms on lakes",
+   "science facts",
+   "nature mysteries",
+   "winter phenomenon",
+   "boiling lake mystery",
+   "methane in ice",
+   "curious universe",
+   "science shorts",
+   "geology facts",
+   "dangerous nature",
+   "what if"
+  ]
+ },
+ "factcheck": "Corrected gas temperature, clarified that gas prevents ice formation rather than shattering it, and added safety warning about flash burns.",
+ "brand": "CURIOUS UNIVERSE"
+}
