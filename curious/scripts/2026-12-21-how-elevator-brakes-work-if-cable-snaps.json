@@ -1,0 +1,119 @@
+{
+ "topic": "How does an elevator brake work if the cable snaps?",
+ "category": "engineering",
+ "slug": "2026-12-21-how-elevator-brakes-work-if-cable-snaps",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🛗",
+   "text": "WHAT IF AN ELEVATOR CABLE SNAPS?",
+   "line": "WHAT IF AN ELEVATOR CABLE SNAPS?",
+   "key": "ELEVATOR"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "1853",
+   "unit": "AD",
+   "label": "Elisha Otis Safety Brake",
+   "cue": "eighteen",
+   "line": "Well, back in eighteen fifty three, Elisha Otis showed off a radical invention that completely changed skyscrapers.",
+   "key": "skyscrapers"
+  },
+  {
+   "type": "steps",
+   "emoji": "⚙️",
+   "items": [
+    {
+     "emoji": "⛓️",
+     "text": "Cables Fail"
+    },
+    {
+     "emoji": "🛡️",
+     "text": "Spring Releases"
+    },
+    {
+     "emoji": "🛑",
+     "text": "Wedges Clamp"
+    }
+   ],
+   "cues": [
+    "fail",
+    "releases",
+    "wedges"
+   ],
+   "line": "If the main cables ever fail, safety springs release and force heavy mechanical wedges directly into the guide rails.",
+   "key": "mechanical"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "Car Stop",
+    "value": 140
+   },
+   "b": {
+    "emoji": "🛗",
+    "label": "Elevator Stop",
+    "value": 6
+   },
+   "unit": "FT",
+   "line": "Instead of free falling, heavy friction wedges clamp the steel rails and stop the car in just a few feet.",
+   "key": "friction"
+  },
+  {
+   "type": "myth",
+   "myth": "One snapped cable causes a fall",
+   "fact": "Each cable can hold the entire car",
+   "line": "Most people think a single frayed cable sends you plummeting, but modern elevators use up to eight independent steel ropes.",
+   "key": "independent"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🧲",
+   "text": "Electromagnets hold the brakes open daily",
+   "line": "Electromagnets hold the brakes open daily",
+   "key": "Electromagnets"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Would you ride a glass elevator?",
+   "line": "Would you ride a glass elevator?",
+   "key": "elevator"
+  }
+ ],
+ "sources": [
+  "Otis Elevator Company History",
+  "ASME A17.1 Safety Code for Elevators",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "how elevator brakes work",
+  "title": "What Happens If An Elevator Cable Snaps? #shorts",
+  "description": "What happens if an elevator cable snaps? Discover the surprising engineering behind the safety brake invented by Elisha Otis that prevents elevators from free falling. Learn how heavy steel wedges and multiple independent cables keep you safe in skyscrapers. Sources: Otis, ASME. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #science #skyscraper",
+  "hashtags": [
+   "engineering",
+   "science",
+   "skyscraper"
+  ],
+  "tags": [
+   "how elevator brakes work",
+   "elevator cable snap safety",
+   "elisha otis safety brake",
+   "how elevators work",
+   "engineering marvels",
+   "skyscraper engineering",
+   "elevator safety mechanism",
+   "what if elevator falls",
+   "elevator brakes",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected meaningless 90 MPH comparison to stopping distance in feet, clarified modern friction wedges clamp rails rather than teeth biting beams, and fixed the myth/fact statement.",
+ "brand": "CURIOUS UNIVERSE"
+}
