@@ -44,5 +44,6 @@
    "duration": 91.899
   }
  ],
- "total": 550.85
+ "total": 550.85,
+ "dry_run": true
 }
