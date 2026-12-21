@@ -50,3 +50,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-21 | Why do some lakes seem to boil in the winter? | gh-template | Why Do Lakes Look Like They Are Boiling In Winter? #shorts | https://www.youtube.com/watch?v=uP1dYfOGc04
 - 2026-12-21 | Driving a car to the Moon, Sun, nearest star / space is 62 miles up | deep-dive | What If You Drove a Car to the Moon? #shorts | https://www.youtube.com/watch?v=dKmeGFu7ptw
 - 2026-12-22 | Why should you always sleep with your bedroom door closed? | gh-template | Why Sleep With Your Door Closed? 900° Difference #shorts | https://www.youtube.com/watch?v=iyKk6SUUJoY
+- 2026-12-22 | What happens if you breathe Moon dust? | gh-template | What Happens If You Breathe Moon Dust? It's Glass #shorts | https://www.youtube.com/watch?v=eMCXM5cmGXc
