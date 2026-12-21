@@ -171,3 +171,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-20 | standing on Saturn's moon Titan / -290F, methane rain, no oxygen, no pressure suit needed, fly with wings in thick air + 1/7 gravity | deep-dive | What If You Stood on Titan? You Could Fly #shorts | https://www.youtube.com/watch?v=3PCM0cI7oM0
 - 2026-12-20 | Chernobyl Elephant's Foot radiation | deep-dive | What If You Stood by Chernobyl's Elephant's Foot? #shorts | https://www.youtube.com/watch?v=9Dm3wGzTKFQ
 - 2026-12-21 | What happens if you step on a stonefish? | gh-template | What If You Stepped on a Stonefish? Use Hot Water #shorts | https://www.youtube.com/watch?v=RYcHSEbtA7o
+- 2026-12-21 | Everest death zone / 1/3 oxygen per breath, black out in minutes without bottled O2, HACE/HAPE, 2007 record-low blood oxygen at 27,559 ft like dying patients | deep-dive | What Happens If You Enter Everest's Death Zone? #shorts | https://www.youtube.com/watch?v=H9uNP05x2Xw
