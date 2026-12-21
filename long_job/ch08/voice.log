@@ -1,0 +1,23 @@
+ 0   0.00-  3.68  Number one is a dry lake bed in Death Valley, California.
+ 1   3.98-  7.47  It's called Racetrack Playa, and it's almost perfectly flat.
+ 2   7.77- 12.36  Scattered across it are rocks, some weighing as much as seven hundred pounds,
+ 3  12.48- 17.63  and behind each one is a long trail, as if it was dragged across the ground.
+ 4  17.93- 20.05  Some trails stretch for hundreds of feet.
+ 5  20.65- 22.55  But no one ever saw them move.
+ 6  22.85- 25.61  No people, no animals, no tire tracks.
+ 7  25.91- 29.44  Researchers have tried to solve this since the nineteen forties.
+ 8  29.74- 32.80  Was it hurricane winds? Magnetism? A prank?
+ 9  33.10- 40.16  In twenty eleven, a team put GPS trackers on rocks, set up cameras and a weather station, and waited.
+10  40.46- 43.89  In December twenty thirteen, they finally saw it happen.
+11  44.19- 48.66  After rain, a shallow pond, just a few inches deep, covered the playa.
+12  48.96- 52.00  At night, it froze into ice thinner than a quarter inch.
+13  52.30- 56.12  In the morning sun, the ice cracked into huge floating panels,
+14  56.61- 61.61  and a light breeze, about ten miles per hour, pushed those panels into the rocks.
+15  61.91- 66.24  The rocks slid at a few inches per second, carving their trails in the mud.
+16  66.54- 68.97  Some kept moving for up to sixteen minutes.
+17  69.27- 73.66  So the rocks weren't moving by magic. They were being bulldozed by ice.
+18  73.96- 78.03  A seventy-year mystery, solved by waiting for the right winter morning.
+19  78.33- 81.12  From a bleeding glacier to rocks that move on their own,
+20  81.58- 85.78  every one of these places looked fake, until science found the answer.
+21  86.08- 90.80  If you want to see what happens if you fall into a black hole, watch this one next.
+data/narration.wav (91.90 s, am_michael x1.0) + data/lines.json. Next: words.py

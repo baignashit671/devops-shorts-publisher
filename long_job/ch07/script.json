@@ -1,0 +1,83 @@
+{
+ "title": "Number 2: The Boiling River",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "National Geographic, 'The Boiling River' interview with Andres Ruzo (2016): about 6.24 km hot stretch, over 200 F, small animals fall in, non-volcanic geothermal",
+  "Wikipedia, Shanay-timpishka: lower 6.3 km thermal, not near any known active volcano, rainwater heated along deep faults and rising through hot springs"
+ ],
+ "lines": [
+  {
+   "text": "Number two is a river in the Amazon rainforest that steams like a kettle.",
+   "caps": "*Number two is | a *river in | the Amazon *rainforest | that *steams like | a *kettle."
+  },
+  {
+   "text": "Locals call it Shanay-timpishka.",
+   "caps": "Locals call it *Shanay-timpishka."
+  },
+  {
+   "text": "Most people just call it the Boiling River.",
+   "caps": "Most *people just | *call it the | *Boiling River."
+  },
+  {
+   "text": "Geophysicist Andr\u00e9s Ruzo first heard about it as a story from his grandfather.",
+   "caps": "*Geophysicist Andr\u00e9s Ruzo | *first heard about | *it as a | story from his *grandfather."
+  },
+  {
+   "text": "In twenty eleven, he went looking for it, and it was real.",
+   "caps": "In *twenty eleven, | he went *looking | *for it, | and it was *real."
+  },
+  {
+   "text": "The hot stretch of river runs for nearly four miles,",
+   "caps": "The hot *stretch | of *river runs | for *nearly four miles,"
+  },
+  {
+   "text": "and in places, the water tops two hundred degrees Fahrenheit.",
+   "caps": "and in *places, | the *water tops | two hundred degrees *Fahrenheit."
+  },
+  {
+   "text": "That's hot enough to cook an egg,",
+   "caps": "That's hot *enough | to *cook an egg,"
+  },
+  {
+   "text": "and small animals that fall in don't make it out.",
+   "caps": "and small *animals | *that fall in | *don't make it out."
+  },
+  {
+   "text": "Now here's the mystery: there are no known active volcanoes anywhere near it.",
+   "caps": "Now *here's the | *mystery: there are | no known *active | *volcanoes anywhere near it."
+  },
+  {
+   "text": "So what's heating it?",
+   "caps": "So what's *heating it?"
+  },
+  {
+   "text": "Rainwater sinks deep underground through cracks in the rock, called faults.",
+   "caps": "*Rainwater sinks deep | *underground through cracks | in the *rock, | *called faults."
+  },
+  {
+   "text": "Down there, the Earth's own heat warms it up,",
+   "caps": "Down *there, | the *Earth's own | heat *warms it up,"
+  },
+  {
+   "text": "and then it rushes back up through hot springs, straight into the river.",
+   "caps": "and *then it | *rushes back up | *through hot springs, | *straight into the river."
+  },
+  {
+   "text": "No volcano needed. Just a crack deep enough to reach the heat.",
+   "caps": "No *volcano needed. | Just a *crack | deep *enough to | *reach the heat."
+  },
+  {
+   "text": "But number one is the strangest of all,",
+   "caps": "But *number one | is the *strangest | of *all,"
+  },
+  {
+   "text": "because nothing about it looks hot, or toxic, or even colorful.",
+   "caps": "*because nothing about | it *looks hot, | or *toxic, | or even *colorful."
+  }
+ ]
+}

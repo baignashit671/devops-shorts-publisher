@@ -1,0 +1,79 @@
+{
+ "title": "Number 4: The Accidental Geyser",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Wikipedia, Fly Geyser (1964 geothermal company well, not hot enough, seal failed; water can exceed 200 F; cones about 6 ft; colors from thermophiles)"
+ ],
+ "lines": [
+  {
+   "text": "Number four looks like it landed from another planet.",
+   "caps": "*Number four looks | like it *landed | from *another planet."
+  },
+  {
+   "text": "Fly Geyser sits in the Nevada desert,",
+   "caps": "Fly *Geyser sits | in the *Nevada desert,"
+  },
+  {
+   "text": "spraying hot water from bright, rainbow-colored mounds.",
+   "caps": "*spraying hot water | from *bright, | *rainbow-colored mounds."
+  },
+  {
+   "text": "The water can top two hundred degrees Fahrenheit.",
+   "caps": "The *water can | top two *hundred | degrees *Fahrenheit.",
+   "gap": 0.6
+  },
+  {
+   "text": "But here's the twist: this geyser isn't natural.",
+   "caps": "But *here's the | twist: this *geyser | isn't *natural."
+  },
+  {
+   "text": "In nineteen sixty-four, an energy company drilled a well here, looking for hot water to make power.",
+   "caps": "In nineteen *sixty-four, | an energy *company | *drilled a well | here, *looking for | hot *water to | make *power."
+  },
+  {
+   "text": "The water wasn't hot enough, so they moved on.",
+   "caps": "The *water wasn't | hot *enough, | so they *moved on."
+  },
+  {
+   "text": "But the well was never sealed properly, and the water just kept coming.",
+   "caps": "But the *well | was never *sealed | *properly, and the | water just kept *coming."
+  },
+  {
+   "text": "For about sixty years, minerals in that water have been piling up,",
+   "caps": "For *about sixty | years, *minerals in | that *water have | been *piling up,"
+  },
+  {
+   "text": "building strange cones about six feet tall.",
+   "caps": "*building strange cones | *about six feet tall."
+  },
+  {
+   "text": "And the colors? Heat-loving microbes again, painting the rock red and green.",
+   "caps": "And the *colors? | *Heat-loving microbes again, | *painting the rock | red and *green."
+  },
+  {
+   "text": "So one of the most unreal sights in America is basically a mistake.",
+   "caps": "So *one of | the most *unreal | sights in *America | is *basically a mistake."
+  },
+  {
+   "text": "If you like finding out how strange things really work,",
+   "caps": "If you *like | *finding out how | *strange things really work,"
+  },
+  {
+   "text": "subscribe to How Things Run for science explained in 3D.",
+   "caps": "*subscribe to How | *Things Run for | science *explained in 3D."
+  },
+  {
+   "text": "Because our next stop is so hostile,",
+   "caps": "*Because our next | stop is so *hostile,"
+  },
+  {
+   "text": "scientists say nothing lives there at all.",
+   "caps": "*scientists say nothing | *lives there at all."
+  }
+ ]
+}

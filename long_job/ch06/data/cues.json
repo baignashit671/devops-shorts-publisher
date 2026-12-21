@@ -1,0 +1,57 @@
+{
+ "duration": 63.586,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "impact"
+  },
+  {
+   "t": 13.341,
+   "type": "bubbles",
+   "dur": 2.6
+  },
+  {
+   "t": 24.083,
+   "type": "impact"
+  },
+  {
+   "t": 29.451,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 34.642,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 39.944,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 40.944,
+   "type": "boom"
+  },
+  {
+   "t": 43.143,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 47.131,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 51.97,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 60.321,
+   "type": "riser",
+   "dur": 1.2
+  }
+ ]
+}

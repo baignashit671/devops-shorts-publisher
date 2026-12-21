@@ -1,0 +1,79 @@
+{
+ "title": "Number 6: Lakes That Change Color",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "NASA Earth Observatory, 'Volcanic Mood Rings' (Kelimutu: colors change unpredictably, fumaroles, oxygen: blue/green when low, red or cola black when high; souls of the departed)",
+  "Wikipedia, Kelimutu (changed color six times in 2016; iron, manganese, redox; souls of young, old and wicked)"
+ ],
+ "lines": [
+  {
+   "text": "Number six sits on top of a volcano in Indonesia.",
+   "caps": "*Number six sits | on *top of | a volcano in *Indonesia."
+  },
+  {
+   "text": "Kelimutu has three crater lakes, right next to each other.",
+   "caps": "*Kelimutu has three | *crater lakes, | *right next to | each *other."
+  },
+  {
+   "text": "One can be turquoise, the next one blue, and the third one blood red.",
+   "caps": "*One can be | *turquoise, the next | one *blue, | and the *third | one *blood red."
+  },
+  {
+   "text": "And they don't stay that way.",
+   "caps": "And *they don't | *stay that way."
+  },
+  {
+   "text": "In twenty sixteen alone, they changed color six times, each lake on its own schedule.",
+   "caps": "In twenty *sixteen | alone, they *changed | *color six times, | *each lake on | its own *schedule."
+  },
+  {
+   "text": "Locals believe these lakes are where the souls of the dead go to rest.",
+   "caps": "Locals *believe these | *lakes are where | the *souls of | the *dead go | to *rest."
+  },
+  {
+   "text": "One lake for the young, one for the old, and one for the wicked.",
+   "caps": "One *lake for | the *young, | *one for the | *old, and one | for the *wicked."
+  },
+  {
+   "text": "Scientists have a different answer, hiding under the water.",
+   "caps": "*Scientists have a | *different answer, | *hiding under the water."
+  },
+  {
+   "text": "Volcanic vents at the bottom pump out gases like sulfur dioxide.",
+   "caps": "*Volcanic vents at | the *bottom pump | out *gases like | sulfur *dioxide."
+  },
+  {
+   "text": "That stirs up heavy, mineral-rich water from deep down,",
+   "caps": "That *stirs up | heavy, *mineral-rich water | *from deep down,"
+  },
+  {
+   "text": "and changes how much oxygen is in each lake.",
+   "caps": "and *changes how | much *oxygen is | in *each lake."
+  },
+  {
+   "text": "With little oxygen, the water looks blue or green.",
+   "caps": "With *little oxygen, | the *water looks | blue or *green."
+  },
+  {
+   "text": "With lots of oxygen, iron turns the water red, or even cola black.",
+   "caps": "*With lots of | *oxygen, iron turns | the *water red, | or even cola *black."
+  },
+  {
+   "text": "So each lake is basically a giant mood ring for the volcano below.",
+   "caps": "So *each lake | is *basically a | *giant mood ring | for the *volcano below."
+  },
+  {
+   "text": "Color, it turns out, can also be alive.",
+   "caps": "*Color, it turns | out, can *also | be *alive."
+  },
+  {
+   "text": "And our next stop is the proof, right here in America.",
+   "caps": "And our *next | *stop is the | *proof, right here | in *America."
+  }
+ ]
+}

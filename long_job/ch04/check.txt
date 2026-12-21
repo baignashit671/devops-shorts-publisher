@@ -1,0 +1,71 @@
+duration 62.77 s
+S01     0.00 →   4.10  (4.10 s)  HOOK: the giant eye from straight above
+S02     4.10 →   8.51  (4.41 s)  over Max on the boardwalk, steam rising
+S03     8.51 →  13.94  (5.43 s)  wide aerial track: size
+S04    13.94 →  16.44  (2.49 s)  plunge toward the deep blue center
+S05    16.44 →  22.58  (6.15 s)  crane up to the rainbow, rings labelled
+S06    22.58 →  28.32  (5.74 s)  low push over the orange mat: it is alive
+S07    28.32 →  32.45  (4.13 s)  lab: microbe groups sorted along a hot→cool bar
+S08    32.45 →  37.68  (5.23 s)  steam over the hot blue center
+S09    37.68 →  40.32  (2.65 s)  top-down push into clear blue water
+S10    40.32 →  47.16  (6.84 s)  fly outward across the rings as they change
+S11    47.16 →  50.89  (3.73 s)  lab: layered microbial mat, orbit
+S12    50.89 →  56.87  (5.98 s)  Max on the boardwalk, facing us
+S13    56.87 →  62.77  (5.91 s)  bridge: pull up and away
+captions:
+   -0.05–1.04   *Number five looks
+    1.04–1.89   like a *giant
+    1.89–2.84   eye *staring up
+    2.84–4.13   from the *ground.
+    4.13–4.98   This is *Grand
+    4.98–6.42   *Prismatic Spring,
+    6.42–8.54   in *Yellowstone National Park.
+    8.54–10.01  It's *Yellowstone's largest
+   10.01–10.79  hot *spring,
+   10.79–11.72  up to *three
+   11.72–13.97  *hundred thirty feet across,
+   13.97–14.71  and *more than
+   14.71–15.65  one *hundred twenty
+   15.65–16.47  *feet deep.
+   16.47–17.26  From *above,
+   17.26–18.34  it's a *rainbow.
+   18.34–18.90  *Deep blue in
+   18.90–19.76  the *middle,
+   19.76–20.48  then *rings of
+   20.48–21.44  *yellow, orange,
+   21.44–22.61  and *brown.
+   22.61–23.68  And that *rainbow
+   23.68–24.57  is *alive.
+   24.57–25.55  The *colors come
+   25.55–26.95  from *heat-loving microbes
+   26.95–28.35  called *thermophiles.
+   28.35–29.25  *Each kind can
+   29.25–30.25  only *survive in
+   30.25–31.25  a *certain range
+   31.25–32.48  of *temperatures.
+   32.48–33.22  In the *hottest
+   33.22–33.89  *water at the
+   33.89–35.22  *center, only a
+   35.22–37.71  few *colorless microbes survive,
+   37.71–38.39  so *you see
+   38.39–39.20  the *deep blue
+   39.20–40.35  of *clear water.
+   40.35–41.10  As the *water
+   41.10–41.98  *spreads out and
+   41.98–43.85  cools, yellow *microbes
+   43.85–44.73  *take over,
+   44.73–45.57  then *orange,
+   45.57–47.19  then *brown and green.
+   47.19–47.83  *Those thick,
+   47.83–49.17  *colorful layers are
+   49.17–50.92  called *microbial mats.
+   50.92–51.71  So *you're not
+   51.71–52.69  *looking at paint.
+   52.69–53.67  You're *looking at
+   53.67–54.73  *billions of living
+   54.73–56.90  things, sorted by *temperature.
+   56.90–58.60  *Nature built this one.
+   58.60–59.46  But *number four
+   59.46–60.14  was *made by
+   60.14–62.77  *accident, by people.
+CHECK OK

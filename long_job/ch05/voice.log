@@ -1,0 +1,17 @@
+ 0   0.00-  2.94  Number four looks like it landed from another planet.
+ 1   3.24-  5.43  Fly Geyser sits in the Nevada desert,
+ 2   5.99-  9.56  spraying hot water from bright, rainbow-colored mounds.
+ 3   9.86- 12.43  The water can top two hundred degrees Fahrenheit.
+ 4  13.03- 16.06  But here's the twist: this geyser isn't natural.
+ 5  16.36- 22.97  In nineteen sixty-four, an energy company drilled a well here, looking for hot water to make power.
+ 6  23.27- 25.72  The water wasn't hot enough, so they moved on.
+ 7  26.02- 30.01  But the well was never sealed properly, and the water just kept coming.
+ 8  30.31- 34.12  For about sixty years, minerals in that water have been piling up,
+ 9  34.65- 37.59  building strange cones about six feet tall.
+10  37.89- 42.64  And the colors? Heat-loving microbes again, painting the rock red and green.
+11  42.94- 47.39  So one of the most unreal sights in America is basically a mistake.
+12  47.69- 50.64  If you like finding out how strange things really work,
+13  51.24- 54.98  subscribe to How Things Run for science explained in 3D.
+14  55.28- 57.20  Because our next stop is so hostile,
+15  57.68- 60.11  scientists say nothing lives there at all.
+data/narration.wav (61.21 s, am_michael x1.0) + data/lines.json. Next: words.py

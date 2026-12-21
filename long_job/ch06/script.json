@@ -1,0 +1,83 @@
+{
+ "title": "Number 3: The Place With No Life",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Wikipedia, Dallol (hydrothermal system): Danakil Depression ~125 m below sea level; pH below 0; brines hotter than 108 C / 226 F, ~10x saltier than seawater; colors from inorganic oxidation of iron; Belilla et al. 2019, Nature Ecology & Evolution: no life in the multi-extreme ponds"
+ ],
+ "lines": [
+  {
+   "text": "Number three is in Ethiopia, and it looks like an alien world.",
+   "caps": "*Number three is | in *Ethiopia, | and it *looks | like an *alien world."
+  },
+  {
+   "text": "Dallol sits in the Danakil Depression, about four hundred feet below sea level.",
+   "caps": "*Dallol sits in | the Danakil *Depression, | about four *hundred | feet *below sea level."
+  },
+  {
+   "text": "It's one of the hottest, driest places on the planet.",
+   "caps": "*It's one of | the *hottest, | *driest places on | the *planet."
+  },
+  {
+   "text": "Here, hot springs bubble up through a crust of salt,",
+   "caps": "Here, hot *springs | bubble up *through | a *crust of salt,"
+  },
+  {
+   "text": "painting the ground neon yellow, lime green, orange, and rusty brown.",
+   "caps": "*painting the ground | neon *yellow, | lime *green, | *orange, and rusty brown."
+  },
+  {
+   "text": "It looks like it must be full of life.",
+   "caps": "It *looks like | it *must be | *full of life.",
+   "gap": 0.6
+  },
+  {
+   "text": "It isn't.",
+   "caps": "It *isn't."
+  },
+  {
+   "text": "The water can be hotter than two hundred twenty-six degrees Fahrenheit,",
+   "caps": "The *water can | be *hotter than | two hundred *twenty-six | degrees *Fahrenheit,"
+  },
+  {
+   "text": "about ten times saltier than seawater, and more acidic than battery acid.",
+   "caps": "*about ten times | saltier than *seawater, | and more *acidic | than *battery acid."
+  },
+  {
+   "text": "In twenty nineteen, scientists searched the hottest, most acidic pools for life.",
+   "caps": "In twenty *nineteen, | *scientists searched the | *hottest, most acidic | *pools for life."
+  },
+  {
+   "text": "Their conclusion: there's no life in them at all.",
+   "caps": "Their *conclusion: | *there's no life | in *them at all."
+  },
+  {
+   "text": "So where do the colors come from?",
+   "caps": "So *where do | the *colors come from?"
+  },
+  {
+   "text": "Not from microbes this time,",
+   "caps": "Not from *microbes | *this time,"
+  },
+  {
+   "text": "but from iron and other minerals reacting with the air, a bit like rust.",
+   "caps": "but *from iron | and other *minerals | *reacting with the | *air, a bit | *like rust."
+  },
+  {
+   "text": "It's one of the very few places on Earth where water isn't enough for life.",
+   "caps": "*It's one of | the *very few | *places on Earth | *where water isn't | *enough for life."
+  },
+  {
+   "text": "But number two proves heat alone can make a place deadly,",
+   "caps": "But *number two | *proves heat alone | can *make a | place *deadly,"
+  },
+  {
+   "text": "even in the middle of a rainforest.",
+   "caps": "*even in the | middle of a *rainforest."
+  }
+ ]
+}

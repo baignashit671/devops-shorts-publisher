@@ -1,0 +1,18 @@
+ 0   0.00-  4.16  Number three is in Ethiopia, and it looks like an alien world.
+ 1   4.46-  9.72  Dallol sits in the Danakil Depression, about four hundred feet below sea level.
+ 2  10.02- 12.92  It's one of the hottest, driest places on the planet.
+ 3  13.22- 15.84  Here, hot springs bubble up through a crust of salt,
+ 4  16.27- 21.16  painting the ground neon yellow, lime green, orange, and rusty brown.
+ 5  21.46- 23.51  It looks like it must be full of life.
+ 6  24.11- 24.93  It isn't.
+ 7  25.23- 28.89  The water can be hotter than two hundred twenty-six degrees Fahrenheit,
+ 8  29.53- 34.42  about ten times saltier than seawater, and more acidic than battery acid.
+ 9  34.72- 39.72  In twenty nineteen, scientists searched the hottest, most acidic pools for life.
+10  40.02- 42.92  Their conclusion: there's no life in them at all.
+11  43.22- 44.83  So where do the colors come from?
+12  45.13- 46.74  Not from microbes this time,
+13  47.21- 51.75  but from iron and other minerals reacting with the air, a bit like rust.
+14  52.05- 56.50  It's one of the very few places on Earth where water isn't enough for life.
+15  56.80- 59.90  But number two proves heat alone can make a place deadly,
+16  60.44- 62.49  even in the middle of a rainforest.
+data/narration.wav (63.59 s, am_michael x1.0) + data/lines.json. Next: words.py

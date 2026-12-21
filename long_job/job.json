@@ -1,0 +1,48 @@
+{
+ "fps": 24,
+ "res": 0.6,
+ "part_sec": 32,
+ "chapters": [
+  {
+   "dir": "ch01",
+   "title": "Number 8: Blood Falls",
+   "duration": 82.947
+  },
+  {
+   "dir": "ch02",
+   "title": "Number 7: The Pink Lake",
+   "duration": 63.505
+  },
+  {
+   "dir": "ch03",
+   "title": "Number 6: Lakes That Change Color",
+   "duration": 63.358
+  },
+  {
+   "dir": "ch04",
+   "title": "Number 5: Grand Prismatic Spring",
+   "duration": 62.772
+  },
+  {
+   "dir": "ch05",
+   "title": "Number 4: The Accidental Geyser",
+   "duration": 61.211
+  },
+  {
+   "dir": "ch06",
+   "title": "Number 3: The Place With No Life",
+   "duration": 63.586
+  },
+  {
+   "dir": "ch07",
+   "title": "Number 2: The Boiling River",
+   "duration": 61.57
+  },
+  {
+   "dir": "ch08",
+   "title": "Number 1: The Rocks That Move",
+   "duration": 91.899
+  }
+ ],
+ "total": 550.85
+}

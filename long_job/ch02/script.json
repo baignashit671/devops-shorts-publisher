@@ -1,0 +1,80 @@
+{
+ "title": "Number 7: The Pink Lake",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Wikipedia, Lake Hillier (600 m long; colour permanent in a container; salt comparable to the Dead Sea; safe to swim)",
+  "Sierra-Lopez et al. 2022, 'Microbiome and metagenomic analysis of Lake Hillier' (PMC9768965): 28% salt, sampled 2015, pigment-rich Dunaliella, Salinibacter and others"
+ ],
+ "lines": [
+  {
+   "text": "Number seven looks like someone spilled a giant milkshake.",
+   "caps": "*Number seven looks | like *someone spilled | a giant *milkshake."
+  },
+  {
+   "text": "This is Lake Hillier, on Middle Island, off the coast of Western Australia.",
+   "caps": "*This is Lake | *Hillier, on Middle | *Island, off the | coast of Western *Australia."
+  },
+  {
+   "text": "It's about two thousand feet long, and it's bright, bubblegum pink.",
+   "caps": "It's *about two | *thousand feet long, | and it's *bright, | *bubblegum pink."
+  },
+  {
+   "text": "Right next to it, the ocean is deep blue.",
+   "caps": "*Right next to | it, the *ocean | is *deep blue."
+  },
+  {
+   "text": "So, is it paint? Pollution? A trick of the light?",
+   "caps": "*So, is it | paint? *Pollution? | A *trick of | the *light?",
+   "gap": 0.6
+  },
+  {
+   "text": "None of those.",
+   "caps": "None of *those."
+  },
+  {
+   "text": "Scoop the water into a glass, and it stays pink.",
+   "caps": "*Scoop the water | into a *glass, | and it *stays pink."
+  },
+  {
+   "text": "The lake is incredibly salty, about eight times saltier than the ocean.",
+   "caps": "The *lake is | *incredibly salty, | *about eight times | *saltier than the ocean."
+  },
+  {
+   "text": "Almost nothing can live in water like that, except a few tough microbes.",
+   "caps": "Almost *nothing can | live in *water | *like that, | *except a few | tough *microbes."
+  },
+  {
+   "text": "In twenty fifteen, scientists sampled the lake and read the DNA of everything living in it.",
+   "caps": "In twenty *fifteen, | *scientists sampled the | *lake and read | *the DNA of | *everything living in it."
+  },
+  {
+   "text": "They found salt-loving algae and bacteria, packed with red and pink pigments,",
+   "caps": "They found *salt-loving | algae and *bacteria, | *packed with red | and pink *pigments,"
+  },
+  {
+   "text": "including an alga called Dunaliella salina, which uses its color like sunscreen.",
+   "caps": "*including an alga | called *Dunaliella salina, | *which uses its | color like *sunscreen."
+  },
+  {
+   "text": "Together, billions of them turn the whole lake pink.",
+   "caps": "*Together, billions of | *them turn the | *whole lake pink."
+  },
+  {
+   "text": "And yes, people can swim in it. It's about as salty as the Dead Sea.",
+   "caps": "*And yes, | *people can swim | *in it. | It's *about as | *salty as the | *Dead Sea."
+  },
+  {
+   "text": "But a lake that stays one color is nothing,",
+   "caps": "But a *lake | that *stays one | color is *nothing,"
+  },
+  {
+   "text": "next to lakes that change color on their own.",
+   "caps": "next to *lakes | that *change color | on *their own."
+  }
+ ]
+}

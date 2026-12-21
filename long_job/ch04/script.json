@@ -1,0 +1,83 @@
+{
+ "title": "Number 5: Grand Prismatic Spring",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "National Park Service, Grand Prismatic Spring (Yellowstone's largest hot spring, 200-330 ft across, more than 121 ft deep; thermophiles: colorless and yellow in the hottest water, orange, brown and green in cooler water; microbial mats)"
+ ],
+ "lines": [
+  {
+   "text": "Number five looks like a giant eye staring up from the ground.",
+   "caps": "*Number five looks | like a *giant | eye *staring up | from the *ground."
+  },
+  {
+   "text": "This is Grand Prismatic Spring, in Yellowstone National Park.",
+   "caps": "This is *Grand | *Prismatic Spring, | in *Yellowstone National Park."
+  },
+  {
+   "text": "It's Yellowstone's largest hot spring, up to three hundred thirty feet across,",
+   "caps": "It's *Yellowstone's largest | hot *spring, | up to *three | *hundred thirty feet across,"
+  },
+  {
+   "text": "and more than one hundred twenty feet deep.",
+   "caps": "and *more than | one *hundred twenty | *feet deep."
+  },
+  {
+   "text": "From above, it's a rainbow.",
+   "caps": "From *above, | it's a *rainbow."
+  },
+  {
+   "text": "Deep blue in the middle, then rings of yellow, orange, and brown.",
+   "caps": "*Deep blue in | the *middle, | then *rings of | *yellow, orange, | and *brown.",
+   "gap": 0.6
+  },
+  {
+   "text": "And that rainbow is alive.",
+   "caps": "And that *rainbow | is *alive."
+  },
+  {
+   "text": "The colors come from heat-loving microbes called thermophiles.",
+   "caps": "The *colors come | from *heat-loving microbes | called *thermophiles."
+  },
+  {
+   "text": "Each kind can only survive in a certain range of temperatures.",
+   "caps": "*Each kind can | only *survive in | a *certain range | of *temperatures."
+  },
+  {
+   "text": "In the hottest water at the center, only a few colorless microbes survive,",
+   "caps": "In the *hottest | *water at the | *center, only a | few *colorless microbes survive,"
+  },
+  {
+   "text": "so you see the deep blue of clear water.",
+   "caps": "so *you see | the *deep blue | of *clear water."
+  },
+  {
+   "text": "As the water spreads out and cools, yellow microbes take over,",
+   "caps": "As the *water | *spreads out and | cools, yellow *microbes | *take over,"
+  },
+  {
+   "text": "then orange, then brown and green.",
+   "caps": "then *orange, | then *brown and green."
+  },
+  {
+   "text": "Those thick, colorful layers are called microbial mats.",
+   "caps": "*Those thick, | *colorful layers are | called *microbial mats."
+  },
+  {
+   "text": "So you're not looking at paint. You're looking at billions of living things, sorted by temperature.",
+   "caps": "So *you're not | *looking at paint. | You're *looking at | *billions of living | things, sorted by *temperature."
+  },
+  {
+   "text": "Nature built this one.",
+   "caps": "*Nature built this one."
+  },
+  {
+   "text": "But number four was made by accident, by people.",
+   "caps": "But *number four | was *made by | *accident, by people."
+  }
+ ]
+}

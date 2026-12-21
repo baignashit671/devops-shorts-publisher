@@ -1,0 +1,72 @@
+{
+ "duration": 82.947,
+ "cues": [
+  {
+   "t": 0.05,
+   "type": "boom"
+  },
+  {
+   "t": 14.458,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 16.978,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 19.208,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 22.588,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 32.639,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 32.789,
+   "type": "impact"
+  },
+  {
+   "t": 43.446,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 54.635,
+   "type": "impact"
+  },
+  {
+   "t": 63.888,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 68.832,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 69.032,
+   "type": "heartbeat",
+   "dur": 3
+  },
+  {
+   "t": 76.614,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 79.464,
+   "type": "riser",
+   "dur": 1.2
+  }
+ ]
+}

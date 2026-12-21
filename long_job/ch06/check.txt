@@ -1,0 +1,75 @@
+duration 63.59 s
+S01     0.00 →   4.38  (4.38 s)  HOOK: neon pools steaming, low orbit
+S02     4.38 →   9.94  (5.56 s)  crane up: a vast salt depression
+S03     9.94 →  13.14  (3.20 s)  Max in the heat, shading his eyes
+S04    13.14 →  16.19  (3.05 s)  close: a hot spring bubbling through salt
+S05    16.19 →  21.38  (5.19 s)  lateral track across the neon colours
+S06    21.38 →  25.15  (3.77 s)  push into a green pool… it is not alive
+S07    25.15 →  29.45  (4.30 s)  steam over the hottest pool
+S08    29.45 →  34.64  (5.19 s)  lab: beaker of brine + salt, orbit
+S09    34.64 →  39.94  (5.30 s)  Max kneels at a pool, sampling (2019 study)
+S10    39.94 →  43.14  (3.20 s)  look down into the beaker: empty of life
+S11    43.14 →  47.13  (3.99 s)  orbit over the colours: so where from?
+S12    47.13 →  51.97  (4.84 s)  lab: iron meets oxygen and turns rust-coloured
+S13    51.97 →  56.72  (4.75 s)  behind Max looking out over Dallol, crane up
+S14    56.72 →  63.59  (6.87 s)  bridge: rise into the hot sky
+captions:
+   -0.05–1.02   *Number three is
+    1.02–2.26   in *Ethiopia,
+    2.26–3.01   and it *looks
+    3.01–4.41   like an *alien world.
+    4.41–5.32   *Dallol sits in
+    5.32–7.16   the Danakil *Depression,
+    7.16–8.33   about four *hundred
+    8.33–9.97   feet *below sea level.
+    9.97–10.49  *It's one of
+   10.49–11.17  the *hottest,
+   11.17–12.20  *driest places on
+   12.20–13.17  the *planet.
+   13.17–14.39  Here, hot *springs
+   14.39–15.10  bubble up *through
+   15.10–16.22  a *crust of salt,
+   16.22–17.32  *painting the ground
+   17.32–18.51  neon *yellow,
+   18.51–19.66  lime *green,
+   19.66–21.41  *orange, and rusty brown.
+   21.41–22.15  It *looks like
+   22.15–22.76  it *must be
+   22.76–24.06  *full of life.
+   24.06–25.18  It *isn't.
+   25.18–25.96  The *water can
+   25.96–26.79  be *hotter than
+   26.79–27.91  two hundred *twenty-six
+   27.91–29.48  degrees *Fahrenheit,
+   29.48–30.47  *about ten times
+   30.47–32.25  saltier than *seawater,
+   32.25–33.26  and more *acidic
+   33.26–34.67  than *battery acid.
+   34.67–35.95  In twenty *nineteen,
+   35.95–37.15  *scientists searched the
+   37.15–38.68  *hottest, most acidic
+   38.68–39.97  *pools for life.
+   39.97–41.21  Their *conclusion:
+   41.21–42.01  *there's no life
+   42.01–43.17  in *them at all.
+   43.17–43.78  So *where do
+   43.78–45.08  the *colors come from?
+   45.08–46.10  Not from *microbes
+   46.10–47.16  *this time,
+   47.16–47.94  but *from iron
+   47.94–48.92  and other *minerals
+   48.92–49.87  *reacting with the
+   49.87–51.06  *air, a bit
+   51.06–52.00  *like rust.
+   52.00–52.72  *It's one of
+   52.72–53.54  the *very few
+   53.54–54.49  *places on Earth
+   54.49–55.50  *where water isn't
+   55.50–56.75  *enough for life.
+   56.75–57.57  But *number two
+   57.57–58.52  *proves heat alone
+   58.52–59.18  can *make a
+   59.18–60.39  place *deadly,
+   60.39–61.13  *even in the
+   61.13–63.59  middle of a *rainforest.
+CHECK OK

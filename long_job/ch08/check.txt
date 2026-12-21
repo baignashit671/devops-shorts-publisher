@@ -1,0 +1,113 @@
+duration 91.90 s
+S01     0.00 →   3.90  (3.90 s)  HOOK: a lone rock and its long trail, low push
+S02     3.90 →   7.69  (3.80 s)  aerial: flat playa ringed by mountains
+S03     7.69 →  12.40  (4.71 s)  Max beside the biggest rock for scale
+S04    12.40 →  17.85  (5.45 s)  aerial track over rocks and their trails
+S05    17.85 →  20.57  (2.72 s)  down the length of a trail toward its rock
+S06    20.57 →  25.84  (5.26 s)  static: the rock just sits there, nothing moves
+S07    25.84 →  29.66  (3.82 s)  orbit: studied since the 1940s
+S08    29.66 →  33.02  (3.36 s)  theories pop up: wind, magnetism, prank
+S09    33.02 →  40.38  (7.36 s)  GPS boxes on rocks, weather station, camera: Max waits
+S10    40.38 →  44.11  (3.72 s)  the camera's view: recording, December 2013
+S11    44.11 →  48.88  (4.78 s)  rain: a shallow pond spreads over the playa
+S12    48.88 →  52.22  (3.34 s)  night: the pond freezes into a thin sheet
+S13    52.22 →  56.53  (4.31 s)  morning: ice cracks into floating panels
+S14    56.53 →  61.83  (5.30 s)  a light breeze pushes the panels into the rock
+S15    61.83 →  66.46  (4.63 s)  the rock slides, carving its trail, camera follows
+S16    66.46 →  69.19  (2.74 s)  low side: still sliding, minutes on the clock
+S17    69.19 →  73.88  (4.69 s)  BIG REVEAL: the ice shoves the rock (shake)
+S18    73.88 →  78.25  (4.37 s)  Max at dawn by the rock, mystery solved
+S19    78.25 →  81.50  (3.25 s)  callback: the bleeding glacier from the start
+S20    81.50 →  86.00  (4.50 s)  pull back over the playa
+S21    86.00 →  91.90  (5.89 s)  end screen: calm wide, subject on the left, right half free
+captions:
+   -0.05–0.78   *Number one is
+    0.78–1.48   a dry *lake
+    1.48–2.27   bed in *Death
+    2.27–3.93   Valley, *California.
+    3.93–5.13   It's called *Racetrack
+    5.13–6.33   *Playa, and it's
+    6.33–7.72   almost *perfectly flat.
+    7.72–8.88   *Scattered across it
+    8.88–9.91   are *rocks,
+    9.91–10.80  some *weighing as
+   10.80–11.57  much as *seven
+   11.57–12.43  *hundred pounds,
+   12.43–13.59  and *behind each
+   13.59–14.35  *one is a
+   14.35–15.59  long *trail,
+   15.59–16.12  *as if it
+   16.12–17.04  was *dragged across
+   17.04–17.88  the *ground.
+   17.88–18.89  Some trails *stretch
+   18.89–20.60  for *hundreds of feet.
+   20.60–21.33  *But no one
+   21.33–22.80  *ever saw them move.
+   22.80–23.56  No *people,
+   23.56–24.40  no *animals,
+   24.40–25.86  no tire *tracks.
+   25.86–27.09  *Researchers have tried
+   27.09–27.92  to *solve this
+   27.92–29.69  since the *nineteen forties.
+   29.69–30.97  Was it *hurricane
+   30.97–32.10  winds? *Magnetism?
+   32.10–33.05  A *prank?
+   33.05–34.42  In *twenty eleven,
+   34.42–35.26  a *team put
+   35.26–36.37  GPS *trackers on
+   36.37–37.47  *rocks, set up
+   37.47–38.43  *cameras and a
+   38.43–39.50  *weather station,
+   39.50–40.41  and *waited.
+   40.41–41.41  In *December twenty
+   41.41–43.03  *thirteen, they finally
+   43.03–44.14  saw it *happen.
+   44.14–45.07  *After rain,
+   45.07–46.48  a *shallow pond,
+   46.48–47.31  *just a few
+   47.31–48.18  *inches deep,
+   48.18–48.91  *covered the playa.
+   48.91–49.48  At *night,
+   49.48–50.25  it *froze into
+   50.25–51.14  ice *thinner than
+   51.14–52.25  a *quarter inch.
+   52.25–52.94  In the *morning
+   52.94–54.09  *sun, the ice
+   54.09–55.17  *cracked into huge
+   55.17–56.56  *floating panels,
+   56.56–57.48  and a *light
+   57.48–58.55  *breeze, about ten
+   58.55–59.68  *miles per hour,
+   59.68–60.73  *pushed those panels
+   60.73–61.86  into the *rocks.
+   61.86–62.59  The *rocks slid
+   62.59–63.10  at a *few
+   63.10–64.45  *inches per second,
+   64.45–65.53  *carving their trails
+   65.53–66.49  in *the mud.
+   66.49–67.44  Some kept *moving
+   67.44–68.08  *for up to
+   68.08–69.22  *sixteen minutes.
+   69.22–70.09  So the *rocks
+   70.09–71.16  *weren't moving by
+   71.16–72.17  *magic. They were
+   72.17–73.91  being *bulldozed by ice.
+   73.91–75.61  A *seventy-year mystery,
+   75.61–76.52  solved by *waiting
+   76.52–77.26  for the *right
+   77.26–78.28  winter *morning.
+   78.28–79.07  From a *bleeding
+   79.07–79.90  *glacier to rocks
+   79.90–80.57  *that move on
+   80.57–81.53  *their own,
+   81.53–82.17  *every one of
+   82.17–83.06  these *places looked
+   83.06–84.72  fake, until *science
+   84.72–86.03  found the *answer.
+   86.03–86.62  If you *want
+   86.62–87.20  to see *what
+   87.20–87.89  *happens if you
+   87.89–88.47  *fall into a
+   88.47–89.43  *black hole,
+   89.43–91.90  *watch this one next.
+CHECK OK

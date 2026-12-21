@@ -1,0 +1,33 @@
+{
+ "duration": 63.358,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "impact"
+  },
+  {
+   "t": 13.359,
+   "type": "ticks",
+   "dur": 5
+  },
+  {
+   "t": 30.155,
+   "type": "whoosh"
+  },
+  {
+   "t": 31.178,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 42.876,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 58.874,
+   "type": "riser",
+   "dur": 1.2
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+ 0   0.00-  3.24  Number seven looks like someone spilled a giant milkshake.
+ 1   3.54-  8.29  This is Lake Hillier, on Middle Island, off the coast of Western Australia.
+ 2   8.59- 12.49  It's about two thousand feet long, and it's bright, bubblegum pink.
+ 3  12.79- 15.20  Right next to it, the ocean is deep blue.
+ 4  15.50- 18.16  So, is it paint? Pollution? A trick of the light?
+ 5  18.76- 19.77  None of those.
+ 6  20.07- 22.83  Scoop the water into a glass, and it stays pink.
+ 7  23.13- 27.57  The lake is incredibly salty, about eight times saltier than the ocean.
+ 8  27.87- 32.39  Almost nothing can live in water like that, except a few tough microbes.
+ 9  32.69- 38.15  In twenty fifteen, scientists sampled the lake and read the DNA of everything living in it.
+10  38.45- 43.60  They found salt-loving algae and bacteria, packed with red and pink pigments,
+11  44.03- 49.42  including an alga called Dunaliella salina, which uses its color like sunscreen.
+12  49.72- 52.43  Together, billions of them turn the whole lake pink.
+13  52.73- 56.85  And yes, people can swim in it. It's about as salty as the Dead Sea.
+14  57.15- 59.49  But a lake that stays one color is nothing,
+15  59.99- 62.41  next to lakes that change color on their own.
+data/narration.wav (63.51 s, am_michael x1.0) + data/lines.json. Next: words.py

@@ -1,0 +1,103 @@
+{
+ "duration": 63.505,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Number seven looks like someone spilled a giant milkshake.",
+   "start": 0.0,
+   "end": 3.238
+  },
+  {
+   "i": 1,
+   "text": "This is Lake Hillier, on Middle Island, off the coast of Western Australia.",
+   "start": 3.538,
+   "end": 8.288
+  },
+  {
+   "i": 2,
+   "text": "It's about two thousand feet long, and it's bright, bubblegum pink.",
+   "start": 8.588,
+   "end": 12.494
+  },
+  {
+   "i": 3,
+   "text": "Right next to it, the ocean is deep blue.",
+   "start": 12.794,
+   "end": 15.2
+  },
+  {
+   "i": 4,
+   "text": "So, is it paint? Pollution? A trick of the light?",
+   "start": 15.5,
+   "end": 18.157
+  },
+  {
+   "i": 5,
+   "text": "None of those.",
+   "start": 18.757,
+   "end": 19.775
+  },
+  {
+   "i": 6,
+   "text": "Scoop the water into a glass, and it stays pink.",
+   "start": 20.075,
+   "end": 22.83
+  },
+  {
+   "i": 7,
+   "text": "The lake is incredibly salty, about eight times saltier than the ocean.",
+   "start": 23.13,
+   "end": 27.566
+  },
+  {
+   "i": 8,
+   "text": "Almost nothing can live in water like that, except a few tough microbes.",
+   "start": 27.866,
+   "end": 32.39
+  },
+  {
+   "i": 9,
+   "text": "In twenty fifteen, scientists sampled the lake and read the DNA of everything living in it.",
+   "start": 32.69,
+   "end": 38.148
+  },
+  {
+   "i": 10,
+   "text": "They found salt-loving algae and bacteria, packed with red and pink pigments,",
+   "start": 38.448,
+   "end": 43.598
+  },
+  {
+   "i": 11,
+   "text": "including an alga called Dunaliella salina, which uses its color like sunscreen.",
+   "start": 44.028,
+   "end": 49.419
+  },
+  {
+   "i": 12,
+   "text": "Together, billions of them turn the whole lake pink.",
+   "start": 49.719,
+   "end": 52.426
+  },
+  {
+   "i": 13,
+   "text": "And yes, people can swim in it. It's about as salty as the Dead Sea.",
+   "start": 52.726,
+   "end": 56.849
+  },
+  {
+   "i": 14,
+   "text": "But a lake that stays one color is nothing,",
+   "start": 57.149,
+   "end": 59.489
+  },
+  {
+   "i": 15,
+   "text": "next to lakes that change color on their own.",
+   "start": 59.989,
+   "end": 62.405
+  }
+ ]
+}

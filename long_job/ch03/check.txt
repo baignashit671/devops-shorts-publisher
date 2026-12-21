@@ -1,0 +1,77 @@
+duration 63.36 s
+S01     0.00 →   3.69  (3.69 s)  HOOK: three crater lakes from above
+S02     3.69 →   7.58  (3.88 s)  over Max shoulder at the viewpoint
+S03     7.58 →  11.96  (4.38 s)  lateral track past the three colours
+S04    11.96 →  19.47  (7.51 s)  time-lapse orbit: colours change six times
+S05    19.47 →  23.72  (4.25 s)  Max faces us, the lakes behind him
+S06    23.72 →  27.55  (3.84 s)  aerial: young / old / wicked labels
+S07    27.55 →  31.18  (3.62 s)  dive down to the red lake surface
+S08    31.18 →  35.89  (4.71 s)  cutaway: vent at the bottom pumps out gas
+S09    35.89 →  39.72  (3.83 s)  mineral-rich water plume rises, crane up
+S10    39.72 →  42.88  (3.16 s)  oxygen molecules appear in the water, push
+S11    42.88 →  46.26  (3.39 s)  low oxygen: lake shifts blue-green, track
+S12    46.26 →  51.31  (5.05 s)  high oxygen: red lake darkens to cola black
+S13    51.31 →  56.22  (4.91 s)  high orbit, colours slowly breathing: the mood ring
+S14    56.22 →  63.36  (7.13 s)  bridge: pull back and up into the sky
+captions:
+   -0.05–1.06   *Number six sits
+    1.06–1.85   on *top of
+    1.85–3.72   a volcano in *Indonesia.
+    3.72–4.79   *Kelimutu has three
+    4.79–5.67   *crater lakes,
+    5.67–6.60   *right next to
+    6.60–7.61   each *other.
+    7.61–8.25   *One can be
+    8.25–9.35   *turquoise, the next
+    9.35–10.11  one *blue,
+   10.11–10.90  and the *third
+   10.90–11.99  one *blood red.
+   11.99–12.62  And *they don't
+   12.62–13.56  *stay that way.
+   13.56–14.56  In twenty *sixteen
+   14.56–16.15  alone, they *changed
+   16.15–17.65  *color six times,
+   17.65–18.35  *each lake on
+   18.35–19.50  its own *schedule.
+   19.50–20.61  Locals *believe these
+   20.61–21.50  *lakes are where
+   21.50–22.25  the *souls of
+   22.25–22.97  the *dead go
+   22.97–23.75  to *rest.
+   23.75–24.34  One *lake for
+   24.34–25.26  the *young,
+   25.26–25.96  *one for the
+   25.96–26.67  *old, and one
+   26.67–27.59  for the *wicked.
+   27.59–28.47  *Scientists have a
+   28.47–29.72  *different answer,
+   29.72–31.21  *hiding under the water.
+   31.21–32.44  *Volcanic vents at
+   32.44–33.56  the *bottom pump
+   33.56–34.63  out *gases like
+   34.63–35.92  sulfur *dioxide.
+   35.92–36.70  That *stirs up
+   36.70–38.27  heavy, *mineral-rich water
+   38.27–39.75  *from deep down,
+   39.75–40.77  and *changes how
+   40.77–41.74  much *oxygen is
+   41.74–42.91  in *each lake.
+   42.91–44.28  With *little oxygen,
+   44.28–45.18  the *water looks
+   45.18–46.29  blue or *green.
+   46.29–47.09  *With lots of
+   47.09–48.71  *oxygen, iron turns
+   48.71–49.90  the *water red,
+   49.90–51.34  or even cola *black.
+   51.34–52.28  So *each lake
+   52.28–53.34  is *basically a
+   53.34–54.44  *giant mood ring
+   54.44–56.25  for the *volcano below.
+   56.25–57.05  *Color, it turns
+   57.05–58.05  out, can *also
+   58.05–58.96  be *alive.
+   58.96–59.58  And our *next
+   59.58–60.16  *stop is the
+   60.16–61.55  *proof, right here
+   61.55–63.36  in *America.
+CHECK OK

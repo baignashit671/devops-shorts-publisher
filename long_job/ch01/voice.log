@@ -1,0 +1,22 @@
+ 0   0.00-  2.48  This glacier in Antarctica is bleeding.
+ 1   2.78-  6.27  A bright red waterfall pours out of solid white ice,
+ 2   6.70-  9.93  and for over a hundred years, nobody could say why.
+ 3  10.23- 14.24  It's one of eight unreal places on Earth that look completely fake.
+ 4  14.54- 16.58  You'll see a lake as pink as bubblegum,
+ 5  17.06- 18.88  a river hot enough to cook an egg,
+ 6  19.29- 22.37  and a place so harsh that nothing lives there at all.
+ 7  22.67- 26.82  And at number one, rocks that crawl across the desert by themselves,
+ 8  27.31- 32.12  a mystery that took scientists about seventy years to finally catch in action.
+ 9  32.72- 33.88  But first, the blood.
+10  34.18- 36.56  Blood Falls spills out of the Taylor Glacier.
+11  36.86- 43.23  A geologist named Griffith Taylor found it in nineteen eleven, on an expedition to the South Pole.
+12  43.53- 47.03  For decades, scientists blamed some kind of red mineral.
+13  47.33- 54.31  Then in twenty twenty-three, a team at Johns Hopkins looked closer, with powerful electron microscopes.
+14  54.62- 58.98  The red comes from tiny iron-rich spheres that older methods simply missed.
+15  59.28- 63.67  Deep under the glacier sits an ancient lake of salty, iron-rich water.
+16  63.97- 68.61  The moment it reaches the air, the iron rusts, and the ice turns blood red.
+17  68.91- 73.09  And here's the wildest part: microbes live in that dark brine,
+18  73.49- 76.39  maybe for millions of years, sealed under the ice.
+19  76.69- 79.17  Life in a place like that sounds impossible.
+20  79.47- 81.85  But our next stop is even harder to believe.
+data/narration.wav (82.95 s, am_michael x1.0) + data/lines.json. Next: words.py

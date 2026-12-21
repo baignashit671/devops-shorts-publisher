@@ -1,0 +1,104 @@
+{
+ "title": "Number 1: The Rocks That Move",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "National Park Service, 'Mystery Solved: sailing stones of Death Valley seen in action' (2014): rocks up to 700 lb, studied since the 1940s, experiment set up winter 2011, seen December 2013, pond under 3 in deep, ice under 0.25 in, winds about 10 mph, a few inches per second, moves up to 16 minutes",
+  "UC San Diego, same study (Norris et al. 2014)"
+ ],
+ "lines": [
+  {
+   "text": "Number one is a dry lake bed in Death Valley, California.",
+   "caps": "*Number one is | a dry *lake | bed in *Death | Valley, *California."
+  },
+  {
+   "text": "It's called Racetrack Playa, and it's almost perfectly flat.",
+   "caps": "It's called *Racetrack | *Playa, and it's | almost *perfectly flat."
+  },
+  {
+   "text": "Scattered across it are rocks, some weighing as much as seven hundred pounds,",
+   "caps": "*Scattered across it | are *rocks, | some *weighing as | much as *seven | *hundred pounds,"
+  },
+  {
+   "text": "and behind each one is a long trail, as if it was dragged across the ground.",
+   "caps": "and *behind each | *one is a | long *trail, | *as if it | was *dragged across | the *ground."
+  },
+  {
+   "text": "Some trails stretch for hundreds of feet.",
+   "caps": "Some trails *stretch | for *hundreds of feet.",
+   "gap": 0.6
+  },
+  {
+   "text": "But no one ever saw them move.",
+   "caps": "*But no one | *ever saw them move."
+  },
+  {
+   "text": "No people, no animals, no tire tracks.",
+   "caps": "No *people, | no *animals, | no tire *tracks."
+  },
+  {
+   "text": "Researchers have tried to solve this since the nineteen forties.",
+   "caps": "*Researchers have tried | to *solve this | since the *nineteen forties."
+  },
+  {
+   "text": "Was it hurricane winds? Magnetism? A prank?",
+   "caps": "Was it *hurricane | winds? *Magnetism? | A *prank?"
+  },
+  {
+   "text": "In twenty eleven, a team put GPS trackers on rocks, set up cameras and a weather station, and waited.",
+   "caps": "In *twenty eleven, | a *team put | GPS *trackers on | *rocks, set up | *cameras and a | *weather station, | and *waited."
+  },
+  {
+   "text": "In December twenty thirteen, they finally saw it happen.",
+   "caps": "In *December twenty | *thirteen, they finally | saw it *happen."
+  },
+  {
+   "text": "After rain, a shallow pond, just a few inches deep, covered the playa.",
+   "caps": "*After rain, | a *shallow pond, | *just a few | *inches deep, | *covered the playa."
+  },
+  {
+   "text": "At night, it froze into ice thinner than a quarter inch.",
+   "caps": "At *night, | it *froze into | ice *thinner than | a *quarter inch."
+  },
+  {
+   "text": "In the morning sun, the ice cracked into huge floating panels,",
+   "caps": "In the *morning | *sun, the ice | *cracked into huge | *floating panels,"
+  },
+  {
+   "text": "and a light breeze, about ten miles per hour, pushed those panels into the rocks.",
+   "caps": "and a *light | *breeze, about ten | *miles per hour, | *pushed those panels | into the *rocks."
+  },
+  {
+   "text": "The rocks slid at a few inches per second, carving their trails in the mud.",
+   "caps": "The *rocks slid | at a *few | *inches per second, | *carving their trails | in *the mud."
+  },
+  {
+   "text": "Some kept moving for up to sixteen minutes.",
+   "caps": "Some kept *moving | *for up to | *sixteen minutes."
+  },
+  {
+   "text": "So the rocks weren't moving by magic. They were being bulldozed by ice.",
+   "caps": "So the *rocks | *weren't moving by | *magic. They were | being *bulldozed by ice."
+  },
+  {
+   "text": "A seventy-year mystery, solved by waiting for the right winter morning.",
+   "caps": "A *seventy-year mystery, | solved by *waiting | for the *right | winter *morning."
+  },
+  {
+   "text": "From a bleeding glacier to rocks that move on their own,",
+   "caps": "From a *bleeding | *glacier to rocks | *that move on | *their own,"
+  },
+  {
+   "text": "every one of these places looked fake, until science found the answer.",
+   "caps": "*every one of | these *places looked | fake, until *science | found the *answer."
+  },
+  {
+   "text": "If you want to see what happens if you fall into a black hole, watch this one next.",
+   "caps": "If you *want | to see *what | *happens if you | *fall into a | *black hole, | *watch this one next."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "duration": 61.211,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "impact"
+  },
+  {
+   "t": 14.103,
+   "type": "boom"
+  },
+  {
+   "t": 16.777,
+   "type": "impact"
+  },
+  {
+   "t": 26.74,
+   "type": "bubbles",
+   "dur": 2.5
+  },
+  {
+   "t": 30.434,
+   "type": "ticks",
+   "dur": 3.6
+  },
+  {
+   "t": 57.596,
+   "type": "riser",
+   "dur": 1.2
+  }
+ ]
+}

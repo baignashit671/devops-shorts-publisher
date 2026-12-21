@@ -1,0 +1,36 @@
+{
+ "duration": 63.505,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "impact"
+  },
+  {
+   "t": 20.395,
+   "type": "pop"
+  },
+  {
+   "t": 27.786,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 32.91,
+   "type": "impact"
+  },
+  {
+   "t": 49.639,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 49.739,
+   "type": "whoosh"
+  },
+  {
+   "t": 59.919,
+   "type": "riser",
+   "dur": 1.2
+  }
+ ]
+}

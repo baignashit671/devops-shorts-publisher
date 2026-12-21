@@ -1,0 +1,68 @@
+duration 61.21 s
+S01     0.00 →   3.16  (3.16 s)  HOOK: low angle up at the rainbow mound spraying water
+S02     3.16 →   5.91  (2.75 s)  aerial: alone in the Nevada desert
+S03     5.91 →   9.78  (3.87 s)  orbit the colourful mounds
+S04     9.78 →  12.95  (3.17 s)  close: a jet of hot water + steam
+S05    12.95 →  16.28  (3.32 s)  TWIST: Max shocked, mound behind him
+S06    16.28 →  23.19  (6.91 s)  1964: an energy company drilling rig
+S07    23.19 →  25.94  (2.75 s)  rig gone: only the wellhead pipe left, pull back
+S08    25.94 →  30.23  (4.29 s)  the unsealed well gushes water
+S09    30.23 →  34.57  (4.34 s)  time-lapse: minerals pile up into a mound, orbit
+S10    34.57 →  37.81  (3.23 s)  Max beside a cone for scale
+S11    37.81 →  42.86  (5.05 s)  macro: red and green microbe colours on the rock
+S12    42.86 →  47.61  (4.75 s)  wide orbit: one of the most unreal sights, by mistake
+S13    47.61 →  55.20  (7.58 s)  subscribe line: Max talks to us at the geyser
+S14    55.20 →  61.21  (6.02 s)  bridge: rise up through the steam
+captions:
+   -0.05–0.94   *Number four looks
+    0.94–1.81   like it *landed
+    1.81–3.19   from *another planet.
+    3.19–4.14   Fly *Geyser sits
+    4.14–5.94   in the *Nevada desert,
+    5.94–7.00   *spraying hot water
+    7.00–8.05   from *bright,
+    8.05–9.81   *rainbow-colored mounds.
+    9.81–10.59  The *water can
+   10.59–11.46  top two *hundred
+   11.46–12.98  degrees *Fahrenheit.
+   12.98–13.66  But *here's the
+   13.66–15.15  twist: this *geyser
+   15.15–16.31  isn't *natural.
+   16.31–18.20  In nineteen *sixty-four,
+   18.20–19.17  an energy *company
+   19.17–20.02  *drilled a well
+   20.02–21.49  here, *looking for
+   21.49–22.28  hot *water to
+   22.28–23.22  make *power.
+   23.22–23.97  The *water wasn't
+   23.97–24.71  hot *enough,
+   24.71–25.97  so they *moved on.
+   25.97–26.67  But the *well
+   26.67–27.52  was never *sealed
+   27.52–28.82  *properly, and the
+   28.82–30.26  water just kept *coming.
+   30.26–31.07  For *about sixty
+   31.07–32.20  years, *minerals in
+   32.20–33.16  that *water have
+   33.16–34.60  been *piling up,
+   34.60–36.11  *building strange cones
+   36.11–37.84  *about six feet tall.
+   37.84–38.88  And the *colors?
+   38.88–40.77  *Heat-loving microbes again,
+   40.77–41.77  *painting the rock
+   41.77–42.89  red and *green.
+   42.89–43.64  So *one of
+   43.64–44.69  the most *unreal
+   44.69–45.85  sights in *America
+   45.85–47.64  is *basically a mistake.
+   47.64–48.34  If you *like
+   48.34–49.20  *finding out how
+   49.20–51.19  *strange things really work,
+   51.19–52.32  *subscribe to How
+   52.32–53.35  *Things Run for
+   53.35–55.23  science *explained in 3D.
+   55.23–56.11  *Because our next
+   56.11–57.63  stop is so *hostile,
+   57.63–58.90  *scientists say nothing
+   58.90–61.21  *lives there at all.
+CHECK OK

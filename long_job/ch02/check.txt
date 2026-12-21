@@ -1,0 +1,76 @@
+duration 63.51 s
+S01     0.00 →   3.46  (3.46 s)  HOOK: bubblegum-pink lake from above
+S02     3.46 →   8.51  (5.05 s)  fly in over the blue ocean to the island
+S03     8.51 →  12.71  (4.21 s)  Max on the salt rim, pink lake behind him
+S04    12.71 →  15.42  (2.71 s)  aerial: pink lake right beside the blue ocean, lateral track
+S05    15.42 →  20.00  (4.58 s)  low over the pink water: paint? pollution? light?
+S06    20.00 →  23.05  (3.05 s)  a glass of lake water on the salt: still pink
+S07    23.05 →  27.79  (4.74 s)  macro: salt crystals on the shore, crane up
+S08    27.79 →  32.61  (4.82 s)  lab: a drop of lake water, a few microbes
+S09    32.61 →  38.37  (5.76 s)  lab: DNA helix spinning (they read the DNA)
+S10    38.37 →  43.95  (5.58 s)  lab: drop fills with pink, orange, red microbes, push
+S11    43.95 →  49.64  (5.69 s)  one Dunaliella cell under a sun, pigment as sunscreen
+S12    49.64 →  52.65  (3.01 s)  zoom out: billions of them = the whole lake
+S13    52.65 →  57.07  (4.42 s)  Max wading in the pink lake
+S14    57.07 →  63.51  (6.44 s)  bridge: pull back past the island over the ocean
+captions:
+   -0.05–1.01   *Number seven looks
+    1.01–2.17   like *someone spilled
+    2.17–3.49   a giant *milkshake.
+    3.49–4.20   *This is Lake
+    4.20–5.39   *Hillier, on Middle
+    5.39–6.71   *Island, off the
+    6.71–8.54   coast of Western *Australia.
+    8.54–9.25   It's *about two
+    9.25–10.72  *thousand feet long,
+   10.72–11.49  and it's *bright,
+   11.49–12.74  *bubblegum pink.
+   12.74–13.32  *Right next to
+   13.32–14.33  it, the *ocean
+   14.33–15.45  is *deep blue.
+   15.45–16.33  *So, is it
+   16.33–17.04  paint? *Pollution?
+   17.04–17.62  A *trick of
+   17.62–18.71  the *light?
+   18.71–20.02  None of *those.
+   20.02–20.85  *Scoop the water
+   20.85–21.82  into a *glass,
+   21.82–23.08  and it *stays pink.
+   23.08–23.84  The *lake is
+   23.84–25.31  *incredibly salty,
+   25.31–26.27  *about eight times
+   26.27–27.82  *saltier than the ocean.
+   27.82–28.76  Almost *nothing can
+   28.76–29.51  live in *water
+   29.51–30.54  *like that,
+   30.54–31.43  *except a few
+   31.43–32.64  tough *microbes.
+   32.64–34.04  In twenty *fifteen,
+   34.04–35.26  *scientists sampled the
+   35.26–36.08  *lake and read
+   36.08–36.77  *the DNA of
+   36.77–38.40  *everything living in it.
+   38.40–39.73  They found *salt-loving
+   39.73–41.55  algae and *bacteria,
+   41.55–42.50  *packed with red
+   42.50–43.98  and pink *pigments,
+   43.98–45.11  *including an alga
+   45.11–47.15  called *Dunaliella salina,
+   47.15–48.11  *which uses its
+   48.11–49.67  color like *sunscreen.
+   49.67–50.95  *Together, billions of
+   50.95–51.63  *them turn the
+   51.63–52.68  *whole lake pink.
+   52.68–53.23  *And yes,
+   53.23–54.19  *people can swim
+   54.19–54.61  *in it.
+   54.61–55.42  It's *about as
+   55.42–56.24  *salty as the
+   56.24–57.10  *Dead Sea.
+   57.10–57.74  But a *lake
+   57.74–58.55  that *stays one
+   58.55–59.94  color is *nothing,
+   59.94–60.70  next to *lakes
+   60.70–61.63  that *change color
+   61.63–63.51  on *their own.
+CHECK OK

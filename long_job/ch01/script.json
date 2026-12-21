@@ -1,0 +1,100 @@
+{
+ "title": "Number 8: Blood Falls",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.0,
+ "outro": 0.8,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Johns Hopkins University Hub, 'Antarctica's Blood Falls mystery solved' (2023): iron-rich nanospheres that oxidize; found by Griffith Taylor in 1911; ancient briny subglacial reservoir; microbes for potentially millions of years",
+  "NPS Death Valley, sailing stones release (2014)"
+ ],
+ "lines": [
+  {
+   "text": "This glacier in Antarctica is bleeding.",
+   "caps": "This *glacier in | *Antarctica is bleeding."
+  },
+  {
+   "text": "A bright red waterfall pours out of solid white ice,",
+   "caps": "A *bright red | *waterfall pours out | of *solid white ice,"
+  },
+  {
+   "text": "and for over a hundred years, nobody could say why.",
+   "caps": "and for *over | a *hundred years, | *nobody could say why."
+  },
+  {
+   "text": "It's one of eight unreal places on Earth that look completely fake.",
+   "caps": "*It's one of | eight *unreal places | on *Earth that | look *completely fake."
+  },
+  {
+   "text": "You'll see a lake as pink as bubblegum,",
+   "caps": "*You'll see a | *lake as pink | as *bubblegum,"
+  },
+  {
+   "text": "a river hot enough to cook an egg,",
+   "caps": "a *river hot | *enough to cook | an *egg,"
+  },
+  {
+   "text": "and a place so harsh that nothing lives there at all.",
+   "caps": "and a *place | so *harsh that | *nothing lives there | at *all."
+  },
+  {
+   "text": "And at number one, rocks that crawl across the desert by themselves,",
+   "caps": "And at *number | one, *rocks that | crawl *across the | desert by *themselves,"
+  },
+  {
+   "text": "a mystery that took scientists about seventy years to finally catch in action.",
+   "caps": "a *mystery that | took *scientists about | *seventy years to | *finally catch in action.",
+   "gap": 0.6
+  },
+  {
+   "text": "But first, the blood.",
+   "caps": "But *first, | the *blood."
+  },
+  {
+   "text": "Blood Falls spills out of the Taylor Glacier.",
+   "caps": "Blood Falls *spills | *out of the | Taylor *Glacier."
+  },
+  {
+   "text": "A geologist named Griffith Taylor found it in nineteen eleven, on an expedition to the South Pole.",
+   "caps": "A *geologist named | *Griffith Taylor found | it in *nineteen | *eleven, on an | *expedition to the | *South Pole."
+  },
+  {
+   "text": "For decades, scientists blamed some kind of red mineral.",
+   "caps": "For *decades, | *scientists blamed some | kind of red *mineral."
+  },
+  {
+   "text": "Then in twenty twenty-three, a team at Johns Hopkins looked closer, with powerful electron microscopes.",
+   "caps": "Then in *twenty | *twenty-three, a team | at Johns *Hopkins | *looked closer, | with powerful electron *microscopes."
+  },
+  {
+   "text": "The red comes from tiny iron-rich spheres that older methods simply missed.",
+   "caps": "The red *comes | from tiny *iron-rich | *spheres that older | *methods simply missed."
+  },
+  {
+   "text": "Deep under the glacier sits an ancient lake of salty, iron-rich water.",
+   "caps": "Deep *under the | *glacier sits an | *ancient lake of | salty, *iron-rich water."
+  },
+  {
+   "text": "The moment it reaches the air, the iron rusts, and the ice turns blood red.",
+   "caps": "The *moment it | *reaches the air, | the iron *rusts, | *and the ice | *turns blood red."
+  },
+  {
+   "text": "And here's the wildest part: microbes live in that dark brine,",
+   "caps": "And *here's the | *wildest part: | *microbes live in | that dark *brine,"
+  },
+  {
+   "text": "maybe for millions of years, sealed under the ice.",
+   "caps": "maybe for *millions | of *years, | *sealed under the ice."
+  },
+  {
+   "text": "Life in a place like that sounds impossible.",
+   "caps": "*Life in a | *place like that | sounds *impossible."
+  },
+  {
+   "text": "But our next stop is even harder to believe.",
+   "caps": "But our *next | *stop is even | harder to *believe."
+  }
+ ]
+}
