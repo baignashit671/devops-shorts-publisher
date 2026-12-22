@@ -1,0 +1,125 @@
+{
+ "topic": "Why licking chapped lips actually makes them worse",
+ "category": "body",
+ "slug": "2026-12-22-why-licking-chapped-lips-makes-them-worse",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👄",
+   "text": "STOP LICKING CHAPPED LIPS",
+   "line": "When your lips feel dry in freezing winter air, licking them feels like instant relief.",
+   "key": "dry"
+  },
+  {
+   "type": "myth",
+   "myth": "Saliva Moisturizes Dry Lips",
+   "fact": "It Dries Them Out Faster",
+   "line": "Well, you are actually triggering a cycle that further irritates your skin.",
+   "key": "triggering"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👄",
+   "inner": "🔬",
+   "label": "NO OIL GLANDS",
+   "line": "Unlike most skin, your lips lack sweat and sebaceous glands to keep them hydrated.",
+   "key": "sebaceous"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "👤",
+    "label": "Face Skin",
+    "value": 16
+   },
+   "b": {
+    "emoji": "👄",
+    "label": "Lip Skin",
+    "value": 4
+   },
+   "unit": "layers",
+   "line": "Your face has many protective cell layers, but your lips are much thinner.",
+   "key": "protective"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "👅",
+     "text": "Lick Lips"
+    },
+    {
+     "emoji": "💨",
+     "text": "Fast Evaporation"
+    },
+    {
+     "emoji": "🩹",
+     "text": "Skin Cracks"
+    }
+   ],
+   "cues": [
+    "saliva",
+    "evaporates",
+    "cracking"
+   ],
+   "line": "When saliva evaporates, it pulls away moisture, leaving the tissue prone to cracking.",
+   "key": "evaporates"
+  },
+  {
+   "type": "meter",
+   "emoji": "🧪",
+   "label": "DIGESTIVE ENZYMES",
+   "value": 0.85,
+   "line": "Saliva contains digestive enzymes like amylase meant to break down food.",
+   "key": "digestive"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💥",
+   "text": "ENZYMES IRRITATE SKIN",
+   "line": "These enzymes can irritate the delicate skin, leading to lip licker's dermatitis.",
+   "key": "dermatitis"
+  },
+  {
+   "type": "cta",
+   "emoji": "❄️",
+   "text": "WHAT BALM DO YOU USE?",
+   "line": "Grab a protective lip balm instead to heal them, because the worst winter trap is...",
+   "key": "protective"
+  }
+ ],
+ "sources": [
+  "American Academy of Dermatology",
+  "Cleveland Clinic",
+  "Mayo Clinic"
+ ],
+ "youtube": {
+  "keyword": "why licking chapped lips makes them worse",
+  "title": "Why Licking Chapped Lips Makes Them Worse #shorts",
+  "description": "Why licking chapped lips makes them worse comes down to basic biology. When your lips get dry in cold winter weather, wetting them with saliva provides brief relief, but it triggers rapid evaporation that strips away moisture. Furthermore, human saliva contains digestive enzymes like amylase meant to break down food, which can irritate the delicate skin of your lips and lead to lip licker's dermatitis.\n\nSources: American Academy of Dermatology, Cleveland Clinic, Mayo Clinic\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #chappedlips #humanbody #skincare #science",
+  "hashtags": [
+   "chappedlips",
+   "humanbody",
+   "skincare"
+  ],
+  "tags": [
+   "why licking chapped lips makes them worse",
+   "what happens if you lick chapped lips",
+   "why do lips get chapped",
+   "how to heal chapped lips fast",
+   "lip licking dermatitis",
+   "chapped lips winter",
+   "human body facts",
+   "dry lips treatment",
+   "science of dry lips",
+   "science shorts",
+   "curious universe",
+   "what if",
+   "body science",
+   "science facts"
+  ]
+ },
+ "factcheck": "Softened hyperbolic language regarding 'digesting' skin and corrected technical descriptions of skin layers and glands.",
+ "brand": "CURIOUS UNIVERSE"
+}
