@@ -1,0 +1,113 @@
+{
+ "topic": "What If a Skunk Sprayed You?",
+ "category": "nature",
+ "slug": "2026-12-22-what-if-a-skunk-sprayed-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦨",
+   "text": "WHAT IF A SKUNK SPRAYED YOU?",
+   "line": "What happens if a skunk sprays you right in the face?",
+   "key": "skunk"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧪",
+   "value": "10",
+   "unit": "feet",
+   "label": "spray distance range",
+   "cue": "ten",
+   "line": "First, you are dealing with sulfur compounds called thiols that shoot up to ten feet away.",
+   "key": "compounds"
+  },
+  {
+   "type": "steps",
+   "emoji": "🚿",
+   "items": [
+    {
+     "emoji": "💧",
+     "text": "Tomato juice"
+    },
+    {
+     "emoji": "🧴",
+     "text": "Peroxide mix"
+    },
+    {
+     "emoji": "🧼",
+     "text": "Dish soap"
+    }
+   ],
+   "cues": [
+    "juice",
+    "peroxide",
+    "soap"
+   ],
+   "line": "Forget tomato juice, because science proves you need hydrogen peroxide, baking soda, and dish soap.",
+   "key": "hydrogen"
+  },
+  {
+   "type": "myth",
+   "myth": "Water washes it away",
+   "fact": "Water repels and spreads it",
+   "line": "Many people mistakenly believe that rinsing with water will help wash the smell away.",
+   "key": "mistakenly"
+  },
+  {
+   "type": "meter",
+   "emoji": "👃",
+   "label": "OLFACTORY DESTRUCTION",
+   "value": 0.95,
+   "line": "Water repels the oily musk and spreads it across skin and hair, making it linger for weeks.",
+   "key": "spreads"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🐕",
+   "text": "Dogs get temporarily blinded by it",
+   "line": "The craziest part is that pets can suffer temporary blindness if the stream hits their eyes.",
+   "key": "temporary"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Have you ever been sprayed?",
+   "line": "Drop a comment if you have ever survived the ultimate stink bomb, and subscribe for more.",
+   "key": "subscribe"
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine",
+  "National Geographic",
+  "Purdue University Extension"
+ ],
+ "youtube": {
+  "keyword": "what if a skunk sprayed you",
+  "title": "What If a Skunk Sprayed You? The Science of the Stink #shorts",
+  "description": "What happens if a skunk sprays you right in the face? Discover the science behind skunk spray thiols, why water is the worst thing to use, and the actual chemical mixture that neutralizes the odor instantly. Learn how skunk defense works and how to clean up safely. Sources: Smithsonian, National Geographic. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #skunk #animals #science",
+  "hashtags": [
+   "skunk",
+   "animals",
+   "science"
+  ],
+  "tags": [
+   "what if a skunk sprayed you",
+   "skunk spray removal",
+   "how to get rid of skunk smell",
+   "skunk defense mechanism",
+   "animal science facts",
+   "wildlife encounters",
+   "stinky animals",
+   "skunk thiols",
+   "nature facts",
+   "science shorts",
+   "what if",
+   "outdoor safety",
+   "animal behavior",
+   "biology facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected the claim that water 'locks oil in' to clarify that water repels and spreads the hydrophobic oily musk.",
+ "brand": "HOW THINGS RUN"
+}
