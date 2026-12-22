@@ -1,0 +1,102 @@
+{
+ "topic": "Why did Apollo astronauts say the Moon smells like spent gunpowder?",
+ "category": "space",
+ "slug": "2026-12-22-why-does-the-moon-smell-like-gunpowder",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌕",
+   "text": "WHY DOES THE MOON SMELL BURNT?",
+   "line": "Why did every Apollo astronaut say the Moon smells like spent gunpowder?",
+   "key": "gunpowder"
+  },
+  {
+   "type": "myth",
+   "myth": "Moon Contains Gunpowder",
+   "fact": "It Has Zero Explosives",
+   "line": "Yet the Moon has zero atmosphere and no explosive chemicals at all.",
+   "key": "chemicals"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🪨",
+   "inner": "Broken Chemical Bonds",
+   "label": "SHATTERED SILICA BONDS",
+   "line": "Instead, micrometeorites smash lunar rock in a vacuum, creating jagged, broken bonds.",
+   "key": "jagged"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "4.5",
+   "unit": "Billion Yrs",
+   "label": "UNTOUCHED DUST AGE",
+   "cue": "billion",
+   "line": "Those razor-sharp shards sat untouched for over four billion years.",
+   "key": "shards"
+  },
+  {
+   "type": "journey",
+   "from": "👨‍🚀",
+   "to": "💨",
+   "label": "AIRLOCK REPRESSURIZING",
+   "line": "When dust on their suits hit cabin oxygen, it reacted instantly.",
+   "key": "oxygen"
+  },
+  {
+   "type": "meter",
+   "emoji": "👃",
+   "label": "OXIDATION REACTION",
+   "value": 0.85,
+   "line": "The bonds oxidized on contact, literally reacting at a microscopic level.",
+   "key": "microscopic"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🧪",
+   "text": "SMELL VANISHED ON EARTH",
+   "line": "The craziest part? On Earth, samples lost the smell once exposed to terrestrial air.",
+   "key": "terrestrial"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚀",
+   "text": "WOULD YOU VISIT THE MOON?",
+   "line": "Would you step onto a world that smells like spent gunpowder?",
+   "key": "world"
+  }
+ ],
+ "sources": [
+  "NASA Science (The Mysterious Smell of Moondust)",
+  "Smithsonian National Air and Space Museum",
+  "Apollo Lunar Surface Journal (NASA)"
+ ],
+ "youtube": {
+  "keyword": "why does the moon smell like gunpowder",
+  "title": "Why Does the Moon Smell Like Gunpowder? #shorts",
+  "description": "Why does the moon smell like gunpowder? When Apollo astronauts repressurized their lunar lander, moondust clinging to their suits released a pungent burnt fireworks odor. Billions of years of meteorite impacts in a vacuum shattered silica bonds in the soil. When exposed to the spacecraft's warm oxygen and moisture, those broken bonds reacted in microscopic oxidation. Back on Earth, the famous scent was altered because the dust had fully reacted. Sources: NASA Science, Smithsonian Air and Space Museum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #apollo #spacefacts #moonlanding #science",
+  "hashtags": [
+   "apollo",
+   "spacefacts",
+   "moonlanding"
+  ],
+  "tags": [
+   "why does the moon smell like gunpowder",
+   "what does the moon smell like",
+   "apollo astronaut moon smell",
+   "lunar dust smell",
+   "moon dust gunpowder",
+   "apollo 11 moon mystery",
+   "space science facts",
+   "curious universe",
+   "nasa apollo missions",
+   "what happens on the moon",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
