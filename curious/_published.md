@@ -52,3 +52,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-22 | Why should you always sleep with your bedroom door closed? | gh-template | Why Sleep With Your Door Closed? 900° Difference #shorts | https://www.youtube.com/watch?v=iyKk6SUUJoY
 - 2026-12-22 | What happens if you breathe Moon dust? | gh-template | What Happens If You Breathe Moon Dust? It's Glass #shorts | https://www.youtube.com/watch?v=eMCXM5cmGXc
 - 2026-12-22 | Why did Apollo astronauts say the Moon smells like spent gunpowder? | gh-template | Why Does the Moon Smell Like Gunpowder? #shorts | https://www.youtube.com/watch?v=v3amKgXSjHo
+- 2026-12-22 | What if you fell into a giant sinkhole? | gh-template | What If You Fell Into A Sinkhole? The Hidden Danger #shorts | https://www.youtube.com/watch?v=I1jJTGqu8JA
