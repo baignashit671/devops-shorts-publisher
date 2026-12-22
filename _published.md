@@ -182,3 +182,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-22 | What If a Skunk Sprayed You? | gh-template | What If a Skunk Sprayed You? The Science of the Stink #shorts | https://www.youtube.com/watch?v=uvI_IPGJt-Y
 - 2026-12-22 | hearing sound in space / vacuum, helmet air, Sun would be ~100 dB | deep-dive | Can You Hear Sound in Space? The Sun Would Roar #shorts | https://www.youtube.com/watch?v=Wv3arqEINn8
 - 2026-12-22 | wild hog attack / 30 mph, tusks hit legs and feet, climb a tree/rock/car, big hogs rear up, stay on your feet, millions in 35 states, 2019 Texas front-yard death | deep-dive | What If a Wild Hog Attacked You? #shorts | https://www.youtube.com/watch?v=vzTC1-zuNmU
+- 2026-12-22 | pulling 9 G's / G-LOC blackout, Stapp 46 G rocket sled | deep-dive | What If You Pulled 9 G's in a Fighter Jet? #shorts | https://www.youtube.com/watch?v=e6rqeuuq4IA
