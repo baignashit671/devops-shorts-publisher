@@ -178,3 +178,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-21 | getting sick in space / Apollo 7 colds, mucus can't drain, 53% of astronauts reactivate dormant viruses incl. chickenpox | deep-dive | Can You Get Sick in Space? It's Way Worse #shorts | https://www.youtube.com/watch?v=u8Zg-0LhGUk
 - 2026-12-21 | Plane crash survival / ~59% survive serious US airline crashes (NTSB), rear middle seats 28% vs middle aisle 44% deaths (FAA data), 90-second evacuation | deep-dive | Can You Survive a Plane Crash? Most People Do #shorts | https://www.youtube.com/watch?v=YDBVrr3JGeg
 - 2026-12-22 | Can smoke trigger fire sprinklers? | gh-template | Can Smoke Trigger Fire Sprinklers? Movies Lied #shorts | https://www.youtube.com/watch?v=43se6r1M_6E
+- 2026-12-22 | Why do freight trains carry tons of sand? | gh-template | Why Do Trains Carry Tons of Sand? The Secret #shorts | https://www.youtube.com/watch?v=45xOH56fDJo

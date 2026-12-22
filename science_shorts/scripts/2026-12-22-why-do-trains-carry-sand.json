@@ -1,0 +1,126 @@
+{
+ "topic": "Why do freight trains carry tons of sand?",
+ "category": "engineering",
+ "slug": "2026-12-22-why-do-trains-carry-sand",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚂",
+   "text": "WHY TRAINS CARRY TONS OF SAND",
+   "line": "Why does every massive freight train carry thousands of pounds of sand?",
+   "key": "sand"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚂",
+   "inner": "🪙",
+   "label": "TINY CONTACT PATCH",
+   "line": "A train wheel touches the steel rail on a spot only the size of a dime.",
+   "key": "dime"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🪙",
+    "label": "CONTACT PATCH",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🏋️",
+    "label": "WHEEL LOAD",
+    "value": 30000
+   },
+   "unit": "LBS",
+   "line": "Yet that tiny patch bears thirty thousand pounds of weight while hauling massive cargo.",
+   "key": "cargo"
+  },
+  {
+   "type": "myth",
+   "myth": "STEEL WHEELS NEVER SLIP",
+   "fact": "LEAVES AND RAIN MAKE ICE",
+   "line": "You might think steel grips steel, but rain or wet leaves turn tracks slick as ice.",
+   "key": "slick"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "📦",
+     "text": "DETECT SLIP"
+    },
+    {
+     "emoji": "💨",
+     "text": "BLAST AIR"
+    },
+    {
+     "emoji": "🏖️",
+     "text": "DROP SAND"
+    }
+   ],
+   "cues": [
+    "slip",
+    "air",
+    "sand"
+   ],
+   "line": "Sensors detect the slip, trigger high-pressure air, and blast coarse sand under the spinning wheels.",
+   "key": "spinning"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "3",
+   "unit": "X",
+   "label": "TRACTION BOOST",
+   "cue": "triples",
+   "line": "Crushed silica instantly bites into the steel, which nearly triples the train's pulling grip.",
+   "key": "triples"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛑",
+   "text": "TRAINS USE SAND TO BRAKE",
+   "line": "The craziest part? Trains also dump sand in emergency stops to avoid sliding past red signals.",
+   "key": "sliding"
+  },
+  {
+   "type": "cta",
+   "emoji": "🛤️",
+   "text": "DID YOU KNOW TRAINS USE SAND?",
+   "line": "So, did you know modern trains literally run on sand?",
+   "key": "sand"
+  }
+ ],
+ "sources": [
+  "Federal Railroad Administration",
+  "Union Pacific Railroad Technical Guides",
+  "American Society of Mechanical Engineers (ASME)"
+ ],
+ "youtube": {
+  "keyword": "why do trains carry sand",
+  "title": "Why Do Trains Carry Tons of Sand? The Secret #shorts",
+  "description": "Why do trains carry sand on the tracks? Inside every massive freight locomotive sits thousands of pounds of dry sand. Because steel train wheels contact the rail on an area no bigger than a dime, rain, ice, or wet leaves can cause severe wheel slip. Automated train sanding systems blast compressed air to drop silica grit right in front of the wheels, tripling traction and preventing runaway trains. Sources: Federal Railroad Administration, Union Pacific, ASME. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #trains #engineering #locomotive #science",
+  "hashtags": [
+   "trains",
+   "engineering",
+   "locomotive"
+  ],
+  "tags": [
+   "why do trains carry sand",
+   "train sanding system",
+   "how locomotives work",
+   "freight train secrets",
+   "train wheel friction",
+   "how trains stop",
+   "train physics",
+   "railroad engineering",
+   "steel wheel on steel rail",
+   "science shorts",
+   "what if",
+   "how things run",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected label 'CAR LOAD' to 'WHEEL LOAD' and aligned script line with wheel weight rather than conflating total train tonnage with the single contact patch load.",
+ "brand": "HOW THINGS RUN"
+}
