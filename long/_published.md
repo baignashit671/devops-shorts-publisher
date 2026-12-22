@@ -6,3 +6,4 @@
 - 2026-12-21 | falling through ice / cold shock, swim failure, self-rescue, rescue collapse | 8.2 min | What If You Fell Through the Ice? You Have 1 Minute | https://www.youtube.com/watch?v=u5SRSPB-3Ew
 - 2026-12-22 | falling into the Sun (Parker Solar Probe, corona, core) | 8.7 min | What If You Fell Into the Sun? It's Harder Than You Think | https://www.youtube.com/watch?v=BrIgZsL36fY
 - 2026-12-22 | 8 unreal places on earth that look fake (countdown) | 9.2 min | 8 Unreal Places on Earth That Look Fake | https://www.youtube.com/watch?v=5Yeac9298LE
+- 2026-12-22 | space without a spacesuit (vacuum exposure, ebullism, blackout, 90-second limit) | 8.6 min | Space Without a Spacesuit? What Happens in 90 Seconds | https://www.youtube.com/watch?v=S41KiK_hW40
