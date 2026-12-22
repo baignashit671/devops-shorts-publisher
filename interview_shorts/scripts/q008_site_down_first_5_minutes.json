@@ -1,0 +1,160 @@
+{
+  "slug": "q008_site_down_first_5_minutes",
+  "tag": "SRE · INTERVIEW Q8",
+  "title": "Site Down:",
+  "title_highlight": "First 5 Minutes?",
+  "steps": [
+    "Acknowledge",
+    "Mitigate",
+    "Triage"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Pager rings at 3 AM, checkout is down bleeding fifty grand a minute: walk me through your on-call incident response.",
+      "label": "Interview question",
+      "text": "Checkout is down at 3 AM: what are your first five minutes of incident triage?",
+      "highlight": [
+        "first five"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Outage Triage",
+        "meta": "sev: sev-1 critical",
+        "chart_label": "500 ERRORS / SEC",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "First acknowledge the page, verify user impact on dashboards, declare the incident Slack channel, then check recent Argo rollouts before touching code.",
+      "label": "First 5 Minutes",
+      "label_icon": "clock",
+      "items": [
+        {
+          "icon": "clock",
+          "tone": "info",
+          "title": "Ack Page",
+          "sub": "Halt pager escalation",
+          "cue": "acknowledge"
+        },
+        {
+          "icon": "chart",
+          "tone": "bad",
+          "title": "Verify Scope",
+          "sub": "Check error rate SLOs",
+          "cue": "dashboards"
+        },
+        {
+          "icon": "terminal",
+          "tone": "neutral",
+          "title": "Open Incident",
+          "sub": "Spin triage channel",
+          "cue": "incident"
+        },
+        {
+          "icon": "branch",
+          "tone": "warn",
+          "title": "Check Syncs",
+          "sub": "Inspect recent releases",
+          "cue": "rollouts"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I immediately query OpenTelemetry traces to isolate failing dependencies, then check recent GitOps syncs with Argo to see what changed.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ argocd app list --filter-health Degraded",
+        "  NAME          STATUS   HEALTH    SYNC",
+        "! payment-api   Synced   Degraded  Failed",
+        "$ argocd app rollback payment-api",
+        "+ payment-api rollback applied (Healthy)"
+      ],
+      "note": "Mitigate user pain before inspecting root cause",
+      "note_highlight": [
+        "Mitigate"
+      ],
+      "cues": [
+        "Argo"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Never debug in the dark; rollback or feature-flag off immediately to restore service, preserve logs for postmortem, and update executive status pages.",
+      "label": "Strong answer",
+      "title": "Prioritize MTTT over Root Cause",
+      "highlight": [
+        "MTTT"
+      ],
+      "points": [
+        "Roll back bad deployments immediately",
+        "Preserve traces and heap dumps for postmortem",
+        "Send regular status updates every 15 mins"
+      ],
+      "cues": [
+        "rollback",
+        "preserve",
+        "status"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Roll back first or hotfix live during Sev-1s? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Roll Back First Or Hotfix Live?",
+      "highlight": [
+        "Hotfix"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q9 · Pod Pending on Empty Nodes",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "on-call incident response",
+    "secondary": [
+      "production outage triage",
+      "site reliability engineering",
+      "devops incident management",
+      "argocd rollback"
+    ],
+    "title": "On-Call Incident Response: First 5 Minutes? #shorts",
+    "description": "What is your on-call incident response when production drops at 3 AM? Senior SREs prioritize mitigation over diagnosis during a Sev-1 production outage triage. Instead of live-debugging pods, immediately acknowledge the alert, verify user blast radius, and execute an ArgoCD rollback to restore SLOs. Keep stakeholders updated with structured incident communication while capturing telemetry for the postmortem. Subscribe for a new DevOps interview question every day.\n\n#shorts #sre #devops #devopsinterview",
+    "hashtags": [
+      "sre",
+      "devops"
+    ],
+    "tags": [
+      "on-call incident response",
+      "production outage triage",
+      "site reliability engineering",
+      "devops incident management",
+      "argocd rollback",
+      "incident response steps",
+      "how to handle production outage",
+      "sre interview questions",
+      "devops interview questions",
+      "opentelemetry",
+      "argocd",
+      "kubernetes on call",
+      "devops interview questions and answers",
+      "devops"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
