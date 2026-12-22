@@ -53,3 +53,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-22 | What happens if you breathe Moon dust? | gh-template | What Happens If You Breathe Moon Dust? It's Glass #shorts | https://www.youtube.com/watch?v=eMCXM5cmGXc
 - 2026-12-22 | Why did Apollo astronauts say the Moon smells like spent gunpowder? | gh-template | Why Does the Moon Smell Like Gunpowder? #shorts | https://www.youtube.com/watch?v=v3amKgXSjHo
 - 2026-12-22 | What if you fell into a giant sinkhole? | gh-template | What If You Fell Into A Sinkhole? The Hidden Danger #shorts | https://www.youtube.com/watch?v=I1jJTGqu8JA
+- 2026-12-22 | Tongue stuck to a frozen pole / metal steals heat, spit freezes, 84 pig tongues study: over half tore when pulled, use warm water | deep-dive | What If You Licked a Frozen Pole? Don't Pull #shorts | https://www.youtube.com/watch?v=hvM4z10Z7QY
