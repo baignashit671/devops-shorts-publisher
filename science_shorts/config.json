@@ -7,7 +7,7 @@
    3
   ]
  ],
- "paused": false,
+ "paused": true,
  "privacy": "public",
  "slots_et": [
   "20:30",
@@ -27,5 +27,6 @@
   "12:30"
  ],
  "_slots_help": "US Eastern publish times in priority order (first N per day by ramp). Videos upload private and YouTube publishes them at these times, so late GitHub crons don't matter. Kept clear of the Claude-made Shorts' times.",
- "_ramp_note": "2026-12-19: ramp stopped at 3 GitHub-made Shorts a day (more Shorts per day were splitting views; Claude-made deep-dive Shorts fell from ~1,200 to ~900 views at 24-48 h). The 3 go public at 11:30 AM, 5:30 PM and 8:30 PM ET, 1.5 h away from the Claude Shorts (10 AM, 1, 4, 7, 10 PM ET). To grow again later, add rows to 'ramp'."
+ "_ramp_note": "2026-12-19: ramp stopped at 3 GitHub-made Shorts a day (more Shorts per day were splitting views; Claude-made deep-dive Shorts fell from ~1,200 to ~900 views at 24-48 h). The 3 go public at 11:30 AM, 5:30 PM and 8:30 PM ET, 1.5 h away from the Claude Shorts (10 AM, 1, 4, 7, 10 PM ET). To grow again later, add rows to 'ramp'.",
+ "_pause_note": "2026-12-23: paused (GitHub-made Shorts fell to a median ~65 views at 24 h and were repeating topics). Set paused=false to resume."
 }
