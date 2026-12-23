@@ -1,0 +1,119 @@
+{
+ "topic": "What Happens If You Sleep With Contact Lenses In?",
+ "category": "body",
+ "slug": "2026-12-23-what-happens-if-you-sleep-with-contacts-in",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👁️",
+   "text": "SLEEPING IN CONTACT LENSES?",
+   "line": "What happens if you sleep with your contact lenses in your eyes?",
+   "key": "happens"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👁️",
+   "inner": "🦠",
+   "label": "Zero Oxygen Trap",
+   "line": "Your corneas have no blood vessels, so they breathe oxygen straight from the air.",
+   "key": "straight"
+  },
+  {
+   "type": "stat",
+   "emoji": "📉",
+   "value": "8",
+   "unit": "times",
+   "label": "Higher infection risk",
+   "line": "Slapping a piece of plastic over them overnight multiplies your risk of corneal ulcers up to eight times.",
+   "key": "multiplies"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔒",
+     "text": "Eyes shut"
+    },
+    {
+     "emoji": "🌵",
+     "text": "Lens dries"
+    },
+    {
+     "emoji": "🔪",
+     "text": "Cornea tears"
+    }
+   ],
+   "cues": [
+    "shut",
+    "dries",
+    "tears"
+   ],
+   "line": "When your eyelids close, the dry lens shrinks, gripping your eyeball and peeling away microscopic surface cells.",
+   "key": "microscopic"
+  },
+  {
+   "type": "myth",
+   "myth": "A quick nap is totally safe",
+   "fact": "Even a thirty minute snooze blocks oxygen",
+   "line": "Think a quick afternoon nap is harmless? Even a thirty minute snooze starves your cornea.",
+   "key": "afternoon"
+  },
+  {
+   "type": "meter",
+   "emoji": "🦠",
+   "label": "BACTERIA SURGE",
+   "value": 0.85,
+   "line": "Trapped warmth creates a breeding ground for cornea-destroying microbes that love dark spaces.",
+   "key": "breeding"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚠️",
+   "text": "Permanent blindness is possible",
+   "line": "The craziest part? Severe cases can permanently scar your vision, requiring a corneal transplant.",
+   "key": "permanently"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Ever fallen asleep in yours?",
+   "line": "So, have you ever fallen asleep in yours, or what happens if...",
+   "key": "happens"
+  }
+ ],
+ "sources": [
+  "American Academy of Ophthalmology",
+  "CDC Healthy Contact Lens Wear",
+  "Mayo Clinic"
+ ],
+ "youtube": {
+  "keyword": "sleeping in contact lenses",
+  "title": "What Happens If You Sleep With Contact Lenses In? #shorts",
+  "description": "What happens if you sleep with contact lenses in your eyes? Discover the hidden danger of oxygen starvation, bacteria growth, and why a simple nap can lead to serious corneal ulcers. Learn the science behind contact lens safety and how to protect your vision. Sources: American Academy of Ophthalmology, CDC. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #contacts #eyes #science",
+  "hashtags": [
+   "contacts",
+   "eyes",
+   "science"
+  ],
+  "tags": [
+   "sleeping in contact lenses",
+   "contact lens safety",
+   "can you sleep in contacts",
+   "corneal ulcer symptoms",
+   "eye health facts",
+   "what happens if",
+   "human body science",
+   "science shorts",
+   "curious universe",
+   "optometry facts",
+   "eye infection risks",
+   "contact lenses overnight",
+   "science channel",
+   "daily habits",
+   "what if"
+  ]
+ },
+ "factcheck": "Updated infection risk multiplier to 8x per CDC, replaced 'skin cells' with 'surface cells', removed sensationalist 'flesh eating' claim, and fixed 'full eye transplant' to 'corneal transplant'.",
+ "brand": "CURIOUS UNIVERSE"
+}
