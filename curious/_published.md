@@ -55,3 +55,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-22 | What if you fell into a giant sinkhole? | gh-template | What If You Fell Into A Sinkhole? The Hidden Danger #shorts | https://www.youtube.com/watch?v=I1jJTGqu8JA
 - 2026-12-22 | Tongue stuck to a frozen pole / metal steals heat, spit freezes, 84 pig tongues study: over half tore when pulled, use warm water | deep-dive | What If You Licked a Frozen Pole? Don't Pull #shorts | https://www.youtube.com/watch?v=hvM4z10Z7QY
 - 2026-12-23 | Why licking chapped lips actually makes them worse | gh-template | Why Licking Chapped Lips Makes Them Worse #shorts | https://www.youtube.com/watch?v=8UP6aEAdtuY
+- 2026-12-23 | What Happens If You Hold in Your Poop? | gh-template | What Happens If You Hold in Your Poop? The Gross Truth #shorts | https://www.youtube.com/watch?v=dC_iyZWLYNg

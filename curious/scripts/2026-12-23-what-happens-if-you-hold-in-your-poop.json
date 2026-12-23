@@ -1,0 +1,118 @@
+{
+ "topic": "What Happens If You Hold in Your Poop?",
+ "category": "body",
+ "slug": "2026-12-23-what-happens-if-you-hold-in-your-poop",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚽",
+   "text": "HOLDING IT IN?",
+   "line": "What actually happens to your body when you hold in your poop for way too long?",
+   "key": "actually"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🫁",
+   "inner": "colon",
+   "label": "water absorption factory",
+   "line": "Your colon keeps absorbing water hour after hour, making the waste harder and drier.",
+   "key": "absorbing"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": "5",
+   "unit": "feet",
+   "label": "waste storage zone",
+   "line": "By day three, that backup fills parts of your large intestine, which spans about five feet long.",
+   "key": "intestine"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "RECTAL STRETCH",
+   "value": 0.85,
+   "line": "Over time, rectal nerves can become less sensitive, which dulls the natural urge to go.",
+   "key": "sensitive"
+  },
+  {
+   "type": "myth",
+   "myth": "It completely dissolves away",
+   "fact": "It sits and packs tighter",
+   "line": "Many people mistakenly think trapped waste simply dissolves away inside your belly over time.",
+   "key": "mistakenly"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🤢",
+     "text": "severe cramps"
+    },
+    {
+     "emoji": "🤮",
+     "text": "bacterial buildup"
+    },
+    {
+     "emoji": "🏥",
+     "text": "bowel perforation"
+    }
+   ],
+   "cues": [
+    "cramps",
+    "buildup",
+    "tear"
+   ],
+   "line": "Keep waiting, and you risk severe abdominal cramps, bacterial overload, or even a dangerous bowel tear.",
+   "key": "abdominal"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚨",
+   "text": "Extreme impaction requires medical care",
+   "line": "The craziest part? Severe impaction can cause hard stool to get completely stuck, needing medical removal.",
+   "key": "impaction"
+  },
+  {
+   "type": "cta",
+   "emoji": "💩",
+   "text": "How long have you held it?",
+   "line": "So next time you feel the urge, just go, because holding it in?",
+   "key": "because"
+  }
+ ],
+ "sources": [
+  "NIH MedlinePlus",
+  "Cleveland Clinic",
+  "Mayo Clinic"
+ ],
+ "youtube": {
+  "keyword": "what happens if you hold your poop",
+  "title": "What Happens If You Hold in Your Poop? The Gross Truth #shorts",
+  "description": "What happens if you hold in your poop for days? Discover the gross biology behind fecal impaction, how your colon absorbs water, and the dangerous medical risks of ignoring nature's call. Learn what really happens inside your digestive system when you delay the inevitable. Sources: Cleveland Clinic, Mayo Clinic, NIH. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #biology #health #science",
+  "hashtags": [
+   "humanbody",
+   "biology",
+   "health",
+   "science"
+  ],
+  "tags": [
+   "what happens if you hold your poop",
+   "fecal impaction facts",
+   "digestive system science",
+   "what happens if you hold your bowels",
+   "colon health facts",
+   "human body mysteries",
+   "gross body facts",
+   "anatomy facts",
+   "medical science shorts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected colon length from 3 to 5 feet, updated water absorption wording, adjusted rectal nerve description for accuracy, and changed incorrect claim about waste moving back to the stomach to severe impaction requiring medical removal.",
+ "brand": "CURIOUS UNIVERSE"
+}
