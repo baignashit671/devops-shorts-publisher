@@ -188,3 +188,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-23 | Why don't fire hydrants freeze in winter? | gh-template | Why Don't Fire Hydrants Freeze? They're Empty #shorts | https://www.youtube.com/watch?v=wZ5Cg1dPtoo
 - 2026-12-23 | python constriction / Burmese python squeeze stops blood flow (2015 study), 19 ft Florida record, unwind from tail | deep-dive | What If a Python Squeezed You? It's Not Your Lungs #shorts | https://www.youtube.com/watch?v=piSPAKyr4FI
 - 2026-12-23 | grain bin entrapment / flowing grain quicksand | deep-dive | What If You Fell Into a Grain Bin? It's Quicksand #shorts | https://www.youtube.com/watch?v=peF9x8iGC8k
+- 2026-12-23 | stranded in Death Valley / 201F ground (1972), 134F air record, sweat + overheating, 2024 tourist third-degree burns on dunes | deep-dive | What If You Got Stranded in Death Valley? #shorts | https://www.youtube.com/watch?v=0Uec5MsbHpk
