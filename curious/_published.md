@@ -57,3 +57,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-23 | Why licking chapped lips actually makes them worse | gh-template | Why Licking Chapped Lips Makes Them Worse #shorts | https://www.youtube.com/watch?v=8UP6aEAdtuY
 - 2026-12-23 | What Happens If You Hold in Your Poop? | gh-template | What Happens If You Hold in Your Poop? The Gross Truth #shorts | https://www.youtube.com/watch?v=dC_iyZWLYNg
 - 2026-12-23 | What Happens If You Sleep With Contact Lenses In? | gh-template | What Happens If You Sleep With Contact Lenses In? #shorts | https://www.youtube.com/watch?v=9kz-HiIGPGA
+- 2026-12-23 | Why don't airplane tires explode on landing? | gh-template | Why Airplane Tires Don't Explode on Landing #shorts | https://www.youtube.com/watch?v=J7PZEuZp1yc

@@ -1,0 +1,127 @@
+{
+ "topic": "Why don't airplane tires explode on landing?",
+ "category": "engineering",
+ "slug": "2026-12-23-why-airplane-tires-dont-explode",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "✈️",
+   "text": "WHY JET TIRES DON'T EXPLODE",
+   "line": "Why don't airplane tires instantly explode when slamming onto the runway?",
+   "key": "explode"
+  },
+  {
+   "type": "stat",
+   "emoji": "🛞",
+   "value": "170",
+   "unit": "mph",
+   "label": "TOUCHDOWN SPEED",
+   "cue": "seventy",
+   "line": "A loaded jet hits concrete at one hundred seventy miles per hour.",
+   "key": "concrete"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "CAR TIRE",
+    "value": 32
+   },
+   "b": {
+    "emoji": "✈️",
+    "label": "JET TIRE",
+    "value": 200
+   },
+   "unit": "PSI",
+   "line": "Yet while your car tire holds thirty-two PSI, jet tires handle two hundred.",
+   "key": "handle"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛞",
+   "inner": "NITROGEN GAS",
+   "label": "ZERO MOISTURE",
+   "line": "They are reinforced with synthetic cords and pumped with pure nitrogen.",
+   "key": "nitrogen"
+  },
+  {
+   "type": "myth",
+   "myth": "AIRPLANE TIRES USE NORMAL AIR",
+   "fact": "PURE NITROGEN STOPS EXPLOSIONS",
+   "line": "Regular air holds oxygen and moisture, risking explosive autoignition and pressure spikes.",
+   "key": "autoignition"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "❄️",
+     "text": "PREVENTS FREEZING"
+    },
+    {
+     "emoji": "🔥",
+     "text": "BLOCKS FIRE"
+    },
+    {
+     "emoji": "⚡",
+     "text": "ABSORBS SHOCK"
+    }
+   ],
+   "cues": [
+    "altitude",
+    "fires",
+    "friction"
+   ],
+   "line": "Nitrogen prevents freezing at high altitude, suppresses fires, and survives brutal friction.",
+   "key": "friction"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🔌",
+   "text": "FUSE PLUGS MELT TO BLEED",
+   "line": "The craziest part? If brakes overheat, built-in thermal plugs melt to release pressure.",
+   "key": "plugs"
+  },
+  {
+   "type": "cta",
+   "emoji": "🛞",
+   "text": "EVER HAD A HARD LANDING?",
+   "line": "So the tire safely deflates instead of blowing up on the runway.",
+   "key": "deflates"
+  }
+ ],
+ "sources": [
+  "Federal Aviation Administration (FAA)",
+  "Boeing Commercial Airplanes Flight Operations",
+  "Goodyear Aviation Tire Care & Maintenance Manual"
+ ],
+ "youtube": {
+  "keyword": "why airplane tires don't explode",
+  "title": "Why Airplane Tires Don't Explode on Landing #shorts",
+  "description": "Why airplane tires don't explode on landing seems like a miracle when a massive commercial airliner slams onto the runway at high speed. The secret comes down to aerospace engineering. Jet tires are inflated to over two hundred PSI and filled with dry nitrogen instead of compressed air to prevent autoignition fires and pressure spikes. Even during extreme brake heat, special thermal fuse plugs melt to release tire pressure safely. Sources: FAA, Boeing, and Goodyear Aviation. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #aviation #engineering #airplanes #science",
+  "hashtags": [
+   "aviation",
+   "engineering",
+   "airplanes"
+  ],
+  "tags": [
+   "why airplane tires don't explode",
+   "airplane landing gear",
+   "how airplane tires work",
+   "airplane tire pressure",
+   "aviation engineering",
+   "why do planes use nitrogen in tires",
+   "boeing landing gear",
+   "aircraft maintenance",
+   "science shorts",
+   "what if",
+   "engineering marvels",
+   "flight physics",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected line 5 to reflect that nitrogen prevents oxygen autoignition and pressure spikes (not friction-flashed steam), and fixed line 7 from 'bleed air' (an engine term) to 'release pressure'.",
+ "brand": "CURIOUS UNIVERSE"
+}
