@@ -1,0 +1,161 @@
+{
+  "slug": "q009_kubernetes_requests_too_high_pending_pod",
+  "tag": "K8S · INTERVIEW Q9",
+  "title": "Why are pods pending",
+  "title_highlight": "Nodes look empty?",
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Why are our Kubernetes 1.3x pods stuck in Pending when your cluster nodes look completely empty of workloads?",
+      "label": "Interview question",
+      "text": "Kubernetes pods stuck in Pending while nodes look empty?",
+      "highlight": [
+        "Pending"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Pending Pods",
+        "meta": "ns: payments",
+        "chart_label": "CPU REQUESTS",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Most candidates only check node status. To debug this, review node allocatable resources, pod resource requests, daemonset overhead, and taints.",
+      "label": "Four root causes",
+      "label_icon": "layers",
+      "items": [
+        {
+          "icon": "chart",
+          "tone": "bad",
+          "title": "Node Allocatable",
+          "sub": "Exhausted by system overhead",
+          "cue": "allocatable"
+        },
+        {
+          "icon": "alert",
+          "tone": "warn",
+          "title": "Pod Requests",
+          "sub": "Over-provisioned cpu or memory",
+          "cue": "requests"
+        },
+        {
+          "icon": "gear",
+          "tone": "neutral",
+          "title": "DaemonSets",
+          "sub": "Consuming reserved node slice",
+          "cue": "daemonset"
+        },
+        {
+          "icon": "shield",
+          "tone": "info",
+          "title": "Node Taints",
+          "sub": "Blocking unscheduled pods",
+          "cue": "taints"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Inspect node capacity with describe node, check pending pod events, and verify allocatable cpu against total requests.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ kubectl describe node ip-10-0-1-42",
+        "  Allocated resources:",
+        "!   cpu: 3850m (96%)  memory: 15Gi (98%)",
+        "$ kubectl get pods --field-selector=status.phase=Pending",
+        "+ 0/4 nodes are available: 4 Insufficient cpu."
+      ],
+      "note": "Requests exceed node capacity despite empty workloads.",
+      "note_highlight": [
+        "capacity"
+      ],
+      "cues": [
+        "describe"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Pods stay pending because aggregate container requests exceed node allocatable memory or cpu, even if actual utilization is zero. Adjust container limits and rightsense your requests.",
+      "label": "Strong answer",
+      "title": "Fix pod resource requests",
+      "highlight": [
+        "exceed"
+      ],
+      "points": [
+        "Audit container resource requests for accuracy",
+        "Account for system daemon reservations on nodes",
+        "Use vertical pod autoscalers for recommendations"
+      ],
+      "cues": [
+        "aggregate",
+        "utilization",
+        "requests"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "How do you prevent over-provisioning across a large fleet? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "How do you prevent over-provisioning?",
+      "highlight": [
+        "over-provisioning"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q10 · shrink docker images with multi-stage",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "kubernetes pods pending",
+    "secondary": [
+      "kubernetes insufficient cpu",
+      "kubectl describe node",
+      "pod resource requests",
+      "kubernetes troubleshooting"
+    ],
+    "title": "Why Are Kubernetes Pods Pending On Empty Nodes? #shorts",
+    "description": "Why are your kubernetes pods stuck in pending when nodes look completely empty? This happens because aggregate container resource requests exceed node allocatable capacity, even if actual runtime utilization is zero. To fix this issue, audit your pod resource requests, account for system daemonset overhead, and use rightsizing tools. Subscribe for a new DevOps interview question every day.\n\n#shorts #kubernetes #devops #devopsinterview",
+    "hashtags": [
+      "kubernetes",
+      "devops"
+    ],
+    "tags": [
+      "kubernetes pods pending",
+      "kubernetes insufficient cpu",
+      "kubectl describe node",
+      "pod resource requests",
+      "kubernetes troubleshooting",
+      "kubernetes 1.30",
+      "kubernetes cluster management",
+      "devops interview questions",
+      "senior devops interview",
+      "kubernetes architecture",
+      "k8s pending pods",
+      "kubernetes interview questions",
+      "cloud engineering",
+      "devops interview questions and answers",
+      "sre interview questions"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
