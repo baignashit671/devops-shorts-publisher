@@ -59,3 +59,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-23 | What Happens If You Sleep With Contact Lenses In? | gh-template | What Happens If You Sleep With Contact Lenses In? #shorts | https://www.youtube.com/watch?v=9kz-HiIGPGA
 - 2026-12-23 | Why don't airplane tires explode on landing? | gh-template | Why Airplane Tires Don't Explode on Landing #shorts | https://www.youtube.com/watch?v=J7PZEuZp1yc
 - 2026-12-23 | stuck in car in snowstorm / stay with car, 10 min heat per hour, snow-blocked tailpipe carbon monoxide, I-95 2022 27 hours | deep-dive | Stuck in Your Car in a Snowstorm? Do This #shorts | https://www.youtube.com/watch?v=UKimsoHktfs
+- 2026-12-24 | What happens if you fall into a backyard trampoline pit? | gh-template | What Happens If You Fall Into a Trampoline Pit? #shorts | https://www.youtube.com/watch?v=r5CY0ENUaf8
