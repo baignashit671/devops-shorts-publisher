@@ -186,3 +186,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-22 | caught in a wildfire / Mann Gulch escape fire | deep-dive | What If You Got Caught in a Wildfire? #shorts | https://www.youtube.com/watch?v=SL8kUPksueM
 - 2026-12-23 | standing on Mars without a spacesuit | deep-dive | What If You Stood on Mars Without a Spacesuit? #shorts | https://www.youtube.com/watch?v=Ta2QrS28fcw
 - 2026-12-23 | Why don't fire hydrants freeze in winter? | gh-template | Why Don't Fire Hydrants Freeze? They're Empty #shorts | https://www.youtube.com/watch?v=wZ5Cg1dPtoo
+- 2026-12-23 | python constriction / Burmese python squeeze stops blood flow (2015 study), 19 ft Florida record, unwind from tail | deep-dive | What If a Python Squeezed You? It's Not Your Lungs #shorts | https://www.youtube.com/watch?v=piSPAKyr4FI
