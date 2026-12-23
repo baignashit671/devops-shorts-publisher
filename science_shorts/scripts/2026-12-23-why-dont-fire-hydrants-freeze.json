@@ -1,0 +1,126 @@
+{
+ "topic": "Why don't fire hydrants freeze in winter?",
+ "category": "engineering",
+ "slug": "2026-12-23-why-dont-fire-hydrants-freeze",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚒",
+   "text": "WHY DON'T FIRE HYDRANTS FREEZE?",
+   "line": "When freezing blizzards burst household pipes, roadside fire hydrants never freeze solid.",
+   "key": "burst"
+  },
+  {
+   "type": "myth",
+   "myth": "Hydrants are always full of water",
+   "fact": "Above ground, they are bone dry",
+   "line": "You might assume every fire hydrant is packed full of pressurized water.",
+   "key": "assume"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚰",
+   "inner": "air only",
+   "label": "DRY BARREL SYSTEM",
+   "line": "In cold regions, the cast iron barrel above ground is completely empty.",
+   "key": "empty"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": "8",
+   "unit": "FT",
+   "label": "VALVE DEPTH UNDERGROUND",
+   "cue": "eight",
+   "line": "The real water valve sits up to eight feet underground, below the frost line.",
+   "key": "eight"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "❄️",
+    "label": "SURFACE AIR",
+    "value": -10
+   },
+   "b": {
+    "emoji": "💧",
+    "label": "DEEP WATER",
+    "value": 50
+   },
+   "unit": "°F",
+   "line": "Earth's natural heat keeps that subterranean water at around fifty degrees, preventing ice.",
+   "key": "fifty"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔧",
+     "text": "Turn top nut"
+    },
+    {
+     "emoji": "🔩",
+     "text": "Push rod down"
+    },
+    {
+     "emoji": "🌊",
+     "text": "Release water"
+    }
+   ],
+   "cues": [
+    "Twisting",
+    "rod",
+    "releasing"
+   ],
+   "line": "Twisting the top nut drops a long steel rod, releasing pressurized water upward.",
+   "key": "steel"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🪨",
+   "text": "DRAINS AUTOMATICALLY INTO GRAVEL",
+   "line": "The coolest part? Shutting it triggers a drain hole, dumping leftover water into gravel.",
+   "key": "drain"
+  },
+  {
+   "type": "cta",
+   "emoji": "❄️",
+   "text": "DID YOU KNOW HYDRANTS ARE EMPTY?",
+   "line": "So next time you see a hydrant in snow, remember what's hiding underneath.",
+   "key": "underneath"
+  }
+ ],
+ "sources": [
+  "National Fire Protection Association (NFPA 291)",
+  "American Water Works Association (AWWA M17)",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "why fire hydrants dont freeze",
+  "title": "Why Don't Fire Hydrants Freeze? They're Empty #shorts",
+  "description": "Why don't fire hydrants freeze in winter? When subzero blizzards burst regular home plumbing, roadside hydrants continue working flawlessly. That is because northern cities install dry barrel hydrants where the visible barrel holds zero water. The actual valve is buried deep underground below the frost line, and closing the hydrant automatically empties the barrel into an underground gravel bed to prevent frozen pipes. Sources: NFPA, AWWA, Smithsonian Magazine. Subscribe to How Things Run for a new science Short every day.\n\n#shorts #engineering #science #howitworks",
+  "hashtags": [
+   "engineering",
+   "science",
+   "howitworks"
+  ],
+  "tags": [
+   "why fire hydrants dont freeze",
+   "how fire hydrants work",
+   "dry barrel fire hydrant",
+   "frozen pipes winter",
+   "fire hydrant engineering",
+   "why hydrants dont burst",
+   "how things run",
+   "infrastructure secrets",
+   "science shorts",
+   "what if",
+   "winter engineering marvels",
+   "firefighter equipment explained",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "HOW THINGS RUN"
+}
