@@ -1,0 +1,136 @@
+{
+ "topic": "What Happens If You Hold in a Cough?",
+ "category": "body",
+ "slug": "2026-12-24-what-happens-if-you-hold-in-a-cough",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "💨",
+   "text": "HOLDING IN A COUGH CAN BE RISKY",
+   "line": "What happens if you hold in a cough when your throat feels itchy?",
+   "key": "cough"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌪️",
+   "value": "100",
+   "unit": "mph",
+   "label": "Cough air speed",
+   "line": "A powerful cough blasts air out at speeds approaching one hundred miles per hour.",
+   "cue": "hundred",
+   "key": "powerful"
+  },
+  {
+   "type": "steps",
+   "emoji": "🛑",
+   "items": [
+    {
+     "emoji": "👄",
+     "text": "Close mouth"
+    },
+    {
+     "emoji": "🤏",
+     "text": "Pinch nose"
+    },
+    {
+     "emoji": "💥",
+     "text": "Trap pressure"
+    }
+   ],
+   "cues": [
+    "mouth",
+    "nose",
+    "pressure"
+   ],
+   "line": "If you clamp your mouth shut and pinch your nose, that sudden pressure has nowhere to go.",
+   "key": "pressure"
+  },
+  {
+   "type": "meter",
+   "emoji": "📊",
+   "label": "TRAPPED PRESSURE",
+   "value": 0.85,
+   "line": "Pressure spikes inside your chest to levels that can occasionally strain delicate tissues.",
+   "key": "Pressure"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🫁",
+    "label": "Normal breath",
+    "value": 2
+   },
+   "b": {
+    "emoji": "🚀",
+    "label": "Blocked cough",
+    "value": 15
+   },
+   "unit": "times",
+   "line": "Trapped air pushes up to fifteen times harder against your airways than a normal breath.",
+   "key": "Trapped"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦴",
+   "inner": "Strained airway wall",
+   "label": "Rare throat damage",
+   "line": "Rare medical cases show people straining their throat or popping small blood vessels in their eyes.",
+   "key": "straining"
+  },
+  {
+   "type": "myth",
+   "myth": "Holding coughs is harmless",
+   "fact": "It can occasionally cause minor strain",
+   "line": "Some think holding it in is polite, but it can rarely lead to unexpected physical strain.",
+   "key": "unexpected"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🤧",
+   "text": "Always let your cough out!",
+   "line": "The best advice? Doctors say you should always just cover your mouth and let it out.",
+   "key": "Doctors"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Have you ever held a cough?",
+   "line": "Have you ever held back a cough, and what happens when you finally let it out?",
+   "key": "happens"
+  }
+ ],
+ "sources": [
+  "NIH MedlinePlus",
+  "British Medical Journal Case Reports",
+  "Mayo Clinic"
+ ],
+ "youtube": {
+  "keyword": "what happens if you hold in a cough",
+  "title": "What Happens If You Hold in a Cough? The Surprising Truth #shorts",
+  "description": "What happens if you hold in a cough? Discover the science of trapped air pressure, airway strain, and why you should let natural reflexes happen. We explore everyday body mysteries. Sources: NIH, Mayo Clinic, BMJ. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #body #science #health",
+  "hashtags": [
+   "body",
+   "science",
+   "health"
+  ],
+  "tags": [
+   "what happens if you hold in a cough",
+   "holding in a cough",
+   "body facts",
+   "human body science",
+   "medical mysteries",
+   "cough pressure",
+   "what if",
+   "curious universe",
+   "science shorts",
+   "health facts",
+   "body reflexes",
+   "biology explained",
+   "adult science",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected cough speed from 500 mph (exaggeration) to ~100 mph, softened sensationalized medical claims about bursting airways to accurate rare strain/pressure risks.",
+ "brand": "CURIOUS UNIVERSE"
+}
