@@ -1,0 +1,162 @@
+{
+  "slug": "q010_docker_image_optimization_interview",
+  "tag": "DOCKER · INTERVIEW Q10",
+  "title": "Production image slow?",
+  "title_highlight": "Shrink 2GB Images?",
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Your production Kubernetes cluster is scaling slowly because your Docker image is 2GB; how do you optimize it?",
+      "label": "Interview question",
+      "text": "Optimize a 2GB Docker image for production Kubernetes?",
+      "highlight": [
+        "2GB",
+        "optimize"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Image Optimization",
+        "meta": "ns: payments",
+        "chart_label": "IMAGE SIZE / MB",
+        "trend": "down"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We evaluate four options: first, removing build dependencies; second, using alpine base images; third, implementing multi-stage builds; and finally, switching to distroless images for security.",
+      "label": "Optimization paths",
+      "label_icon": "layers",
+      "items": [
+        {
+          "icon": "x",
+          "tone": "bad",
+          "title": "Build deps",
+          "sub": "Remove bloat",
+          "cue": "dependencies"
+        },
+        {
+          "icon": "shield",
+          "tone": "info",
+          "title": "Alpine base",
+          "sub": "Small footprint",
+          "cue": "alpine"
+        },
+        {
+          "icon": "bolt",
+          "tone": "good",
+          "title": "Multi-stage",
+          "sub": "Isolate layers",
+          "cue": "multi-stage"
+        },
+        {
+          "icon": "lock",
+          "tone": "good",
+          "title": "Distroless",
+          "sub": "Minimal runtime",
+          "cue": "distroless"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We use multi-stage builds to compile in a heavy container, then copy only the binary into a distroless runtime, stripping everything else for speed.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ docker build -t app:v1 .",
+        "  Step 1/5 : FROM golang:1.23 AS build",
+        "! Step 5/5 : FROM gcr.io/distroless/static",
+        "$ docker images | grep app",
+        "+ app:v1 24MB"
+      ],
+      "note": "Copy only the binary to distroless.",
+      "note_highlight": [
+        "binary"
+      ],
+      "cues": [
+        "copy"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Multi-stage builds prevent build-time artifacts from leaking into production, while distroless reduces the attack surface significantly, resulting in faster cold starts and improved security posture.",
+      "label": "Strong answer",
+      "title": "Production Ready Optimization",
+      "highlight": [
+        "distroless"
+      ],
+      "points": [
+        "Separate build and runtime environments",
+        "Remove shell and package managers",
+        "Drastically reduce container size"
+      ],
+      "cues": [
+        "distroless",
+        "artifacts",
+        "security"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "How do you handle secrets in your multi-stage builds? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Handle secrets in multi-stage?",
+      "highlight": [
+        "secrets"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q11 · Terraform state lock fix",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "optimize docker image",
+    "secondary": [
+      "multi-stage builds",
+      "distroless images",
+      "kubernetes performance",
+      "container security"
+    ],
+    "title": "How To Optimize Docker Images For Production #shorts",
+    "description": "How do you optimize a 2GB Docker image for production? We solve this by using multi-stage builds to isolate the compilation environment and distroless images to strip away unnecessary binaries. This approach reduces image size from gigabytes to megabytes, significantly improving Kubernetes cold start times and hardening your security posture. By removing shells and package managers, you minimize the surface area for vulnerabilities in your production clusters. Subscribe for a new DevOps interview question every day.\n\n#shorts #docker #kubernetes #devopsinterview #devops",
+    "hashtags": [
+      "docker",
+      "kubernetes"
+    ],
+    "tags": [
+      "optimize docker image",
+      "multi-stage builds",
+      "distroless images",
+      "kubernetes performance",
+      "container security",
+      "multi-stage docker build",
+      "docker security best practices",
+      "container optimization",
+      "devops interview questions",
+      "dockerfile optimization",
+      "how to shrink docker images",
+      "kubernetes cold start",
+      "devops engineering",
+      "cloud native development",
+      "production docker"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}

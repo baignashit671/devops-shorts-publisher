@@ -6,3 +6,4 @@ CMD vs ENTRYPOINT in 45 seconds
 AWS EC2 unreachable over SSH — security groups, NACLs and route tables
 On-call incident: the website is down — your first 5 minutes
 Kubernetes requests too high — pods Pending while nodes look empty
+Docker image is 2 GB — shrink it with multi-stage builds and distroless
