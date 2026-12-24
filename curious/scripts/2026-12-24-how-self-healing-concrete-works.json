@@ -1,0 +1,129 @@
+{
+ "topic": "How do self-healing concrete roads work?",
+ "category": "engineering",
+ "slug": "2026-12-24-how-self-healing-concrete-works",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🛣️",
+   "text": "CONCRETE THAT HEALS ITSELF?",
+   "line": "Can concrete actually fix its own cracks without a single worker?",
+   "key": "fix"
+  },
+  {
+   "type": "stat",
+   "emoji": "🦠",
+   "value": "200",
+   "unit": "years",
+   "label": "bacteria lifespan in stone",
+   "cue": "two hundred",
+   "line": "Scientists mix dormant bacteria spores into the concrete mix, where they can survive for up to two hundred years.",
+   "key": "survive"
+  },
+  {
+   "type": "zoom",
+   "emoji": "💧",
+   "inner": "bacteria and food",
+   "label": "sleeping inside capsules",
+   "line": "They sit dormant inside protective capsules alongside a calcium lactate food supply.",
+   "key": "protective"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌧️",
+     "text": "water enters"
+    },
+    {
+     "emoji": "🍔",
+     "text": "bacteria eat"
+    },
+    {
+     "emoji": "🪨",
+     "text": "limestone forms"
+    }
+   ],
+   "cues": [
+    "rainwater",
+    "food",
+    "limestone"
+   ],
+   "line": "When water seeps into a crack, the bacteria wake up, consume the nutrients, and produce limestone to seal the gap.",
+   "key": "wake"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "⏳",
+    "label": "standard fix",
+    "value": 5
+   },
+   "b": {
+    "emoji": "✨",
+    "label": "bio concrete",
+    "value": 30
+   },
+   "unit": "days",
+   "line": "While normal cracks can worsen, this biological process seals small cracks within a few weeks.",
+   "key": "seals"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🏗️",
+   "text": "BRIDGES THAT FIX THEMSELVES",
+   "line": "This technology could significantly reduce long-term maintenance costs for concrete structures.",
+   "key": "significantly"
+  },
+  {
+   "type": "meter",
+   "emoji": "💰",
+   "label": "INFRASTRUCTURE SAVINGS",
+   "value": 0.85,
+   "line": "So future infrastructure might require less manual intervention, meaning",
+   "key": "infrastructure"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "Would you drive on self-healing roads?",
+   "line": "Would you trust a bridge reinforced by biological processes to hold your car?",
+   "key": "trust"
+  }
+ ],
+ "sources": [
+  "Delft University of Technology",
+  "American Society of Civil Engineers",
+  "National Science Foundation"
+ ],
+ "youtube": {
+  "keyword": "how self-healing concrete works",
+  "title": "How Self-Healing Concrete Works (With Bacteria) #shorts",
+  "description": "How do self-healing concrete roads work? Discover the engineering of bio-concrete embedded with limestone-producing bacteria that seal cracks automatically when water enters. This material could help maintain infrastructure and reduce maintenance needs. Sources: TU Delft, ASCE, NSF. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #science #technology",
+  "hashtags": [
+   "engineering",
+   "science",
+   "technology"
+  ],
+  "tags": [
+   "how self-healing concrete works",
+   "how self healing concrete works",
+   "self healing concrete",
+   "bio concrete",
+   "engineering marvels",
+   "infrastructure technology",
+   "how things work",
+   "civil engineering",
+   "science shorts",
+   "curious universe",
+   "what if",
+   "concrete bacteria",
+   "future technology",
+   "road repair",
+   "science facts"
+  ]
+ },
+ "factcheck": "Clarified that it seals small cracks, removed exaggerated claims about 'millions' and 'overnight' repair.",
+ "brand": "CURIOUS UNIVERSE"
+}
