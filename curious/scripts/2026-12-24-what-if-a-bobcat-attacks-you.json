@@ -1,0 +1,129 @@
+{
+ "topic": "What happens if a bobcat attacks you?",
+ "category": "nature",
+ "slug": "2026-12-24-what-if-a-bobcat-attacks-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐈",
+   "text": "BOBCAT ATTACK: WHAT DO YOU DO?",
+   "line": "What happens if a bobcat attacks you in your own backyard?",
+   "key": "backyard"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "30",
+   "unit": "mph",
+   "label": "explosive top speed",
+   "cue": "thirty",
+   "line": "These stocky cats can hit thirty miles per hour in a short sprint.",
+   "key": "stocky"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🐕",
+    "label": "Large Dog",
+    "value": 40
+   },
+   "b": {
+    "emoji": "🐈",
+    "label": "Bobcat",
+    "value": 30
+   },
+   "unit": "lbs",
+   "label": "average adult weight",
+   "line": "Weighing up to thirty pounds, they look small, but their muscle is pure spring steel.",
+   "key": "Weighing"
+  },
+  {
+   "type": "myth",
+   "myth": "Play dead like a grizzly",
+   "fact": "Fight back and make huge noise",
+   "line": "Never play dead like you would with a giant grizzly bear.",
+   "key": "grizzly"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛡️",
+     "text": "Stand tall"
+    },
+    {
+     "emoji": "🗣️",
+     "text": "Yell loudly"
+    },
+    {
+     "emoji": "🪵",
+     "text": "Throw sticks"
+    }
+   ],
+   "cues": [
+    "tall",
+    "loudly",
+    "sticks"
+   ],
+   "line": "If one approaches, stand tall, yell loudly, and throw sticks to deter it.",
+   "key": "approaches"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "RABIES RISK",
+   "value": 0.85,
+   "line": "Unprovoked attacks usually mean rabies, which makes every bite a medical emergency.",
+   "key": "Unprovoked"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🐾",
+   "text": "They rarely attack unless cornered",
+   "line": "They truly want to avoid humans and rarely attack unless cornered.",
+   "key": "cornered"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌲",
+   "text": "Have you ever seen a wild bobcat?",
+   "line": "Have you ever seen a wild bobcat? Let us know below, because",
+   "key": "because"
+  }
+ ],
+ "sources": [
+  "US Fish and Wildlife Service",
+  "NPS",
+  "CDC Rabies Guidelines"
+ ],
+ "youtube": {
+  "keyword": "what if a bobcat attacks you",
+  "title": "What If a Bobcat Attacked You? (Survival Guide) #shorts",
+  "description": "What if a bobcat attacks you? Discover how fast these wild felines run, what to do if you encounter one, and why unprovoked attacks carry a high risk of rabies. Learn safety tips for wildlife encounters in North America. Sources: USFWS, CDC. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #bobcat #wildlife #survival #science",
+  "hashtags": [
+   "bobcat",
+   "wildlife",
+   "survival"
+  ],
+  "tags": [
+   "what if a bobcat attacks you",
+   "bobcat attack survival",
+   "wild cat attack",
+   "bobcat speed",
+   "animal attacks usa",
+   "wildlife safety",
+   "bobcat behavior",
+   "rabies risk",
+   "nature facts",
+   "outdoor survival tips",
+   "predator encounter",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
