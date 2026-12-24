@@ -62,3 +62,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-24 | What happens if you fall into a backyard trampoline pit? | gh-template | What Happens If You Fall Into a Trampoline Pit? #shorts | https://www.youtube.com/watch?v=r5CY0ENUaf8
 - 2026-12-24 | How do self-healing concrete roads work? | gh-template | How Self-Healing Concrete Works (With Bacteria) #shorts | https://www.youtube.com/watch?v=q7s_hmgLXec
 - 2026-12-24 | What Happens If You Hold in a Cough? | gh-template | What Happens If You Hold in a Cough? The Surprising Truth #shorts | https://www.youtube.com/watch?v=plgCGfZ_0io
+- 2026-12-24 | What Happens If You Fall Into a Bog? | gh-template | What Happens If You Fall Into a Bog? #shorts | https://www.youtube.com/watch?v=v768sSTyKOQ
