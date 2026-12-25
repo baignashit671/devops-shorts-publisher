@@ -1,0 +1,117 @@
+{
+ "topic": "Why are train tracks set on fire in winter?",
+ "category": "engineering",
+ "slug": "2026-12-25-why-are-train-tracks-on-fire",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "text": "WHY ARE TRAIN TRACKS ON FIRE?",
+   "line": "Every winter, why does Chicago literally set its train tracks on fire?",
+   "key": "fire"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚆",
+   "inner": "frozen metal switch points",
+   "label": "FROZEN RAIL SWITCH",
+   "line": "When temperatures plummet, steel contracts and railroad switches can freeze solid.",
+   "key": "contracts"
+  },
+  {
+   "type": "stat",
+   "emoji": "❄️",
+   "value": "0.25",
+   "unit": "in",
+   "label": "ICE TO JAM SWITCH",
+   "cue": "quarter",
+   "line": "Even a quarter inch of ice and snow can jam the tracks and paralyze the transit system.",
+   "key": "jam"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "❄️",
+     "text": "ICE JAMS SWITCH"
+    },
+    {
+     "emoji": "🔥",
+     "text": "GAS HEATERS IGNITE"
+    },
+    {
+     "emoji": "🚆",
+     "text": "TRAINS MOVE FREELY"
+    }
+   ],
+   "cues": [
+    "spark",
+    "burners",
+    "melt"
+   ],
+   "line": "So rail crews use gas-fed heaters right alongside the steel to melt the buildup.",
+   "key": "alongside"
+  },
+  {
+   "type": "myth",
+   "myth": "FLAMES MELT STEEL RAILS",
+   "fact": "CONTROLLED HEAT PREVENTS JAM",
+   "line": "People think the rails might melt, but these flames are strictly controlled.",
+   "key": "controlled"
+  },
+  {
+   "type": "meter",
+   "emoji": "🔥",
+   "label": "PASSENGER DANGER",
+   "value": 0.05,
+   "line": "Believe it or not, commuter trains roll directly over the gas-fed flames.",
+   "key": "commuter"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚂",
+   "text": "TRAINS SAFELY CROSS FLAMES",
+   "line": "The cool part? Steel rails conduct heat away quickly, making the controlled process safe.",
+   "key": "safe"
+  },
+  {
+   "type": "cta",
+   "emoji": "🔥",
+   "text": "WOULD YOU RIDE THROUGH FLAMES?",
+   "line": "Would you sit inside a train rolling over open fire?",
+   "key": "fire"
+  }
+ ],
+ "sources": [
+  "Metra Commuter Rail Safety Bulletin",
+  "Scientific American",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "why train tracks on fire",
+  "title": "Why Are Train Tracks Set on Fire in Winter? #shorts",
+  "description": "Why are train tracks set on fire during freezing winters? In freezing cities like Chicago, railroad switches can jam with just a layer of packed ice. Crews ignite gas-fed switch heaters directly along the rails to melt snow and keep trains running. Surprisingly, commuter trains can safely roll right over the open flames. Sources: Metra, Scientific American, Smithsonian Magazine. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #trains #science",
+  "hashtags": [
+   "engineering",
+   "trains",
+   "science"
+  ],
+  "tags": [
+   "why train tracks on fire",
+   "chicago train tracks fire",
+   "burning train tracks",
+   "railroad switch heater",
+   "metra fire tracks",
+   "winter train engineering",
+   "why do they burn train tracks",
+   "how trains run in winter",
+   "science shorts",
+   "curious universe",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Replaced scientifically inaccurate claim about diesel fuel ignition with accurate explanation of steel heat conduction.",
+ "brand": "CURIOUS UNIVERSE"
+}
