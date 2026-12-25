@@ -1,0 +1,162 @@
+{
+  "slug": "q011_terraform_state_lock_error_fix",
+  "tag": "TERRAFORM · INTERVIEW Q11",
+  "title": "Terraform state lock",
+  "title_highlight": "Lock Error Fix?",
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "How do you handle a stubborn Terraform state lock error blocking the team pipeline right before deploy?",
+      "label": "Interview question",
+      "text": "How do you fix a Terraform state lock error?",
+      "highlight": [
+        "state",
+        "lock"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "State Lock",
+        "meta": "ns: terraform-prod",
+        "chart_label": "LOCK / FAIL",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "First, I identify if the lock is orphaned. Then I check the locking backend, inspect the lock ID, and verify no active run.",
+      "label": "State triage flow",
+      "label_icon": "lock",
+      "items": [
+        {
+          "icon": "alert",
+          "tone": "bad",
+          "title": "Orphaned lock",
+          "sub": "Process crashed mid-apply",
+          "cue": "orphaned"
+        },
+        {
+          "icon": "cloud",
+          "tone": "info",
+          "title": "Backend check",
+          "sub": "DynamoDB or GCS table",
+          "cue": "backend"
+        },
+        {
+          "icon": "terminal",
+          "tone": "warn",
+          "title": "Inspect ID",
+          "sub": "Grab exact lock string",
+          "cue": "lock"
+        },
+        {
+          "icon": "shield",
+          "tone": "good",
+          "title": "Verify run",
+          "sub": "Confirm CI is not running",
+          "cue": "active"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I force unlock the state using the specific lock ID after confirming no other engineer is applying changes.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ terraform apply",
+        "  Acquiring state lock...",
+        "! Error: State locked by another process",
+        "$ terraform force-unlock 17123456-7890",
+        "+ State lock released successfully"
+      ],
+      "note": "Never force unlock without checking team activity.",
+      "note_highlight": [
+        "Never"
+      ],
+      "cues": [
+        "unlock"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "I run force unlock with the exact ID, enforce strict CI PR checks, and add TTL timeouts to remote backends to prevent stale locks.",
+      "label": "Strong answer",
+      "title": "Safe unlock and prevention",
+      "highlight": [
+        "unlock"
+      ],
+      "points": [
+        "Run force-unlock with the exact lock ID",
+        "Ensure no CI agent is actually running",
+        "Configure backend timeouts for stale locks"
+      ],
+      "cues": [
+        "unlock",
+        "running",
+        "timeouts"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "What if your Linux server disk is at one hundred percent? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Disk full fix?",
+      "highlight": [
+        "disk"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q12 · Linux server disk 100% full",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "terraform state lock error fix",
+    "secondary": [
+      "terraform force unlock",
+      "terraform backend lock",
+      "resolve terraform lock",
+      "devops interview questions"
+    ],
+    "title": "How To Fix Terraform State Lock Error In CI CD #shorts",
+    "description": "How do you fix a terraform state lock error during a team deployment? When a pipeline crashes, it leaves an orphaned state lock in your backend. You must inspect the lock ID, verify no active CI runs exist, and safely run terraform force unlock. Subscribe for a new DevOps interview question every day.\n\n#shorts #terraform #devops #devopsinterview",
+    "hashtags": [
+      "terraform",
+      "devops"
+    ],
+    "tags": [
+      "terraform state lock error fix",
+      "terraform force unlock",
+      "terraform backend lock",
+      "resolve terraform lock",
+      "devops interview questions",
+      "terraform troubleshooting",
+      "opentofu state lock",
+      "terraform pipeline error",
+      "ci cd pipeline terraform",
+      "senior devops interview",
+      "infrastructure as code",
+      "aws terraform lock",
+      "terraform state management",
+      "devops engineer interview",
+      "devops interview questions and answers"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
