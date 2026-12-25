@@ -1,0 +1,127 @@
+{
+ "topic": "How do skyscrapers survive earthquakes?",
+ "category": "engineering",
+ "slug": "2026-12-25-how-skyscrapers-survive-earthquakes",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏢",
+   "text": "HOW DO SKYSCRAPERS SURVIVE EARTHQUAKES?",
+   "line": "How do massive skyscrapers survive violent earthquakes without snapping in half?",
+   "key": "survive"
+  },
+  {
+   "type": "stat",
+   "emoji": "🏗️",
+   "value": "700",
+   "unit": "tons",
+   "label": "Tuned Mass Damper",
+   "line": "Inside buildings like Taipei One Hundred hangs a seven hundred ton steel pendulum.",
+   "cue": "seven",
+   "key": "buildings"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌍",
+     "text": "ground shakes"
+    },
+    {
+     "emoji": "⚖️",
+     "text": "pendulum swings"
+    },
+    {
+     "emoji": "🛡️",
+     "text": "force cancels"
+    }
+   ],
+   "line": "When the ground shakes, this giant weight swings the exact opposite direction to help stabilize the structure.",
+   "cues": [
+    "shakes",
+    "swings",
+    "cancel"
+   ],
+   "key": "direction"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "📏",
+    "label": "Sway distance",
+    "value": 5.0
+   },
+   "b": {
+    "emoji": "📏",
+    "label": "Safety buffer",
+    "value": 4.0
+   },
+   "unit": "feet",
+   "line": "The top of the tower can sway up to five feet during a massive storm or tremor.",
+   "key": "massive"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚡",
+   "label": "ENERGY DISSIPATION",
+   "value": 0.9,
+   "line": "Hydraulic pistons attached to the pendulum absorb and convert much of that kinetic energy into heat.",
+   "cue": "heat",
+   "key": "Hydraulic"
+  },
+  {
+   "type": "myth",
+   "myth": "Buildings are completely rigid",
+   "fact": "They are designed to sway",
+   "line": "People think buildings stay rigid, but they sway.",
+   "key": "buildings"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🔍",
+   "text": "THEY RIDE THE WAVE",
+   "line": "The craziest part is that instead of fighting the earthquake completely, the skyscraper is engineered to flex with it.",
+   "key": "earthquake"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "COULD YOU WORK ON THE 100TH FLOOR?",
+   "line": "Could you work on the one hundredth floor during a major earthquake? Let us know below.",
+   "key": "floor"
+  }
+ ],
+ "sources": [
+  "ASCE",
+  "Smithsonian Magazine",
+  "Popular Mechanics"
+ ],
+ "youtube": {
+  "keyword": "how skyscrapers survive earthquakes",
+  "title": "How Do Skyscrapers Survive Earthquakes? #shorts",
+  "description": "How do skyscrapers survive earthquakes without snapping? Discover the secret engineering marvels like tuned mass dampers and flexible steel frames that keep massive towers standing during severe seismic activity. Learn how buildings sway and absorb kinetic energy. Sources: ASCE, Smithsonian Magazine, Popular Mechanics. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #architecture #science",
+  "hashtags": [
+   "engineering",
+   "architecture",
+   "science"
+  ],
+  "tags": [
+   "how skyscrapers survive earthquakes",
+   "tuned mass damper",
+   "skyscraper earthquake safety",
+   "engineering marvels",
+   "how things work",
+   "seismic design",
+   "taipei 101 damper",
+   "tall buildings engineering",
+   "earthquake physics",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected minor mechanical wording regarding pendulum dampening and force cancellation accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}

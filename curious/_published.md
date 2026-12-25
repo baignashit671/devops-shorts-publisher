@@ -68,3 +68,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-25 | What happens if you drop your phone in space? | gh-template | What Happens If You Drop Your Phone in Space? #shorts | https://www.youtube.com/watch?v=kspH8FFVKc8
 - 2026-12-25 | What Should You Do If a Black Bear Charges You? | gh-template | What If a Black Bear Charges You? #shorts | https://www.youtube.com/watch?v=ulhmUNpjg1E
 - 2026-12-25 | What Happens If You Step on a Cone Snail? | gh-template | What Happens If You Step on a Cone Snail? Deadly Venom #shorts | https://www.youtube.com/watch?v=L0bSfxWI5vI
+- 2026-12-25 | How do skyscrapers survive earthquakes? | gh-template | How Do Skyscrapers Survive Earthquakes? #shorts | https://www.youtube.com/watch?v=7ZOifHK0Lwk
