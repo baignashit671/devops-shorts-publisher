@@ -1,0 +1,118 @@
+{
+ "topic": "What happens if you drop your phone in space?",
+ "category": "space",
+ "slug": "2026-12-25-what-happens-if-you-drop-your-phone-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📱",
+   "text": "WHAT IF YOU DROP YOUR PHONE IN SPACE?",
+   "line": "WHAT IF YOU DROP YOUR PHONE IN SPACE?",
+   "key": "PHONE"
+  },
+  {
+   "type": "stat",
+   "emoji": "🛰️",
+   "value": "17500",
+   "unit": "mph",
+   "label": "Orbital Speed",
+   "cue": "thousand",
+   "line": "It does not drop; it travels at seventeen thousand five hundred miles per hour.",
+   "key": "seventeen"
+  },
+  {
+   "type": "zoom",
+   "emoji": "📱",
+   "inner": "💥",
+   "label": "Space Debris Impact",
+   "line": "At that blinding speed, even tiny glass shards can destroy operational satellites.",
+   "key": "operational"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌬️",
+     "text": "low drag"
+    },
+    {
+     "emoji": "🔄",
+     "text": "months in orbit"
+    },
+    {
+     "emoji": "☄️",
+     "text": "space bullet"
+    }
+   ],
+   "cues": [
+    "drag",
+    "orbit",
+    "bullet"
+   ],
+   "line": "With minimal atmospheric drag to slow it, it circles Earth for months before burning up.",
+   "key": "months"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "COLLISION HAZARD",
+   "value": 0.9,
+   "line": "This creates an extreme collision hazard for astronauts and future space missions.",
+   "key": "astronauts"
+  },
+  {
+   "type": "myth",
+   "myth": "it falls straight down",
+   "fact": "it stays in orbit",
+   "line": "You might think it plummets straight down, but orbital speed keeps it circling.",
+   "key": "plummets"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🔥",
+   "text": "YOUR PHONE BECOMES A SPACE BULLET",
+   "line": "YOUR PHONE BECOMES A SPACE BULLET",
+   "key": "BECOMES"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Would you risk your phone on a spacewalk?",
+   "line": "Would you risk your phone on a spacewalk?",
+   "key": "spacewalk"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "ESA Space Debris Office"
+ ],
+ "youtube": {
+  "keyword": "what happens if you drop your phone in space",
+  "title": "What Happens If You Drop Your Phone in Space? #shorts",
+  "description": "What happens if you drop your phone in space? If an astronaut drops a smartphone outside the International Space Station, it does not plummet straight down. Instead, it orbits at seventeen thousand five hundred miles per hour for months before burning up, acting as dangerous space debris. Learn the orbital physics behind dropped objects on a spacewalk. Sources: NASA, ESA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "what happens if you drop your phone in space",
+   "space debris orbit speed",
+   "dropping items from iss",
+   "spacewalk physics",
+   "what if space",
+   "science shorts",
+   "curious universe",
+   "orbital mechanics",
+   "space station hazards",
+   "lost in space object",
+   "fastest falling phone",
+   "nasa space junk",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected the claim that a dropped phone orbits indefinitely; residual atmospheric drag in Low Earth Orbit deorbits small objects within months.",
+ "brand": "CURIOUS UNIVERSE"
+}
