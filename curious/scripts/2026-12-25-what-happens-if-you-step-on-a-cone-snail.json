@@ -1,0 +1,118 @@
+{
+ "topic": "What Happens If You Step on a Cone Snail?",
+ "category": "nature",
+ "slug": "2026-12-25-what-happens-if-you-step-on-a-cone-snail",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐌",
+   "text": "CONE SNAIL STING IS DEADLY",
+   "line": "What happens if you accidentally step on a cone snail while walking on the beach?",
+   "key": "step"
+  },
+  {
+   "type": "stat",
+   "emoji": "💉",
+   "value": "100",
+   "unit": "%",
+   "label": "Fatal without antivenom",
+   "cue": "hundred",
+   "line": "These colorful shells look harmless, but their venom is one hundred percent lethal if left untreated.",
+   "key": "untreated"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🐚",
+   "inner": "harpoon tooth",
+   "label": "Modified tooth acts as a dart",
+   "line": "Inside that shell lives a tiny predator that fires a venomous harpoon tooth straight through thick gloves.",
+   "key": "predator"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⚡",
+     "text": "Instant numbness"
+    },
+    {
+     "emoji": "👁️",
+     "text": "Blurred vision"
+    },
+    {
+     "emoji": "🛑",
+     "text": "Respiratory paralysis"
+    }
+   ],
+   "cues": [
+    "numbness",
+    "vision",
+    "paralysis"
+   ],
+   "line": "The sting causes instant numbness, spreading blurred vision, and fast respiratory paralysis.",
+   "key": "respiratory"
+  },
+  {
+   "type": "meter",
+   "emoji": "☠️",
+   "label": "TOXIN SPEED",
+   "value": 0.95,
+   "line": "Conotoxins block your nerve signals faster than you can blink.",
+   "key": "Conotoxins"
+  },
+  {
+   "type": "myth",
+   "myth": "Gloves protect your hand",
+   "fact": "Teeth pierce thick leather",
+   "line": "Many beachgoers think thick fabric protects them, but those harpoons pierce heavy leather like paper.",
+   "key": "beachgoers"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🏥",
+   "text": "There is no antivenom available",
+   "line": "The craziest part? There is actually no specific antivenom, so doctors just keep you breathing until the toxin wears off.",
+   "key": "antivenom"
+  },
+  {
+   "type": "cta",
+   "emoji": "🏖️",
+   "text": "Would you pick up shells now?",
+   "line": "Would you ever pick up a live shell after knowing that?",
+   "key": "knowing"
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine",
+  "National Institutes of Health",
+  "Australian Institute of Marine Science"
+ ],
+ "youtube": {
+  "keyword": "cone snail sting",
+  "title": "What Happens If You Step on a Cone Snail? Deadly Venom #shorts",
+  "description": "What happens if you step on a cone snail? These beautiful ocean shells hide a deadly weapon. Discover how the cone snail uses a harpoon tooth and powerful conotoxins to paralyze prey, and why there is no specific antivenom for humans. Sources: Smithsonian, NIH. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #conesnail #ocean #animals #science",
+  "hashtags": [
+   "conesnail",
+   "ocean",
+   "animals"
+  ],
+  "tags": [
+   "cone snail sting",
+   "what happens if you step on a cone snail",
+   "deadly sea animals",
+   "most venomous animals",
+   "ocean dangers",
+   "marine biology",
+   "conotoxin",
+   "ocean facts",
+   "wildlife facts",
+   "dangerous creatures",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "brand": "CURIOUS UNIVERSE"
+}
