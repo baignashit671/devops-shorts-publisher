@@ -9,3 +9,4 @@
 - 2026-12-22 | space without a spacesuit (vacuum exposure, ebullism, blackout, 90-second limit) | 8.6 min | Space Without a Spacesuit? What Happens in 90 Seconds | https://www.youtube.com/watch?v=S41KiK_hW40
 - 2026-12-23 | falling into the Mariana Trench | 8.3 min | What If You Fell Into the Mariana Trench? 7 Miles Down | https://www.youtube.com/watch?v=-38vmTk5SJk
 - 2026-12-24 | falling into Venus (acid clouds, pressure, Venera 13, cloud city) | 8.5 min | What If You Fell Into Venus? It Rains Acid | https://www.youtube.com/watch?v=3tNxQEH4fMM
+- 2026-12-25 | falling into a volcano / Kilauea lava lake, sink vs float, heat, volcanic gas | 8.8 min | What If You Fell Into a Volcano? It's Not the Lava | https://www.youtube.com/watch?v=GmFU17EXSVI
