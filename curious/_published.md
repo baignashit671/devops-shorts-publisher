@@ -69,3 +69,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-25 | What Should You Do If a Black Bear Charges You? | gh-template | What If a Black Bear Charges You? #shorts | https://www.youtube.com/watch?v=ulhmUNpjg1E
 - 2026-12-25 | What Happens If You Step on a Cone Snail? | gh-template | What Happens If You Step on a Cone Snail? Deadly Venom #shorts | https://www.youtube.com/watch?v=L0bSfxWI5vI
 - 2026-12-25 | How do skyscrapers survive earthquakes? | gh-template | How Do Skyscrapers Survive Earthquakes? #shorts | https://www.youtube.com/watch?v=7ZOifHK0Lwk
+- 2026-12-25 | What Happens If You Swallow a Seed? | gh-template | What Happens If You Swallow a Seed? The Surprising Truth #shorts | https://www.youtube.com/watch?v=IN-r77V2Gdw

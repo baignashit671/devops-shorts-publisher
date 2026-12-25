@@ -1,0 +1,127 @@
+{
+ "topic": "What Happens If You Swallow a Seed?",
+ "category": "body",
+ "slug": "2026-12-25-what-happens-if-you-swallow-a-seed",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌱",
+   "text": "WHAT IF A SEED GROWS INSIDE YOU?",
+   "line": "What actually happens if you accidentally swallow a tiny fruit seed?",
+   "key": "swallow"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧪",
+   "value": "1.5",
+   "unit": "pH",
+   "label": "stomach acid range",
+   "line": "Your stomach acid is highly acidic, typically ranging from a pH of 1.5 to 3.5.",
+   "cue": "range",
+   "key": "typically"
+  },
+  {
+   "type": "steps",
+   "emoji": "⚙️",
+   "items": [
+    {
+     "emoji": "🛡️",
+     "text": "seed coat"
+    },
+    {
+     "emoji": "💧",
+     "text": "no germination"
+    },
+    {
+     "emoji": "🌑",
+     "text": "no light"
+    }
+   ],
+   "cues": [
+    "coat",
+    "water",
+    "dark"
+   ],
+   "line": "Most hard seeds survive the acid bath because their tough outer coat resists digestion.",
+   "key": "coat"
+  },
+  {
+   "type": "myth",
+   "myth": "A tree will grow in your stomach",
+   "fact": "Seeds need specific conditions like light and soil to sprout",
+   "line": "Cartoons lied to you because seeds cannot sprout without soil, light, and oxygen.",
+   "key": "sprout"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🍎",
+   "inner": "amygdalin",
+   "label": "apple seeds contain toxin",
+   "line": "Apple seeds contain a compound called amygdalin, which releases cyanide when digested.",
+   "key": "amygdalin"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "TOXIC RISK",
+   "value": 0.05,
+   "line": "You would need to thoroughly chew and consume hundreds for any real danger.",
+   "key": "danger"
+  },
+  {
+   "type": "journey",
+   "from": "🍎",
+   "to": "🚽",
+   "label": "digestive tract journey",
+   "line": "Everything typically passes through your digestive system within one to three days.",
+   "key": "system"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌳",
+   "text": "Seeds pass through unharmed",
+   "line": "Most fruit seeds simply take a totally normal trip through your digestive tract.",
+   "key": "trip"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "WHAT SEED DID YOU ACCIDENTALLY SWALLOW?",
+   "line": "What strange seed did you accidentally swallow as a kid?",
+   "key": "swallow"
+  }
+ ],
+ "sources": [
+  "NIH MedlinePlus",
+  "Library of Congress Science Reference",
+  "Encyclopaedia Britannica"
+ ],
+ "youtube": {
+  "keyword": "what happens if you swallow a seed",
+  "title": "What Happens If You Swallow a Seed? The Surprising Truth #shorts",
+  "description": "What happens if you swallow a seed? Many people worry a tree will grow inside their stomach, but the human body handles seeds in a surprising way. Discover why stomach acid and the lack of sunlight stop seeds from sprouting, and what really happens to fruit seeds inside you. Sources: NIH, Britannica. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #science #stomach",
+  "hashtags": [
+   "humanbody",
+   "science",
+   "stomach"
+  ],
+  "tags": [
+   "what happens if you swallow a seed",
+   "swallowing fruit seeds",
+   "can seeds grow in your stomach",
+   "human body science",
+   "stomach acid ph",
+   "apple seeds cyanide",
+   "digestion facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "biology facts",
+   "fun science facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected stomach pH range, clarified seed germination requirements, and specified that apple seeds must be chewed to release cyanide.",
+ "brand": "CURIOUS UNIVERSE"
+}
