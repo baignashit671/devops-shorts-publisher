@@ -66,3 +66,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-24 | What happens if a bobcat attacks you? | gh-template | What If a Bobcat Attacked You? (Survival Guide) #shorts | https://www.youtube.com/watch?v=8H5tjVXwN-Y
 - 2026-12-24 | reindeer red noses / infrared study | deep-dive | Do Reindeer Really Have Red Noses? #shorts | https://www.youtube.com/watch?v=EOqVIQDTNN4
 - 2026-12-25 | What happens if you drop your phone in space? | gh-template | What Happens If You Drop Your Phone in Space? #shorts | https://www.youtube.com/watch?v=kspH8FFVKc8
+- 2026-12-25 | What Should You Do If a Black Bear Charges You? | gh-template | What If a Black Bear Charges You? #shorts | https://www.youtube.com/watch?v=ulhmUNpjg1E
