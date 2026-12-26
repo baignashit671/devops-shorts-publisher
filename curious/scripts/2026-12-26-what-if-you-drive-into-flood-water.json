@@ -1,0 +1,121 @@
+{
+ "topic": "What happens if a giant wave hits your car while driving through a flooded road?",
+ "category": "survival",
+ "slug": "2026-12-26-what-if-you-drive-into-flood-water",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚗",
+   "text": "DRIVING THROUGH FLOODS IS DEADLY",
+   "line": "Driving through flooded roads is way more dangerous than you actually think.",
+   "key": "dangerous"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": "12",
+   "unit": "inches",
+   "label": "water depth to float",
+   "cue": "twelve",
+   "line": "Just twelve inches of moving water can make your car start to float.",
+   "key": "twelve"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌊",
+   "value": "2",
+   "unit": "feet",
+   "label": "sweeps cars away",
+   "cue": "two",
+   "line": "And only two feet of rushing water can carry away most vehicles.",
+   "key": "two"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "CAR FLOAT RISK",
+   "value": 0.9,
+   "line": "Your car becomes a boat you cannot steer, which leads to total disaster.",
+   "key": "disaster"
+  },
+  {
+   "type": "myth",
+   "myth": "I can drive through it",
+   "fact": "The engine sucks in water",
+   "line": "Most people think they can power through, but the engine will suck in water.",
+   "key": "suck"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "Stop the car"
+    },
+    {
+     "emoji": "🔓",
+     "text": "Unlock the doors"
+    },
+    {
+     "emoji": "🏃",
+     "text": "Get out fast"
+    }
+   ],
+   "cues": [
+    "stop",
+    "unlock",
+    "out"
+   ],
+   "line": "You must stop immediately, unlock all doors, and get out before it drifts.",
+   "key": "immediately"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💧",
+   "text": "WATER RUINS ELECTRONICS INSTANTLY",
+   "line": "The scariest part is the electrical system failing, trapping you inside the car.",
+   "key": "trapping"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "EVER DRIVEN THROUGH A FLOOD?",
+   "line": "Have you ever driven through a flooded road, or would you turn around?",
+   "key": "through"
+  }
+ ],
+ "sources": [
+  "CDC",
+  "NOAA",
+  "NWS"
+ ],
+ "youtube": {
+  "keyword": "driving through flood water",
+  "title": "What Happens If You Drive Through Flooded Roads #shorts",
+  "description": "What happens if you drive through flood water? Many drivers underestimate the power of moving water. Just twelve inches can float your car, and two feet can carry it away completely. Knowing these survival facts could save your life if you encounter deep water on the road. We explain why your engine fails, why your car acts like a boat, and the steps you must take to escape before the doors lock. Sources: CDC, NOAA, National Weather Service. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #survival #floods #science",
+  "hashtags": [
+   "survival",
+   "floods",
+   "science"
+  ],
+  "tags": [
+   "driving through flood water",
+   "flood safety",
+   "what happens if you drive into flood",
+   "car safety",
+   "turn around don't drown",
+   "survival science",
+   "disaster preparedness",
+   "science facts",
+   "curious universe",
+   "what if",
+   "science shorts",
+   "emergency survival",
+   "driving tips",
+   "flood danger"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
