@@ -1,0 +1,126 @@
+{
+ "topic": "Why are there no stars in Moon landing photos?",
+ "category": "space",
+ "slug": "2026-12-26-why-no-stars-moon-landing-photos",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📷",
+   "text": "WHERE ARE THE STARS?",
+   "line": "Ever wonder why you never see stars in those iconic Moon landing photos?",
+   "key": "stars"
+  },
+  {
+   "type": "myth",
+   "myth": "The fake landing theory",
+   "fact": "It is just basic photography",
+   "line": "Some say it proves a conspiracy, but the science is actually quite simple.",
+   "key": "simple"
+  },
+  {
+   "type": "stat",
+   "emoji": "☀️",
+   "value": "260",
+   "unit": "°F",
+   "label": "Lunar surface temperature",
+   "line": "The Moon was in broad daylight, with surface temperatures hitting two hundred sixty degrees.",
+   "cue": "two",
+   "key": "temperatures"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌞",
+     "text": "Bright sun"
+    },
+    {
+     "emoji": "🌕",
+     "text": "White suits"
+    },
+    {
+     "emoji": "⚙️",
+     "text": "Fast shutter"
+    }
+   ],
+   "cues": [
+    "sunlight",
+    "suits",
+    "shutter"
+   ],
+   "line": "The bright sunlight reflected off the white suits and ground, requiring a fast shutter.",
+   "key": "shutter"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "💡",
+    "label": "Daytime",
+    "value": 1000
+   },
+   "b": {
+    "emoji": "✨",
+    "label": "Starlight",
+    "value": 1
+   },
+   "unit": "brightness",
+   "line": "Stars are dim, and they just get washed out by that intense glare.",
+   "key": "glare"
+  },
+  {
+   "type": "meter",
+   "emoji": "📉",
+   "label": "EXPOSURE SETTINGS",
+   "value": 0.2,
+   "line": "If you exposed for the faint stars, the astronauts would just be blinding white blobs.",
+   "key": "blobs"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🔭",
+   "text": "YOUR EYES ARE DIFFERENT",
+   "line": "Astronauts could see stars if they were in shadow, but the bright lunar surface makes it difficult.",
+   "key": "Astronauts"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌌",
+   "text": "WOULD YOU GO TO SPACE?",
+   "line": "Would you risk a trip to the Moon to see the stars for yourself?",
+   "key": "stars"
+  }
+ ],
+ "sources": [
+  "NASA",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "why are there no stars in moon landing photos",
+  "title": "Why Are There No Stars In Moon Landing Photos? #shorts",
+  "description": "Why are there no stars in moon landing photos? It is one of the most common space conspiracy theories, but the truth is hidden in camera settings. We explain why NASA photos show a black sky despite the Moon being in deep space. Learn the physics of lighting and exposure that explains why stars disappear in daylight photography. Sources: NASA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #moon #nasa #science",
+  "hashtags": [
+   "space",
+   "moon",
+   "nasa"
+  ],
+  "tags": [
+   "why are there no stars in moon landing photos",
+   "moon landing conspiracy",
+   "apollo 11 photos",
+   "space photography explained",
+   "nasa moon landing facts",
+   "why is space black",
+   "camera exposure physics",
+   "science shorts",
+   "curious universe",
+   "what if",
+   "lunar surface",
+   "astronaut photography",
+   "space myths busted",
+   "science facts"
+  ]
+ },
+ "factcheck": "Updated lunar temperature to 260F and corrected the claim about astronaut vision to be more scientifically accurate regarding glare.",
+ "brand": "CURIOUS UNIVERSE"
+}

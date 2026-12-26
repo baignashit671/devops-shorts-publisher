@@ -77,3 +77,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-26 | Why do Christmas tree lights get tangled? | gh-template | Why Do Christmas Lights Always Tangle? #shorts | https://www.youtube.com/watch?v=yz9zor2j1_U
 - 2026-12-26 | What happens if a solar flare hits Earth? | gh-template | What If a Giant Solar Flare Hits Earth? #shorts | https://www.youtube.com/watch?v=HiHz_DHpYLs
 - 2026-12-26 | What happens if a giant wave hits your car while driving through a flooded road? | gh-template | What Happens If You Drive Through Flooded Roads #shorts | https://www.youtube.com/watch?v=fh_i0WvvNHE
+- 2026-12-27 | Why are there no stars in Moon landing photos? | gh-template | Why Are There No Stars In Moon Landing Photos? #shorts | https://www.youtube.com/watch?v=YzTkFpBi8qQ
