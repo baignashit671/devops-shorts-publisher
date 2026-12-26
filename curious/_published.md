@@ -72,3 +72,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-25 | What Happens If You Swallow a Seed? | gh-template | What Happens If You Swallow a Seed? The Surprising Truth #shorts | https://www.youtube.com/watch?v=IN-r77V2Gdw
 - 2026-12-25 | falling into a black hole / spaghettification, NASA 12.8 s, frozen at the horizon | deep-dive | What If You Fell Into a Black Hole? #shorts | https://www.youtube.com/watch?v=cfkGXmDcuVM
 - 2026-12-26 | Why are train tracks set on fire in winter? | gh-template | Why Are Train Tracks Set on Fire in Winter? #shorts | https://www.youtube.com/watch?v=Gaphk-9xhe4
+- 2026-12-26 | What happens if you eat snow? | gh-template | What Happens If You Eat Snow? The Real Science #shorts | https://www.youtube.com/watch?v=ULgFNyZZdqg

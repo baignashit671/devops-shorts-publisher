@@ -1,0 +1,120 @@
+{
+ "topic": "What happens if you eat snow?",
+ "category": "body",
+ "slug": "2026-12-26-what-happens-if-you-eat-snow",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "❄️",
+   "text": "EATING SNOW IS DANGEROUS",
+   "line": "Can you actually eat fresh snow when winter hits?",
+   "key": "snow"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "32",
+   "unit": "°F",
+   "label": "Body core drop",
+   "cue": "thirty",
+   "line": "Your body uses minimal thermal energy to warm up thirty-two degree ice inside your stomach.",
+   "key": "minimal"
+  },
+  {
+   "type": "zoom",
+   "emoji": "☁️",
+   "inner": "soot pollen and bacteria",
+   "label": "What snow actually traps",
+   "line": "That white fluff acts like a giant filter pulling soot and bacteria right out of the air.",
+   "key": "bacteria"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🚗",
+     "text": "Highway exhaust"
+    },
+    {
+     "emoji": "🏭",
+     "text": "Factory soot"
+    },
+    {
+     "emoji": "🦠",
+     "text": "Bird droppings"
+    }
+   ],
+   "cues": [
+    "exhaust",
+    "soot",
+    "droppings"
+   ],
+   "line": "Within hours of falling, it collects car exhaust, industrial soot, and microscopic debris.",
+   "key": "microscopic"
+  },
+  {
+   "type": "myth",
+   "myth": "Fresh snow is pure water",
+   "fact": "It can contain airborne pollution",
+   "line": "Most people think freshly fallen snow is pure, but it can trap atmospheric particles.",
+   "key": "atmospheric"
+  },
+  {
+   "type": "meter",
+   "emoji": "🤢",
+   "label": "STOMACH BUG RISK",
+   "value": 0.5,
+   "line": "Eating contaminated slush or discolored snow can sometimes cause a stomach ache.",
+   "key": "contaminated"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🧊",
+   "text": "It rarely replaces water",
+   "line": "The important detail is that eating cold snow is an inefficient way to hydrate your body.",
+   "key": "inefficient"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "Would you still eat snow?",
+   "line": "Would you still eat discolored snow, or should you stick to safe drinking water?",
+   "key": "eat"
+  }
+ ],
+ "sources": [
+  "CDC",
+  "Smithsonian Magazine",
+  "McGill University Office for Science and Society"
+ ],
+ "youtube": {
+  "keyword": "what happens if you eat snow",
+  "title": "What Happens If You Eat Snow? The Real Science #shorts",
+  "description": "Can you actually eat fresh snow when winter hits? Discover what happens if you eat snow, from trapped pollution and bacteria to how it affects your body. Most people think fresh snow is pure water, but science shows it acts like a filter for soot and exhaust. Learn why eating contaminated snow can cause stomach issues. Sources: CDC, Smithsonian Magazine. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #winter #science #body",
+  "hashtags": [
+   "winter",
+   "science",
+   "body"
+  ],
+  "tags": [
+   "what happens if you eat snow",
+   "eating snow safety",
+   "is snow clean to eat",
+   "winter science facts",
+   "eating yellow snow",
+   "does snow dehydrate you",
+   "science shorts",
+   "curious universe",
+   "what if",
+   "body facts",
+   "weather science",
+   "snow pollution",
+   "survival myths",
+   "fun science facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected exaggerated caloric/dehydration claims and softened absolute medical statements regarding stomach bugs to align with scientific consensus.",
+ "brand": "CURIOUS UNIVERSE"
+}
