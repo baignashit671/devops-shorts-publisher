@@ -5,3 +5,4 @@
 - 2026-12-23 | licking a frozen pole (thermal conductivity, ice bond, 84 pig tongue study, danger zone, warm water) | 8.1 min | What If You Licked a Frozen Pole? 84 Tongues Tested | https://www.youtube.com/watch?v=1SkP37ianzg
 - 2026-12-24 | stuck in your car in a snowstorm (stay with car, body vs cold, snow-blocked tailpipe carbon monoxide, 10-minute rule, I-95 2022) | 8.2 min | Stuck in Your Car in a Snowstorm? The Cold Isn't the Danger | https://www.youtube.com/watch?v=iwTOln7tTn8
 - 2026-12-25 | teaspoon of neutron star on Earth | 8.4 min | What If a Teaspoon of Neutron Star Hit Earth? Two Endings | https://www.youtube.com/watch?v=ySvu3bGnCLM
+- 2026-12-26 | bear charging you (bluff vs real, black vs grizzly, bear spray, predatory bears) | 8.4 min | What If a Bear Charges You? Playing Dead Can Backfire | https://www.youtube.com/watch?v=CCMVQw7J7v0
