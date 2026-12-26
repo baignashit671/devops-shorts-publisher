@@ -1,0 +1,118 @@
+{
+ "topic": "What happens if a solar flare hits Earth?",
+ "category": "space",
+ "slug": "2026-12-26-what-happens-if-a-solar-flare-hits-earth",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☀️",
+   "text": "WHAT IF A SOLAR FLARE HITS EARTH?",
+   "line": "What happens if a giant solar flare hits Earth right now?",
+   "key": "happens"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "93",
+   "unit": "million",
+   "label": "Miles to Sun",
+   "cue": "million",
+   "line": "Ninety three million miles away, the Sun just released a billion tons of plasma.",
+   "key": "million"
+  },
+  {
+   "type": "meter",
+   "emoji": "📡",
+   "label": "GRID STRESS",
+   "value": 0.9,
+   "line": "That solar storm races across space at millions of miles per hour.",
+   "key": "millions"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "📻",
+    "label": "GPS",
+    "value": 1
+   },
+   "b": {
+    "emoji": "💡",
+    "label": "Power",
+    "value": 0
+   },
+   "unit": "failure",
+   "line": "Within minutes, your GPS goes haywire and high frequency radio signals drop significantly.",
+   "key": "significantly"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛰️",
+     "text": "Satellites fry"
+    },
+    {
+     "emoji": "🔌",
+     "text": "Grids surge"
+    },
+    {
+     "emoji": "🌌",
+     "text": "Auroras glow"
+    }
+   ],
+   "cues": [
+    "fry",
+    "surge",
+    "glow"
+   ],
+   "line": "Satellites face drag and damage, power grids can experience surges, and bright auroras glow far south.",
+   "key": "Satellites"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🕒",
+   "text": "The worst part is tracking time.",
+   "line": "The notable part is we typically get about fifteen to eighteen hours of warning before coronal mass ejections arrive.",
+   "key": "typically"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Would your phone survive a blackout?",
+   "line": "Would your phone survive a week without power, or what happens if",
+   "key": "survive"
+  }
+ ],
+ "sources": [
+  "NASA Space Weather",
+  "NOAA Space Weather Prediction Center",
+  "National Geographic"
+ ],
+ "youtube": {
+  "keyword": "what happens if a solar flare hits earth",
+  "title": "What If a Giant Solar Flare Hits Earth? #shorts",
+  "description": "What happens if a solar flare hits Earth? Discover the reality of a massive geomagnetic storm, satellite impacts, power grid surges, and why we typically have about eighteen hours of warning before a coronal mass ejection strikes. Sources: NASA, NOAA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #sun #nasa #science",
+  "hashtags": [
+   "space",
+   "sun",
+   "nasa"
+  ],
+  "tags": [
+   "what happens if a solar flare hits earth",
+   "solar storm earth",
+   "geomagnetic storm",
+   "what if solar flare",
+   "sun storm effects",
+   "carrington event",
+   "space weather nasa",
+   "noaa space weather",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Changed 'sun just burped' to 'released', 'completely vanish' to 'drop significantly', 'down to Florida' to 'far south', and adjusted warning detail for scientific accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
