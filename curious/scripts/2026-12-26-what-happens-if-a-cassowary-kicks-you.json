@@ -1,0 +1,130 @@
+{
+ "topic": "What happens if a Cassowary kicks you?",
+ "category": "nature",
+ "slug": "2026-12-26-what-happens-if-a-cassowary-kicks-you",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐦",
+   "text": "WHAT IF A CASSOWARY ATTACKS?",
+   "line": "What happens if a wild cassowary kicks you in the chest?",
+   "key": "kicks"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚖️",
+   "value": "160",
+   "unit": "lbs",
+   "label": "bird weight",
+   "cue": "hundred",
+   "line": "Meet the world's heaviest dangerous bird, standing nearly six feet tall and weighing up to one hundred sixty pounds.",
+   "key": "dangerous"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦖",
+    "label": "dinosaur",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🐦",
+    "label": "cassowary",
+    "value": 1
+   },
+   "unit": "descendant",
+   "line": "They share evolutionary links to dinosaurs with glossy black plumage and a bony casque on their head.",
+   "key": "evolutionary"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "👀",
+     "text": "hold ground"
+    },
+    {
+     "emoji": "🌳",
+     "text": "step behind"
+    },
+    {
+     "emoji": "💨",
+     "text": "never run"
+    }
+   ],
+   "cues": [
+    "ground",
+    "behind",
+    "run"
+   ],
+   "line": "If you ever encounter one in the rainforest, you must never run away because they easily outrun humans.",
+   "key": "rainforest"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "CLAW LENGTH",
+   "value": 1.0,
+   "line": "When they strike, their inner toe features a dagger like claw measuring up to four inches long.",
+   "key": "measuring"
+  },
+  {
+   "type": "myth",
+   "myth": "pecking is their main weapon",
+   "fact": "they slash forward with powerful legs",
+   "line": "Most people think they peck like a chicken, but they actually deliver devastating slicing kicks.",
+   "cue": "kicks",
+   "key": "devastating"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🩸",
+   "text": "one kick can be fatal",
+   "line": "The craziest part? A single direct kick can puncture organs and sever major blood vessels.",
+   "cue": "puncture",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "WOULD YOU VISIT AUSTRALIA?",
+   "line": "Would you survive an encounter with this modern dinosaur relative, or what wild animal scares you most?",
+   "cue": "bird",
+   "key": "encounter"
+  }
+ ],
+ "sources": [
+  "San Diego Zoo",
+  "Australian Museum",
+  "Guinness World Records"
+ ],
+ "youtube": {
+  "keyword": "what happens if a cassowary kicks you",
+  "title": "What Happens If a Cassowary Kicks You? #shorts",
+  "description": "What happens if a cassowary kicks you? Discover why this flightless bird is considered extremely dangerous, featuring four inch dagger claws and powerful legs. Learn what to do if you encounter a cassowary in the wild and the surprising facts behind their powerful attacks. Sources: San Diego Zoo, Australian Museum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #animals #nature #science",
+  "hashtags": [
+   "animals",
+   "nature",
+   "science"
+  ],
+  "tags": [
+   "what happens if a cassowary kicks you",
+   "dangerous birds",
+   "cassowary attack",
+   "world most dangerous bird",
+   "australian wildlife",
+   "flightless birds",
+   "animal facts",
+   "wildlife survival",
+   "prehistoric birds",
+   "nature documentary",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected claw length from 5 to 4 inches based on biological records, updated dinosaur comparison from 'miniature living dinosaurs' to evolutionary links, and changed 'prehistoric bird' to avoid implying birds are literally dinosaurs.",
+ "brand": "CURIOUS UNIVERSE"
+}
