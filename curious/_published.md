@@ -74,3 +74,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-26 | Why are train tracks set on fire in winter? | gh-template | Why Are Train Tracks Set on Fire in Winter? #shorts | https://www.youtube.com/watch?v=Gaphk-9xhe4
 - 2026-12-26 | What happens if you eat snow? | gh-template | What Happens If You Eat Snow? The Real Science #shorts | https://www.youtube.com/watch?v=ULgFNyZZdqg
 - 2026-12-26 | What happens if a Cassowary kicks you? | gh-template | What Happens If a Cassowary Kicks You? #shorts | https://www.youtube.com/watch?v=rSc98u4GDs4
+- 2026-12-26 | Why do Christmas tree lights get tangled? | gh-template | Why Do Christmas Lights Always Tangle? #shorts | https://www.youtube.com/watch?v=yz9zor2j1_U

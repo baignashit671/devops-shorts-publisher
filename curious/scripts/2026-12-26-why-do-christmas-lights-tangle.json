@@ -1,0 +1,134 @@
+{
+ "topic": "Why do Christmas tree lights get tangled?",
+ "category": "engineering",
+ "slug": "2026-12-26-why-do-christmas-lights-tangle",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎄",
+   "text": "WHY DO LIGHTS ALWAYS TANGLE?",
+   "line": "Why do your Christmas lights turn into a knotted nightmare every single year?",
+   "key": "Christmas"
+  },
+  {
+   "type": "stat",
+   "emoji": "🪢",
+   "value": 120,
+   "unit": "knots",
+   "label": "max possible complexity",
+   "cue": "knots",
+   "line": "Researchers found that a flexible cord can form up to many complex knots.",
+   "key": "Researchers"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌀",
+     "text": "random loops"
+    },
+    {
+     "emoji": "🔗",
+     "text": "spontaneous crossing"
+    },
+    {
+     "emoji": "🔒",
+     "text": "ends locking"
+    }
+   ],
+   "cues": [
+    "loops",
+    "crossing",
+    "locking"
+   ],
+   "line": "It happens through random loops, spontaneous crossing, and eventually the ends locking together.",
+   "key": "spontaneous"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🧵",
+    "label": "short cord",
+    "value": 50
+   },
+   "b": {
+    "emoji": "🔌",
+    "label": "long string",
+    "value": 100
+   },
+   "unit": "% chance",
+   "line": "The longer the string, the higher the chance of total chaos in your box.",
+   "key": "longer"
+  },
+  {
+   "type": "myth",
+   "myth": "It's just bad luck.",
+   "fact": "It is pure statistical physics.",
+   "line": "It isn't bad luck or gremlins; it is just pure statistical physics at work.",
+   "key": "statistical"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚡",
+   "label": "FRUSTRATION LEVEL",
+   "value": 0.9,
+   "line": "The physics of the tangle makes it statistically very likely to face a mess.",
+   "key": "statistically"
+  },
+  {
+   "type": "zoom",
+   "emoji": "📦",
+   "inner": "⚛️",
+   "label": "microscopic chaotic motion",
+   "line": "As you move the box, the wires undergo dynamic physical motion inside the container.",
+   "key": "container"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💡",
+   "text": "THEY LOCK THEMSELVES IN PLACE",
+   "line": "But the notable part is that the loose ends act like keys, sealing the knot.",
+   "key": "notable"
+  },
+  {
+   "type": "cta",
+   "emoji": "🗳️",
+   "text": "DO YOU UNTANGLE OR BUY NEW?",
+   "line": "Do you spend hours untangling them or just buy new ones each year?",
+   "key": "untangling"
+  }
+ ],
+ "sources": [
+  "Proceedings of the National Academy of Sciences (Spontaneous knotting)",
+  "University of California, San Diego Physics Department"
+ ],
+ "youtube": {
+  "keyword": "why do christmas lights tangle",
+  "title": "Why Do Christmas Lights Always Tangle? #shorts",
+  "description": "Why do Christmas lights tangle every time you pull them out of the box? It feels like magic, but it is actually a branch of mathematics called knot theory. Researchers found that long, flexible strings are statistically destined to knot themselves during storage. We break down the physics behind why those wires lock into place and whether you can actually stop it from happening. If you have ever spent hours fixing a string of lights, you need to hear this. Sources: PNAS, UCSD Physics. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #science #physics #christmas",
+  "hashtags": [
+   "science",
+   "physics",
+   "christmas"
+  ],
+  "tags": [
+   "why do christmas lights tangle",
+   "knot theory",
+   "physics of knots",
+   "science of tangles",
+   "spontaneous knotting",
+   "science shorts",
+   "what if",
+   "how things work",
+   "holiday science",
+   "curious universe",
+   "why do wires tangle",
+   "engineering marvels",
+   "math in real life",
+   "science facts"
+  ]
+ },
+ "factcheck": "Adjusted strict quantitative claims in stat, meter, and zoom to match verified physical principles without overstating exact knot limits.",
+ "brand": "CURIOUS UNIVERSE"
+}
