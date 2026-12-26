@@ -10,3 +10,4 @@
 - 2026-12-23 | falling into the Mariana Trench | 8.3 min | What If You Fell Into the Mariana Trench? 7 Miles Down | https://www.youtube.com/watch?v=-38vmTk5SJk
 - 2026-12-24 | falling into Venus (acid clouds, pressure, Venera 13, cloud city) | 8.5 min | What If You Fell Into Venus? It Rains Acid | https://www.youtube.com/watch?v=3tNxQEH4fMM
 - 2026-12-25 | falling into a volcano / Kilauea lava lake, sink vs float, heat, volcanic gas | 8.8 min | What If You Fell Into a Volcano? It's Not the Lava | https://www.youtube.com/watch?v=GmFU17EXSVI
+- 2026-12-26 | falling into a neutron star (density, pulsars, spaghettification, magnetars, gold, 2004 flare) | 8.5 min | What If You Fell Into a Neutron Star? It Reached Us | https://www.youtube.com/watch?v=SDrr18qhEk4
