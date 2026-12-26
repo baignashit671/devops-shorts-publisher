@@ -1,0 +1,18 @@
+ 0   0.30-  3.37  Why would gravity pull harder on your feet than on your head?
+ 1   3.63-  9.67  Because near a neutron star, gravity changes a lot, even across the length of one body.
+ 2   9.93- 15.24  At the surface, gravity is about two hundred billion times stronger than here on Earth.
+ 3  15.50- 21.30  If you weigh a hundred and eighty pounds at home, you'd weigh about thirty-six trillion pounds there.
+ 4  21.56- 25.30  That's heavier than about fifty thousand Empire State Buildings.
+ 5  25.56- 31.37  But you never get to stand on it, because the difference between your feet and your head gets you first.
+ 6  31.63- 35.09  Your feet are a little closer, so they get pulled a little harder.
+ 7  35.35- 39.90  Near a normal planet, that difference is tiny. Here, it becomes enormous.
+ 8  40.16- 44.35  Scientists have a real name for this. They call it spaghettification.
+ 9  44.85- 50.10  Your body gets stretched long and thin, like a noodle, while it's squeezed in from the sides.
+10  50.37- 55.55  One NASA engineer put it simply: in reality, you'd kinda get ripped to shreds.
+11  55.81- 59.51  And you're not drifting anymore. You're falling faster, and faster.
+12  59.77- 64.63  Near the end, the star is pulling you along at around two-thirds of the speed of light.
+13  64.89- 69.33  That's fast enough to circle the Earth about five times in a single second.
+14  69.59- 73.08  Through the window, the tiny spark has become a glowing wall.
+15  73.34- 79.22  But wait. Before this star's magnet gets you, there's something about it that's way closer to home.
+16  79.49- 81.03  Like, on your finger close.
+data/narration.wav (82.08 s, am_michael x1.0) + data/lines.json. Next: words.py

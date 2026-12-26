@@ -1,0 +1,88 @@
+{
+ "title": "Neutron star ch2",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "tension",
+ "sources": [
+  "NASA Science, 'Neutron Stars Are Weird!' (sugar cube ~1 billion tons; up to two solar masses in a city-size sphere; fastest pulsar PSR J1748-2446ad spins 43,000 times a minute; magnetars ~1,000x stronger fields)",
+  "Discovery of pulsars, 1967, Jocelyn Bell Burnell; first signal nicknamed LGM-1 ('Little Green Men')"
+ ],
+ "lines": [
+  {
+   "text": "How heavy can something sixteen miles wide really be?",
+   "caps": "How *heavy can | *something sixteen miles | wide *really be?"
+  },
+  {
+   "text": "Imagine scooping up one sugar cube of neutron star material and carrying it home.",
+   "caps": "Imagine *scooping up | one *sugar cube | of *neutron star | *material and carrying | it *home"
+  },
+  {
+   "text": "Here on Earth, that little cube would weigh about a billion tons.",
+   "caps": "Here on *Earth | that *little cube | would *weigh about | a *billion tons"
+  },
+  {
+   "text": "That's heavier than every car in America, all put together.",
+   "caps": "That's *heavier than | *every car in | America all put *together"
+  },
+  {
+   "text": "That's as much as an entire mountain, packed into something smaller than a dice.",
+   "caps": "*That's as much | as an *entire | *mountain packed into | *something smaller than | a *dice"
+  },
+  {
+   "text": "You couldn't lift it, of course. It would punch straight through the floor.",
+   "caps": "You *couldn't lift | it of *course | It would *punch | *straight through the floor"
+  },
+  {
+   "text": "But that's not even the worst part.",
+   "caps": "But *that's not | even the *worst part",
+   "gap": 0.7
+  },
+  {
+   "text": "As you get closer, the flashing turns into beams, two of them, whipping past your ship.",
+   "caps": "As you *get | closer the *flashing | *turns into beams | *two of them | *whipping past your ship"
+  },
+  {
+   "text": "This kind of neutron star is called a pulsar, and those beams are how we found them.",
+   "caps": "This *kind of | *neutron star is | *called a pulsar | and *those beams | *are how we | *found them"
+  },
+  {
+   "text": "In 1967, astronomers picked up a radio signal so perfectly regular that they nicknamed it LGM-1, for little green men.",
+   "caps": "In nineteen *sixty-seven | *astronomers picked up | a radio *signal | so *perfectly regular | that they *nicknamed | it *LGM-one | for *little green men"
+  },
+  {
+   "text": "The signal was found by a young graduate student named Jocelyn Bell Burnell, and it changed astronomy forever.",
+   "caps": "The *signal was | *found by a | young *graduate student | named *Jocelyn Bell | *Burnell and it | changed *astronomy forever"
+  },
+  {
+   "text": "It wasn't aliens. It was a dead star, spinning like a top.",
+   "caps": "It wasn't *aliens | It *was a | *dead star | *spinning like a top"
+  },
+  {
+   "text": "And some of them spin unbelievably fast.",
+   "caps": "And *some of | them spin *unbelievably fast"
+  },
+  {
+   "text": "The record holder, a pulsar out in a star cluster, turns about forty-three thousand times every minute.",
+   "caps": "The *record holder | a *pulsar out | in a *star | *cluster turns about | *forty-three thousand times | every *minute"
+  },
+  {
+   "text": "That's more than seven hundred spins every single second.",
+   "caps": "*That's more than | seven *hundred spins | every *single second"
+  },
+  {
+   "text": "At its equator, the surface would be racing along at about a quarter of the speed of light.",
+   "caps": "At its *equator | the *surface would | be *racing along | at *about a | *quarter of the | *speed of light"
+  },
+  {
+   "text": "Your ship's engines are pushing as hard as they can to hold you back.",
+   "caps": "Your ship's *engines | are *pushing as | *hard as they | can to *hold | you *back"
+  },
+  {
+   "text": "Then an alarm goes off, because something is pulling on your feet harder than on your head.",
+   "caps": "Then an *alarm | *goes off | because *something is | *pulling on your | feet *harder than | on your *head"
+  }
+ ]
+}

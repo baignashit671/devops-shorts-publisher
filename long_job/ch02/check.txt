@@ -1,0 +1,104 @@
+duration 89.04 s
+S01     0.00 →   3.61  (3.61 s)  Max MS curious: how heavy?
+S02     3.61 →   9.28  (5.67 s)  close on the star, sugar cube appears
+S03     9.28 →  13.36  (4.08 s)  BILLION TONS slam
+S04    13.36 →  17.09  (3.73 s)  Max MS shocked: every car in America
+S05    17.09 →  21.87  (4.78 s)  sugar cube = mountain graphic
+S06    21.87 →  25.71  (3.85 s)  Max MS worried; punches through the floor (shake)
+S07    25.71 →  28.14  (2.43 s)  pattern interrupt: camera whip past the star
+S08    28.14 →  33.39  (5.24 s)  window POV: beams whipping past the ship
+S09    33.39 →  38.73  (5.34 s)  pulsar with beams, PULSAR pill
+S10    38.73 →  45.11  (6.38 s)  1967: regular radio pulses on a scope
+S11    45.11 →  48.90  (3.80 s)  LGM-1: little green men
+S12    48.90 →  56.20  (7.30 s)  Max MS talk: the student who found it
+S13    56.20 →  60.24  (4.04 s)  dead star spinning like a top
+S14    60.24 →  62.80  (2.55 s)  Max CU shocked on "fast"
+S15    62.80 →  70.00  (7.20 s)  counter to 43,000 spins per minute
+S16    70.00 →  73.57  (3.57 s)  700+ spins every second
+S17    73.57 →  78.75  (5.18 s)  equator skim, quarter of light speed
+S18    78.75 →  82.91  (4.16 s)  two-shot: engines straining, crew tense
+S19    82.91 →  89.04  (6.12 s)  Max CU: alarm, worried → shocked on "feet"
+captions:
+    0.25–1.12   How *heavy can
+    1.12–2.46   *something sixteen miles
+    2.46–3.64   wide *really be?
+    3.64–4.94   Imagine *scooping up
+    4.94–5.97   one *sugar cube
+    5.97–7.06   of *neutron star
+    7.06–8.47   *material and carrying
+    8.47–9.31   it *home
+    9.31–10.08  Here on *Earth
+   10.08–11.11  that *little cube
+   11.11–12.19  would *weigh about
+   12.19–13.39  a *billion tons
+   13.39–14.34  That's *heavier than
+   14.34–15.05  *every car in
+   15.05–17.12  America all put *together
+   17.12–17.42  *That's as much
+   17.42–18.54  as an *entire
+   18.54–20.08  *mountain packed into
+   20.08–21.22  *something smaller than
+   21.22–21.90  a *dice
+   21.90–22.74  You *couldn't lift
+   22.74–23.52  it of *course
+   23.52–24.25  It would *punch
+   24.25–25.74  *straight through the floor
+   25.74–26.46  But *that's not
+   26.46–28.18  even the *worst part
+   28.18–28.75  As you *get
+   28.75–30.23  closer the *flashing
+   30.23–31.37  *turns into beams
+   31.37–32.14  *two of them
+   32.14–33.42  *whipping past your ship
+   33.42–34.17  This *kind of
+   34.17–35.05  *neutron star is
+   35.05–36.53  *called a pulsar
+   36.53–37.34  and *those beams
+   37.34–37.95  *are how we
+   37.95–38.76  *found them
+   38.76–39.63  In nineteen *sixty-seven
+   39.63–41.44  *astronomers picked up
+   41.44–42.78  a radio *signal
+   42.78–44.53  so *perfectly regular
+   44.53–46.21  that they *nicknamed
+   46.21–47.55  it *LGM-one
+   47.55–48.93  for *little green men
+   48.93–49.84  The *signal was
+   49.84–50.56  *found by a
+   50.56–51.84  young *graduate student
+   51.84–52.93  named *Jocelyn Bell
+   52.93–54.51  *Burnell and it
+   54.51–56.23  changed *astronomy forever
+   56.23–57.42  It wasn't *aliens
+   57.42–58.21  It *was a
+   58.21–59.05  *dead star
+   59.05–60.27  *spinning like a top
+   60.27–61.02  And *some of
+   61.02–62.83  them spin *unbelievably fast
+   62.83–64.27  The *record holder
+   64.27–65.02  a *pulsar out
+   65.02–65.64  in a *star
+   65.64–67.36  *cluster turns about
+   67.36–68.94  *forty-three thousand times
+   68.94–70.03  every *minute
+   70.03–71.00  *That's more than
+   71.00–72.17  seven *hundred spins
+   72.17–73.60  every *single second
+   73.60–74.87  At its *equator
+   74.87–75.71  the *surface would
+   75.71–76.48  be *racing along
+   76.48–77.06  at *about a
+   77.06–77.79  *quarter of the
+   77.79–78.78  *speed of light
+   78.78–79.81  Your ship's *engines
+   79.81–80.67  are *pushing as
+   80.67–81.43  *hard as they
+   81.43–82.16  can to *hold
+   82.16–82.94  you *back
+   82.94–83.68  Then an *alarm
+   83.68–84.75  *goes off
+   84.75–85.70  because *something is
+   85.70–86.47  *pulling on your
+   86.47–87.27  feet *harder than
+   87.27–89.04  on your *head
+CHECK OK

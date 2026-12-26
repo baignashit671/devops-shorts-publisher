@@ -1,0 +1,72 @@
+{
+ "title": "Neutron star ch4",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "tension",
+ "sources": [
+  "NASA HEASARC, GW170817 and gold (Aug 17 2017 merger seen by LIGO; perhaps as much gold as an entire Earth mass)",
+  "LIGO Caltech/MIT: GW170817 detected by LIGO Hanford (Washington) and Livingston (Louisiana), ~130 million light-years away; kilonova showed heavy r-process elements"
+ ],
+ "lines": [
+  {
+   "text": "Look at a gold ring, or a gold chain. Where did that gold come from?",
+   "caps": "*Look at a | *gold ring | or a *gold | *chain Where did | that *gold come from?",
+   "gap": 0.6
+  },
+  {
+   "text": "Most people think gold just formed inside the Earth, or inside ordinary stars like our Sun.",
+   "caps": "Most *people think | gold just *formed | *inside the Earth | or inside *ordinary | *stars like our Sun"
+  },
+  {
+   "text": "But a normal star can't make much gold at all. It just isn't violent enough.",
+   "caps": "But a *normal | *star can't make | *much gold at | all It *just | isn't *violent enough"
+  },
+  {
+   "text": "To build gold, you need a flood of neutrons, all at once, and neutron stars are made of exactly that.",
+   "caps": "To *build gold | you *need a | flood of *neutrons | all at *once | and *neutron stars | are *made of | *exactly that"
+  },
+  {
+   "text": "On August seventeenth, 2017, two giant detectors, one in Washington State and one in Louisiana, felt a tiny ripple pass through the Earth.",
+   "caps": "On August *seventeenth | twenty *seventeen | two giant *detectors | one in *Washington | *State and one | in *Louisiana | *felt a tiny | ripple pass *through | the *Earth"
+  },
+  {
+   "text": "It was a gravitational wave, from two neutron stars spiraling into each other.",
+   "caps": "It *was a | *gravitational wave | from two *neutron | stars *spiraling into | each *other"
+  },
+  {
+   "text": "The crash happened about a hundred and thirty million light-years away, while dinosaurs still walked the Earth.",
+   "caps": "The crash *happened | about a *hundred | and thirty *million | *light-years away | while *dinosaurs still | *walked the Earth"
+  },
+  {
+   "text": "The LIGO detectors caught it, and telescopes around the world turned to look.",
+   "caps": "The LIGO *detectors | *caught it | and *telescopes around | the world *turned | to *look"
+  },
+  {
+   "text": "And in the glowing wreckage, they found the fingerprints of freshly made heavy elements, like gold and platinum.",
+   "caps": "*And in the | glowing *wreckage | they *found the | *fingerprints of freshly | made heavy *elements | like gold and *platinum"
+  },
+  {
+   "text": "One NASA estimate says that single crash may have made as much gold as the mass of an entire Earth.",
+   "caps": "One NASA *estimate | says that *single | *crash may have | *made as much | *gold as the | *mass of an | *entire Earth"
+  },
+  {
+   "text": "So scientists now think a lot of the gold on our planet was forged in crashes like this, long before the Sun was born.",
+   "caps": "So *scientists now | *think a lot | of the *gold | on our *planet | was *forged in | *crashes like this | long *before the | Sun was *born"
+  },
+  {
+   "text": "Which means that ring may hold atoms made inside a neutron star collision.",
+   "caps": "*Which means that | *ring may hold | atoms made *inside | a neutron star *collision"
+  },
+  {
+   "text": "If that blew your mind, subscribe to How Things Run. There's a new one every day.",
+   "caps": "If that *blew | your *mind | *subscribe to How | *Things Run | *There's a new | one *every day"
+  },
+  {
+   "text": "But that crash happened long ago. You're still falling toward one right now, and its magnet is waking up.",
+   "caps": "But that *crash | *happened long ago | You're still *falling | *toward one right | *now and its | *magnet is waking up"
+  }
+ ]
+}

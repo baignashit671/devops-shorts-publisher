@@ -1,0 +1,15 @@
+ 0   0.30-  4.64  Look at a gold ring, or a gold chain. Where did that gold come from?
+ 1   5.24- 11.37  Most people think gold just formed inside the Earth, or inside ordinary stars like our Sun.
+ 2  11.62- 16.51  But a normal star can't make much gold at all. It just isn't violent enough.
+ 3  16.77- 23.44  To build gold, you need a flood of neutrons, all at once, and neutron stars are made of exactly that.
+ 4  23.70- 34.61  On August seventeenth, 2017, two giant detectors, one in Washington State and one in Louisiana, felt a tiny ripple pass through the Earth.
+ 5  34.87- 39.85  It was a gravitational wave, from two neutron stars spiraling into each other.
+ 6  40.11- 46.31  The crash happened about a hundred and thirty million light-years away, while dinosaurs still walked the Earth.
+ 7  46.57- 50.95  The LIGO detectors caught it, and telescopes around the world turned to look.
+ 8  51.21- 57.92  And in the glowing wreckage, they found the fingerprints of freshly made heavy elements, like gold and platinum.
+ 9  58.18- 64.64  One NASA estimate says that single crash may have made as much gold as the mass of an entire Earth.
+10  64.90- 72.58  So scientists now think a lot of the gold on our planet was forged in crashes like this, long before the Sun was born.
+11  72.84- 77.50  Which means that ring may hold atoms made inside a neutron star collision.
+12  77.76- 82.60  If that blew your mind, subscribe to How Things Run. There's a new one every day.
+13  82.86- 89.35  But that crash happened long ago. You're still falling toward one right now, and its magnet is waking up.
+data/narration.wav (90.41 s, am_michael x1.0) + data/lines.json. Next: words.py

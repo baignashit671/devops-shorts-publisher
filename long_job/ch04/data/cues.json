@@ -1,0 +1,87 @@
+{
+ "duration": 90.41,
+ "cues": [
+  {
+   "t": 0,
+   "type": "whoosh"
+  },
+  {
+   "t": 0.4,
+   "type": "sparkle",
+   "dur": 1.2
+  },
+  {
+   "t": 5.163,
+   "type": "whoosh"
+  },
+  {
+   "t": 11.545,
+   "type": "whoosh"
+  },
+  {
+   "t": 16.694,
+   "type": "whip"
+  },
+  {
+   "t": 23.617,
+   "type": "whoosh"
+  },
+  {
+   "t": 32.236,
+   "type": "slide",
+   "dur": 1.6,
+   "gain": 0.5
+  },
+  {
+   "t": 34.789,
+   "type": "whoosh"
+  },
+  {
+   "t": 40.033,
+   "type": "riser",
+   "dur": 2.5
+  },
+  {
+   "t": 46.49,
+   "type": "whoosh"
+  },
+  {
+   "t": 51.133,
+   "type": "boom",
+   "gain": 0.6
+  },
+  {
+   "t": 56.835,
+   "type": "sparkle",
+   "dur": 1.2
+  },
+  {
+   "t": 63.776,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 68.379,
+   "type": "sparkle",
+   "dur": 1.5
+  },
+  {
+   "t": 72.764,
+   "type": "whoosh"
+  },
+  {
+   "t": 77.681,
+   "type": "whoosh"
+  },
+  {
+   "t": 84.701,
+   "type": "riser",
+   "dur": 3.9949999999999903
+  },
+  {
+   "t": 88.696,
+   "type": "impact",
+   "gain": 0.6
+  }
+ ]
+}

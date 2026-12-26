@@ -1,0 +1,101 @@
+duration 82.08 s
+S01     0.00 →   3.55  (3.55 s)  Max CU curious: why feet harder?
+S02     3.55 →   9.85  (6.30 s)  x-ray Max: pull arrows head vs feet
+S03     9.85 →  15.42  (5.56 s)  200 billion x gravity
+S04    15.42 →  21.48  (6.06 s)  Max MS: 180 lb → 36 trillion lb, shocked
+S05    21.48 →  25.48  (4.00 s)  surface view + 50,000 Empire State Buildings
+S06    25.48 →  31.55  (6.07 s)  Max MS worried: you never stand on it
+S07    31.55 →  35.27  (3.72 s)  x-ray: feet pulled harder (closer)
+S08    35.27 →  40.08  (4.81 s)  normal planet vs here: tiny → enormous
+S09    40.08 →  44.77  (4.69 s)  Max CU curious + SPAGHETTIFICATION word
+S10    44.77 →  50.28  (5.51 s)  x-ray: stretched long and thin
+S11    50.28 →  55.73  (5.44 s)  x-ray red, wide: NASA engineer quote
+S12    55.73 →  59.69  (3.97 s)  cabin shake, Max worried, star growing
+S13    59.69 →  64.81  (5.12 s)  fast fly-in: 2/3 light speed
+S14    64.81 →  69.51  (4.69 s)  Earth: 5 times around in 1 second
+S15    69.51 →  73.26  (3.75 s)  window POV: the star is now a glowing wall
+S16    73.26 →  79.41  (6.15 s)  Max CU: "but wait" to camera, then a small smile on "finger"
+S17    79.41 →  82.08  (2.68 s)  Max MS: knowing half-smile on "finger"
+captions:
+    0.25–1.13   Why would *gravity
+    1.13–1.88   pull *harder on
+    1.88–2.64   your *feet than
+    2.64–3.58   on your *head?
+    3.58–4.53   *Because near a
+    4.53–5.79   *neutron star
+    5.79–6.85   *gravity changes a
+    6.85–8.35   lot even *across
+    8.35–9.12   the *length of
+    9.12–9.88   one *body
+    9.88–11.12  At the *surface
+   11.12–12.10  *gravity is about
+   12.10–13.22  two *hundred billion
+   13.22–14.34  times *stronger than
+   14.34–15.45  here on *Earth
+   15.45–16.09  If you *weigh
+   16.09–16.76  a *hundred and
+   16.76–17.54  *eighty pounds at
+   17.54–19.06  home you'd *weigh
+   19.06–20.48  about *thirty-six trillion
+   20.48–21.51  *pounds there
+   21.51–22.66  That's *heavier than
+   22.66–23.91  about fifty *thousand
+   23.91–25.51  Empire State *Buildings
+   25.51–26.09  But you *never
+   26.09–26.64  get to *stand
+   26.64–27.50  *on it
+   27.50–28.69  because the *difference
+   28.69–29.67  *between your feet
+   29.67–30.47  and your *head
+   30.47–31.58  gets you *first
+   31.58–32.27  Your *feet are
+   32.27–33.46  a *little closer
+   33.46–34.03  so they *get
+   34.03–35.30  *pulled a little harder
+   35.30–36.20  Near a *normal
+   36.20–37.69  planet that *difference
+   37.69–38.26  is *tiny
+   38.26–40.11  Here it becomes *enormous
+   40.11–41.23  *Scientists have a
+   41.23–42.14  *real name for
+   42.14–43.11  this They *call
+   43.11–44.80  it *spaghettification
+   44.80–45.53  Your *body gets
+   45.53–46.41  *stretched long and
+   46.41–47.27  *thin like a
+   47.27–48.59  *noodle while it's
+   48.59–49.50  *squeezed in from
+   49.50–50.31  the *sides
+   50.31–51.41  One NASA *engineer
+   51.41–52.88  put it *simply
+   52.88–53.83  in *reality
+   53.83–54.62  you'd *kinda get
+   54.62–55.76  *ripped to shreds
+   55.76–56.65  And *you're not
+   56.65–57.62  *drifting anymore
+   57.62–58.95  You're *falling faster
+   58.95–59.72  and *faster
+   59.72–59.95  Near the *end
+   59.95–61.54  the *star is
+   61.54–62.43  *pulling you along
+   62.43–63.41  at around *two-thirds
+   63.41–64.11  of the *speed
+   64.11–64.84  of *light
+   64.84–65.89  That's fast *enough
+   65.89–66.76  to *circle the
+   66.76–67.76  *Earth about five
+   67.76–68.48  *times in a
+   68.48–69.54  *single second
+   69.54–69.83  *Through the window
+   69.83–71.51  the tiny *spark
+   71.51–72.31  has *become a
+   72.31–73.29  *glowing wall
+   73.29–73.82  But *wait
+   73.82–74.81  *Before this star's
+   74.81–75.81  *magnet gets you
+   75.81–77.25  there's *something about
+   77.25–78.16  it *that's way
+   78.16–79.44  *closer to home
+   79.44–80.31  *Like on your
+   80.31–82.08  *finger close
+CHECK OK

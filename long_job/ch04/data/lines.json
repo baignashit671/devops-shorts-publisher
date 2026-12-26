@@ -1,0 +1,91 @@
+{
+ "duration": 90.41,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Look at a gold ring, or a gold chain. Where did that gold come from?",
+   "start": 0.3,
+   "end": 4.643
+  },
+  {
+   "i": 1,
+   "text": "Most people think gold just formed inside the Earth, or inside ordinary stars like our Sun.",
+   "start": 5.243,
+   "end": 11.365
+  },
+  {
+   "i": 2,
+   "text": "But a normal star can't make much gold at all. It just isn't violent enough.",
+   "start": 11.625,
+   "end": 16.514
+  },
+  {
+   "i": 3,
+   "text": "To build gold, you need a flood of neutrons, all at once, and neutron stars are made of exactly that.",
+   "start": 16.774,
+   "end": 23.437
+  },
+  {
+   "i": 4,
+   "text": "On August seventeenth, 2017, two giant detectors, one in Washington State and one in Louisiana, felt a tiny ripple pass through the Earth.",
+   "start": 23.697,
+   "end": 34.609
+  },
+  {
+   "i": 5,
+   "text": "It was a gravitational wave, from two neutron stars spiraling into each other.",
+   "start": 34.869,
+   "end": 39.853
+  },
+  {
+   "i": 6,
+   "text": "The crash happened about a hundred and thirty million light-years away, while dinosaurs still walked the Earth.",
+   "start": 40.113,
+   "end": 46.31
+  },
+  {
+   "i": 7,
+   "text": "The LIGO detectors caught it, and telescopes around the world turned to look.",
+   "start": 46.57,
+   "end": 50.953
+  },
+  {
+   "i": 8,
+   "text": "And in the glowing wreckage, they found the fingerprints of freshly made heavy elements, like gold and platinum.",
+   "start": 51.213,
+   "end": 57.917
+  },
+  {
+   "i": 9,
+   "text": "One NASA estimate says that single crash may have made as much gold as the mass of an entire Earth.",
+   "start": 58.177,
+   "end": 64.637
+  },
+  {
+   "i": 10,
+   "text": "So scientists now think a lot of the gold on our planet was forged in crashes like this, long before the Sun was born.",
+   "start": 64.897,
+   "end": 72.584
+  },
+  {
+   "i": 11,
+   "text": "Which means that ring may hold atoms made inside a neutron star collision.",
+   "start": 72.844,
+   "end": 77.501
+  },
+  {
+   "i": 12,
+   "text": "If that blew your mind, subscribe to How Things Run. There's a new one every day.",
+   "start": 77.761,
+   "end": 82.603
+  },
+  {
+   "i": 13,
+   "text": "But that crash happened long ago. You're still falling toward one right now, and its magnet is waking up.",
+   "start": 82.863,
+   "end": 89.35
+  }
+ ]
+}

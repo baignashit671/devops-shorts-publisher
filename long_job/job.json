@@ -1,0 +1,38 @@
+{
+ "fps": 24,
+ "res": 0.6,
+ "part_sec": 32,
+ "chapters": [
+  {
+   "dir": "ch01",
+   "title": "The Dead Star That Touched Earth",
+   "duration": 78.288
+  },
+  {
+   "dir": "ch02",
+   "title": "A Spoonful Weighs a Mountain",
+   "duration": 89.038
+  },
+  {
+   "dir": "ch03",
+   "title": "Gravity Stretches You Like Taffy",
+   "duration": 82.085
+  },
+  {
+   "dir": "ch04",
+   "title": "Your Gold Came From a Star Crash",
+   "duration": 90.41
+  },
+  {
+   "dir": "ch05",
+   "title": "The Strongest Magnet in the Universe",
+   "duration": 83.936
+  },
+  {
+   "dir": "ch06",
+   "title": "Hitting the Surface and the 2004 Flash",
+   "duration": 87.841
+  }
+ ],
+ "total": 511.6
+}

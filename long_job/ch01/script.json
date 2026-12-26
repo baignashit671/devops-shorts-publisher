@@ -1,0 +1,78 @@
+{
+ "title": "Neutron star ch1",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "tension",
+ "sources": [
+  "NASA Science, 'What's Inside a Dead Star?' (about 16 miles across, more mass than the Sun; atmosphere a couple of centimeters of hydrogen/helium; strongest magnets in the universe)",
+  "NASA Science, 'Neutron Stars Are Weird!' (sugar cube ~1 billion tons; up to two solar masses in a city-size sphere; fastest pulsar PSR J1748-2446ad spins 43,000 times a minute; magnetars ~1,000x stronger fields)",
+  "NASA, Swift / SGR 1806-20 giant flare, Dec 27 2004 (50,000 light-years; more energy than the Sun emits in 150,000 years; ~1,000 trillion gauss, credit card halfway to the Moon; within 10 ly would severely damage our atmosphere)"
+ ],
+ "lines": [
+  {
+   "text": "What if you fell into a neutron star?",
+   "caps": "*What if you | *fell into a | *neutron star?"
+  },
+  {
+   "text": "It's the crushed core of an exploded star, a ball only about sixteen miles across,",
+   "caps": "It's the *crushed | *core of an | *exploded star | a *ball only | about *sixteen miles across"
+  },
+  {
+   "text": "and it spins hundreds of times every second, sweeping beams across space like a lighthouse.",
+   "caps": "and it *spins | *hundreds of times | every *second | *sweeping beams across | space like a *lighthouse"
+  },
+  {
+   "text": "Twenty-two years ago tonight, one of these dead stars reached out and touched Earth, from fifty thousand light-years away.",
+   "caps": "*Twenty-two years ago | *tonight one of | *these dead stars | *reached out and | *touched Earth | from fifty *thousand | *light-years away"
+  },
+  {
+   "text": "So what would one do to you, up close?",
+   "caps": "So what *would | one *do to | you up *close?",
+   "gap": 0.6
+  },
+  {
+   "text": "First, its gravity grabs you and stretches you like taffy.",
+   "caps": "First its *gravity | *grabs you and | *stretches you like taffy"
+  },
+  {
+   "text": "Then its magnetism goes after the atoms you're made of.",
+   "caps": "Then its *magnetism | *goes after the | *atoms you're made of"
+  },
+  {
+   "text": "And the last one, the moment you actually hit the surface, is the scariest of all.",
+   "caps": "And the *last | one the *moment | you *actually hit | the *surface | is the *scariest | of *all"
+  },
+  {
+   "text": "Oh, and that flash that hit Earth? Stick around, because what it did to our sky is wild.",
+   "caps": "Oh and *that | *flash that hit | Earth? Stick *around | *because what it | *did to our | sky is *wild"
+  },
+  {
+   "text": "Okay. Let's fall.",
+   "caps": "*Okay Let's fall",
+   "gap": 0.7
+  },
+  {
+   "text": "Picture this: you're on a ship, drifting toward the strangest object in our galaxy.",
+   "caps": "*Picture this | *you're on a | ship *drifting toward | the *strangest object | in our *galaxy"
+  },
+  {
+   "text": "Long ago, a giant star blew itself apart, and its core collapsed so hard that more mass than the Sun got crushed into a ball the length of Manhattan.",
+   "caps": "*Long ago | a *giant star | blew *itself apart | and its *core | *collapsed so hard | that *more mass | than the *Sun | got *crushed into | a *ball the | length of *Manhattan"
+  },
+  {
+   "text": "Through the window, it doesn't look like much at first, just a tiny blue spark, flashing on and off.",
+   "caps": "*Through the window | it *doesn't look | like *much at | *first just a | tiny blue *spark | *flashing on and off"
+  },
+  {
+   "text": "Your copilot checks the readings and goes very quiet.",
+   "caps": "Your *copilot checks | the *readings and | goes very *quiet"
+  },
+  {
+   "text": "Because the first thing out here that can kill you isn't the light. It's the weight of a single spoonful.",
+   "caps": "*Because the first | *thing out here | that can *kill | you *isn't the | *light It's the | *weight of a | single *spoonful"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+ 0   0.30-  3.97  So what happens in the very last moment, when you finally hit?
+ 1   4.47- 10.15  A neutron star's atmosphere is only a couple of centimeters of hydrogen or helium.
+ 2  10.41- 14.30  Under that is a crust about ten billion times stronger than steel.
+ 3  14.56- 19.80  You'd slam into it at about two-thirds of the speed of light, and nothing about you could dent it.
+ 4  20.07- 22.97  All of that speed turns into energy in an instant.
+ 5  23.23- 30.30  Astronomer Phil Plait said the energy released would completely dwarf the entire arsenal of nuclear weapons.
+ 6  30.56- 36.60  From far away, telescopes would see a tiny flash of X-rays, and that flash would be you.
+ 7  36.86- 39.87  Now, about that flash that hit Earth. I promised.
+ 8  40.57- 50.45  On December twenty-seventh, 2004, a magnetar fifty thousand light-years away, on the far side of our galaxy, let out a giant flare.
+ 9  50.71- 57.54  In about a tenth of a second, it released more energy than our Sun puts out in a hundred and fifty thousand years.
+10  57.80- 63.28  And even from that far, it lit up Earth's upper atmosphere and disrupted the ionosphere.
+11  63.54- 70.20  Scientists said that if it had happened within ten light-years of us, it would have severely damaged our atmosphere.
+12  70.46- 74.51  Luckily, none of the ones we know about are anywhere near that close.
+13  75.11- 81.76  So tonight, when you look up at a quiet sky, remember that some of those dead stars are still out there, spinning.
+14  82.02- 86.78  If you want to see what happens when you fall into a black hole, watch this one next.
+data/narration.wav (87.84 s, am_michael x1.0) + data/lines.json. Next: words.py

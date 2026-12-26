@@ -1,0 +1,95 @@
+{
+ "duration": 83.936,
+ "cues": [
+  {
+   "t": 2.61,
+   "type": "whoosh"
+  },
+  {
+   "t": 8.585,
+   "type": "pop"
+  },
+  {
+   "t": 14.306,
+   "type": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 17.227,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 22.836,
+   "type": "whip"
+  },
+  {
+   "t": 27.431,
+   "type": "heartbeat"
+  },
+  {
+   "t": 28.231,
+   "type": "heartbeat"
+  },
+  {
+   "t": 30.109,
+   "type": "alarm",
+   "dur": 2.5,
+   "gain": 0.4
+  },
+  {
+   "t": 32.415,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 36.504,
+   "type": "whoosh"
+  },
+  {
+   "t": 43.016,
+   "type": "whip"
+  },
+  {
+   "t": 48.337,
+   "type": "slide",
+   "dur": 2.5,
+   "gain": 0.6
+  },
+  {
+   "t": 57.793,
+   "type": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 62.455,
+   "type": "boom",
+   "gain": 0.6
+  },
+  {
+   "t": 66.202,
+   "type": "impact",
+   "gain": 0.7
+  },
+  {
+   "t": 68.57,
+   "type": "whoosh"
+  },
+  {
+   "t": 74.437,
+   "type": "inhale",
+   "dur": 1,
+   "gain": 0.5
+  },
+  {
+   "t": 77.733,
+   "type": "riser",
+   "dur": 4.075999999999993
+  },
+  {
+   "t": 81.809,
+   "type": "boom",
+   "gain": 0.55
+  }
+ ]
+}

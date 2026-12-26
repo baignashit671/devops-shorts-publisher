@@ -1,0 +1,18 @@
+ 0   0.30-  2.43  How strong can a magnet actually get?
+ 1   2.69-  8.11  Earth's magnetic field is about half a gauss. That's what moves the needle on a compass.
+ 2   8.37- 11.61  A typical fridge magnet is around a hundred gauss.
+ 3  11.87- 15.33  An ordinary neutron star is about a trillion gauss.
+ 4  15.59- 22.66  And a special kind, called a magnetar, can be a thousand times stronger, around a thousand trillion gauss.
+ 5  22.92- 27.25  NASA says that's strong enough to wipe a credit card from halfway to the Moon.
+ 6  27.51- 29.59  Now imagine being right next to it.
+ 7  30.19- 36.32  Anything made of iron on your ship would be yanked toward it, from your tools to the bolts in the walls.
+ 8  36.58- 42.84  Even empty space around it gets strange. The field is strong enough to disturb the vacuum itself.
+ 9  43.10- 47.36  Normally, the electrons in your atoms sit in soft, round clouds.
+10  47.62- 54.29  In a field this strong, those clouds get squeezed into long, thin needles, all pointing the same way.
+11  54.55- 58.68  The chemistry that holds your molecules together simply stops working.
+12  58.94- 63.05  And magnetars have another trick. Their crust can crack in a starquake.
+13  63.31- 68.39  When that happens, the twisted magnetic field snaps and releases a giant flare.
+14  68.65- 73.96  For you, falling past it, that would be the end, long before you ever hit the ground.
+15  74.22- 77.05  But let's say you somehow made it through all of this.
+16  77.31- 82.88  Because the very last moment, when you actually hit the surface, is the scariest one yet.
+data/narration.wav (83.94 s, am_michael x1.0) + data/lines.json. Next: words.py

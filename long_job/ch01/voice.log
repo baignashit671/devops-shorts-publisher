@@ -1,0 +1,16 @@
+ 0   0.30-  2.33  What if you fell into a neutron star?
+ 1   2.59-  8.40  It's the crushed core of an exploded star, a ball only about sixteen miles across,
+ 2   8.85- 14.59  and it spins hundreds of times every second, sweeping beams across space like a lighthouse.
+ 3  14.85- 22.36  Twenty-two years ago tonight, one of these dead stars reached out and touched Earth, from fifty thousand light-years away.
+ 4  22.62- 24.54  So what would one do to you, up close?
+ 5  25.14- 28.68  First, its gravity grabs you and stretches you like taffy.
+ 6  28.94- 32.57  Then its magnetism goes after the atoms you're made of.
+ 7  32.83- 37.95  And the last one, the moment you actually hit the surface, is the scariest of all.
+ 8  38.21- 43.72  Oh, and that flash that hit Earth? Stick around, because what it did to our sky is wild.
+ 9  43.98- 45.13  Okay. Let's fall.
+10  45.84- 51.26  Picture this: you're on a ship, drifting toward the strangest object in our galaxy.
+11  51.52- 61.57  Long ago, a giant star blew itself apart, and its core collapsed so hard that more mass than the Sun got crushed into a ball the length of Manhattan.
+12  61.83- 67.70  Through the window, it doesn't look like much at first, just a tiny blue spark, flashing on and off.
+13  67.97- 71.23  Your copilot checks the readings and goes very quiet.
+14  71.49- 77.23  Because the first thing out here that can kill you isn't the light. It's the weight of a single spoonful.
+data/narration.wav (78.29 s, am_michael x1.0) + data/lines.json. Next: words.py

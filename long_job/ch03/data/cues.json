@@ -1,0 +1,98 @@
+{
+ "duration": 82.085,
+ "cues": [
+  {
+   "t": 3.553,
+   "type": "whip"
+  },
+  {
+   "t": 12.092,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 19.414,
+   "type": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 21.481,
+   "type": "whoosh"
+  },
+  {
+   "t": 23.016,
+   "type": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 25.479,
+   "type": "whoosh"
+  },
+  {
+   "t": 31.546,
+   "type": "whip"
+  },
+  {
+   "t": 35.27,
+   "type": "whoosh"
+  },
+  {
+   "t": 38.251,
+   "type": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 43.323,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 44.77,
+   "type": "slide",
+   "dur": 4,
+   "gain": 0.6
+  },
+  {
+   "t": 50.285,
+   "type": "whip"
+  },
+  {
+   "t": 55.727,
+   "type": "slide",
+   "dur": 3.5,
+   "gain": 0.6
+  },
+  {
+   "t": 59.692,
+   "type": "riser",
+   "dur": 1.2
+  },
+  {
+   "t": 62.941,
+   "type": "impact",
+   "gain": 0.6
+  },
+  {
+   "t": 64.814,
+   "type": "whoosh"
+  },
+  {
+   "t": 67.447,
+   "type": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 69.507,
+   "type": "whoosh"
+  },
+  {
+   "t": 74.259,
+   "type": "riser",
+   "dur": 5.127000000000004
+  },
+  {
+   "t": 80.301,
+   "type": "pop"
+  }
+ ]
+}

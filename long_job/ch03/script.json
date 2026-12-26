@@ -1,0 +1,84 @@
+{
+ "title": "Neutron star ch3",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "tension",
+ "sources": [
+  "ScienceAlert 2017, 'If an astronaut got too close to a neutron star...' (gravity ~200 billion x Earth's; pulled at ~2/3 light speed; crust 10 billion x stronger than steel; Phil Plait: energy would dwarf the entire nuclear arsenal; Moogega Cooper: 'you'd kinda get ripped to shreds')",
+  "NASA Science, 'Neutron Stars Are Weird!' (sugar cube ~1 billion tons; up to two solar masses in a city-size sphere; fastest pulsar PSR J1748-2446ad spins 43,000 times a minute; magnetars ~1,000x stronger fields)"
+ ],
+ "lines": [
+  {
+   "text": "Why would gravity pull harder on your feet than on your head?",
+   "caps": "Why would *gravity | pull *harder on | your *feet than | on your *head?"
+  },
+  {
+   "text": "Because near a neutron star, gravity changes a lot, even across the length of one body.",
+   "caps": "*Because near a | *neutron star | *gravity changes a | lot even *across | the *length of | one *body"
+  },
+  {
+   "text": "At the surface, gravity is about two hundred billion times stronger than here on Earth.",
+   "caps": "At the *surface | *gravity is about | two *hundred billion | times *stronger than | here on *Earth"
+  },
+  {
+   "text": "If you weigh a hundred and eighty pounds at home, you'd weigh about thirty-six trillion pounds there.",
+   "caps": "If you *weigh | a *hundred and | *eighty pounds at | home you'd *weigh | about *thirty-six trillion | *pounds there"
+  },
+  {
+   "text": "That's heavier than about fifty thousand Empire State Buildings.",
+   "caps": "That's *heavier than | about fifty *thousand | Empire State *Buildings"
+  },
+  {
+   "text": "But you never get to stand on it, because the difference between your feet and your head gets you first.",
+   "caps": "But you *never | get to *stand | *on it | because the *difference | *between your feet | and your *head | gets you *first"
+  },
+  {
+   "text": "Your feet are a little closer, so they get pulled a little harder.",
+   "caps": "Your *feet are | a *little closer | so they *get | *pulled a little harder"
+  },
+  {
+   "text": "Near a normal planet, that difference is tiny. Here, it becomes enormous.",
+   "caps": "Near a *normal | planet that *difference | is *tiny | Here it becomes *enormous"
+  },
+  {
+   "text": "Scientists have a real name for this. They call it spaghettification.",
+   "caps": "*Scientists have a | *real name for | this They *call | it *spaghettification",
+   "gap": 0.5
+  },
+  {
+   "text": "Your body gets stretched long and thin, like a noodle, while it's squeezed in from the sides.",
+   "caps": "Your *body gets | *stretched long and | *thin like a | *noodle while it's | *squeezed in from | the *sides"
+  },
+  {
+   "text": "One NASA engineer put it simply: in reality, you'd kinda get ripped to shreds.",
+   "caps": "One NASA *engineer | put it *simply | in *reality | you'd *kinda get | *ripped to shreds"
+  },
+  {
+   "text": "And you're not drifting anymore. You're falling faster, and faster.",
+   "caps": "And *you're not | *drifting anymore | You're *falling faster | and *faster"
+  },
+  {
+   "text": "Near the end, the star is pulling you along at around two-thirds of the speed of light.",
+   "caps": "Near the *end | the *star is | *pulling you along | at around *two-thirds | of the *speed | of *light"
+  },
+  {
+   "text": "That's fast enough to circle the Earth about five times in a single second.",
+   "caps": "That's fast *enough | to *circle the | *Earth about five | *times in a | *single second"
+  },
+  {
+   "text": "Through the window, the tiny spark has become a glowing wall.",
+   "caps": "*Through the window | the tiny *spark | has *become a | *glowing wall"
+  },
+  {
+   "text": "But wait. Before this star's magnet gets you, there's something about it that's way closer to home.",
+   "caps": "But *wait | *Before this star's | *magnet gets you | there's *something about | it *that's way | *closer to home"
+  },
+  {
+   "text": "Like, on your finger close.",
+   "caps": "*Like on your | *finger close"
+  }
+ ]
+}

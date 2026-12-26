@@ -1,0 +1,80 @@
+{
+ "title": "Neutron star ch6",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "tension",
+ "sources": [
+  "ScienceAlert 2017, 'If an astronaut got too close to a neutron star...' (gravity ~200 billion x Earth's; pulled at ~2/3 light speed; crust 10 billion x stronger than steel; Phil Plait: energy would dwarf the entire nuclear arsenal; Moogega Cooper: 'you'd kinda get ripped to shreds')",
+  "NASA Science, 'What's Inside a Dead Star?' (about 16 miles across, more mass than the Sun; atmosphere a couple of centimeters of hydrogen/helium; strongest magnets in the universe)",
+  "NASA, Swift / SGR 1806-20 giant flare, Dec 27 2004 (50,000 light-years; more energy than the Sun emits in 150,000 years; ~1,000 trillion gauss, credit card halfway to the Moon; within 10 ly would severely damage our atmosphere)",
+  "Harvard-Smithsonian CfA, 'Blast Affected Earth Halfway Across Milky Way' (flare disrupted Earth's ionosphere)"
+ ],
+ "lines": [
+  {
+   "text": "So what happens in the very last moment, when you finally hit?",
+   "caps": "So what *happens | in the *very | last *moment | when you *finally hit?",
+   "gap": 0.5
+  },
+  {
+   "text": "A neutron star's atmosphere is only a couple of centimeters of hydrogen or helium.",
+   "caps": "A *neutron star's | *atmosphere is only | a *couple of | *centimeters of hydrogen | or *helium"
+  },
+  {
+   "text": "Under that is a crust about ten billion times stronger than steel.",
+   "caps": "*Under that is | a *crust about | ten *billion times | *stronger than steel"
+  },
+  {
+   "text": "You'd slam into it at about two-thirds of the speed of light, and nothing about you could dent it.",
+   "caps": "*You'd slam into | it at *about | *two-thirds of the | *speed of light | and *nothing about | you could *dent it"
+  },
+  {
+   "text": "All of that speed turns into energy in an instant.",
+   "caps": "All of *that | *speed turns into | energy in an *instant"
+  },
+  {
+   "text": "Astronomer Phil Plait said the energy released would completely dwarf the entire arsenal of nuclear weapons.",
+   "caps": "*Astronomer Phil Plait | said the *energy | released would *completely | dwarf the *entire | *arsenal of nuclear weapons"
+  },
+  {
+   "text": "From far away, telescopes would see a tiny flash of X-rays, and that flash would be you.",
+   "caps": "From far *away | *telescopes would see | a tiny *flash | of *X-rays | and that *flash | *would be you"
+  },
+  {
+   "text": "Now, about that flash that hit Earth. I promised.",
+   "caps": "Now *about that | *flash that hit | Earth I *promised",
+   "gap": 0.7
+  },
+  {
+   "text": "On December twenty-seventh, 2004, a magnetar fifty thousand light-years away, on the far side of our galaxy, let out a giant flare.",
+   "caps": "On December *twenty-seventh | two *thousand four | a *magnetar fifty | thousand *light-years away | on the *far | *side of our | *galaxy let out | a *giant flare"
+  },
+  {
+   "text": "In about a tenth of a second, it released more energy than our Sun puts out in a hundred and fifty thousand years.",
+   "caps": "In *about a | *tenth of a | second it *released | more *energy than | our Sun *puts | *out in a | *hundred and fifty | *thousand years"
+  },
+  {
+   "text": "And even from that far, it lit up Earth's upper atmosphere and disrupted the ionosphere.",
+   "caps": "And *even from | that *far | it *lit up | Earth's upper *atmosphere | and disrupted the *ionosphere"
+  },
+  {
+   "text": "Scientists said that if it had happened within ten light-years of us, it would have severely damaged our atmosphere.",
+   "caps": "*Scientists said that | if it *had | *happened within ten | *light-years of us | it would *have | severely damaged our *atmosphere"
+  },
+  {
+   "text": "Luckily, none of the ones we know about are anywhere near that close.",
+   "caps": "*Luckily none of | the *ones we | *know about are | *anywhere near that close",
+   "gap": 0.6
+  },
+  {
+   "text": "So tonight, when you look up at a quiet sky, remember that some of those dead stars are still out there, spinning.",
+   "caps": "So *tonight | *when you look | *up at a | *quiet sky | *remember that some | of *those dead | *stars are still | out there *spinning"
+  },
+  {
+   "text": "If you want to see what happens when you fall into a black hole, watch this one next.",
+   "caps": "If you *want | to *see what | *happens when you | *fall into a | *black hole | *watch this one next"
+  }
+ ]
+}

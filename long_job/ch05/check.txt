@@ -1,0 +1,98 @@
+duration 83.94 s
+S01     0.00 →   2.61  (2.61 s)  Max CU curious: how strong can a magnet get?
+S02     2.61 →   8.29  (5.68 s)  gauss ladder: Earth
+S03     8.29 →  11.79  (3.50 s)  gauss ladder: fridge magnet
+S04    11.79 →  15.51  (3.73 s)  Max MS shocked: a trillion gauss
+S05    15.51 →  22.84  (7.32 s)  gauss ladder: magnetar bar shoots off
+S06    22.84 →  27.43  (4.60 s)  magnetar with glowing field: credit card halfway to the Moon
+S07    27.43 →  30.11  (2.68 s)  Max CU worried: imagine being next to it
+S08    30.11 →  36.50  (6.39 s)  two-shot: alarm, ship shakes, crew braces
+S09    36.50 →  43.02  (6.51 s)  field lines glowing hard around the star
+S10    43.02 →  47.54  (4.52 s)  atoms: soft round electron clouds
+S11    47.54 →  54.47  (6.93 s)  atoms squeezed into needles along the field
+S12    54.47 →  58.86  (4.39 s)  Max CU shocked: chemistry stops
+S13    58.86 →  63.23  (4.37 s)  surface cracks: starquake (shake)
+S14    63.23 →  68.57  (5.34 s)  giant flare bursts from the magnetar
+S15    68.57 →  74.14  (5.57 s)  Max MS worried; window flashes
+S16    74.14 →  77.23  (3.10 s)  Max MS relieved breath: say you made it
+S17    77.23 →  83.94  (6.70 s)  falling POV toward the surface: danger 3
+captions:
+    0.25–1.12   How *strong can
+    1.12–2.64   a magnet *actually get?
+    2.64–3.96   Earth's *magnetic field
+    3.96–4.88   is about *half
+    4.88–5.42   a *gauss
+    5.42–6.49   *That's what moves
+    6.49–7.41   the *needle on
+    7.41–8.31   a *compass
+    8.31–9.41   A *typical fridge
+    9.41–10.51  *magnet is around
+   10.51–11.82  a *hundred gauss
+   11.82–13.13  An *ordinary neutron
+   13.13–14.13  *star is about
+   14.13–15.54  a *trillion gauss
+   15.54–16.35  And a *special
+   16.35–17.24  kind *called a
+   17.24–18.57  *magnetar can be
+   18.57–19.51  a *thousand times
+   19.51–21.09  *stronger around a
+   21.09–22.87  *thousand trillion gauss
+   22.87–23.76  NASA says *that's
+   23.76–24.70  *strong enough to
+   24.70–25.50  wipe a *credit
+   25.50–26.48  card from *halfway
+   26.48–27.46  to the *Moon
+   27.46–28.49  Now *imagine being
+   28.49–30.14  *right next to it
+   30.14–30.99  *Anything made of
+   30.99–31.69  *iron on your
+   31.69–32.42  *ship would be
+   32.42–33.82  *yanked toward it
+   33.82–34.73  from your *tools
+   34.73–35.50  to the *bolts
+   35.50–36.53  in the *walls
+   36.53–37.64  Even *empty space
+   37.64–38.64  *around it gets
+   38.64–39.80  *strange The field
+   39.80–40.91  is *strong enough
+   40.91–41.91  to *disturb the
+   41.91–43.05  *vacuum itself
+   43.05–44.63  Normally the *electrons
+   44.63–45.64  in your *atoms
+   45.64–46.65  sit in *soft
+   46.65–47.57  round *clouds
+   47.57–48.10  In a *field
+   48.10–49.19  this *strong
+   49.19–50.28  those *clouds get
+   50.28–51.62  *squeezed into long
+   51.62–52.74  thin *needles
+   52.74–53.70  all *pointing the
+   53.70–54.50  *same way
+   54.50–55.64  The *chemistry that
+   55.64–56.88  holds your *molecules
+   56.88–58.89  *together simply stops working
+   58.89–59.99  And *magnetars have
+   59.99–60.78  *another trick
+   60.78–61.74  Their *crust can
+   61.74–63.26  crack in a *starquake
+   63.26–64.54  When that *happens
+   64.54–65.83  the twisted *magnetic
+   65.83–66.87  *field snaps and
+   66.87–68.60  *releases a giant flare
+   68.60–69.26  *For you
+   69.26–70.53  *falling past it
+   70.53–71.05  that *would be
+   71.05–71.91  the *end
+   71.91–72.79  long *before you
+   72.79–74.17  ever hit the *ground
+   74.17–74.88  But *let's say
+   74.88–75.76  you *somehow made
+   75.76–76.55  it *through all
+   76.55–77.26  of *this
+   77.26–78.19  *Because the very
+   78.19–79.24  last *moment
+   79.24–80.12  when you *actually
+   80.12–81.35  hit the *surface
+   81.35–82.31  is the *scariest
+   82.31–83.94  one *yet
+CHECK OK

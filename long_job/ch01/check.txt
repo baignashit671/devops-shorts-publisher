@@ -1,0 +1,94 @@
+duration 78.29 s
+S01     0.00 →   2.51  (2.51 s)  pole-on neutron star, beam sweeps at camera, eye-like
+S02     2.51 →   8.77  (6.26 s)  slow orbit, 16 MILES pill
+S03     8.77 →  14.77  (6.00 s)  wide: beams sweeping like a lighthouse
+S04    14.77 →  19.74  (4.97 s)  magnetar flare bursts outward
+S05    19.74 →  22.54  (2.80 s)  flare wave sweeps over Earth, atmosphere lights up
+S06    22.54 →  25.06  (2.52 s)  Max CU curious, tilts head, looks to camera
+S07    25.06 →  28.86  (3.80 s)  x-ray Max stretched: danger 1 gravity
+S08    28.86 →  32.75  (3.89 s)  atoms: electron clouds squeezed into needles: danger 2
+S09    32.75 →  38.13  (5.38 s)  falling POV toward glowing surface: danger 3
+S10    38.13 →  41.39  (3.26 s)  Max MS: glances at window, then to camera
+S11    41.39 →  45.76  (4.37 s)  title card over the slowly turning star
+S12    45.76 →  51.44  (5.69 s)  cabin two-shot: Max + copilot, star in window
+S13    51.44 →  55.47  (4.03 s)  supernova: blast shell flies outward
+S14    55.47 →  61.75  (6.28 s)  core collapses into a tiny bright ball
+S15    61.75 →  65.49  (3.74 s)  side: Max turns to look out the window
+S16    65.49 →  67.89  (2.40 s)  window POV: tiny blue spark flashing
+S17    67.89 →  71.41  (3.52 s)  copilot MS: reads screen, goes still; Max glances at her
+S18    71.41 →  78.29  (6.88 s)  Max CU: worried → shocked on "weight"
+captions:
+    0.25–0.93   *What if you
+    0.93–1.61   *fell into a
+    1.61–2.54   *neutron star?
+    2.54–3.45   It's the *crushed
+    3.45–4.13   *core of an
+    4.13–5.50   *exploded star
+    5.50–6.45   a *ball only
+    6.45–8.80   about *sixteen miles across
+    8.80–9.53   and it *spins
+    9.53–10.47  *hundreds of times
+   10.47–11.71  every *second
+   11.71–13.04  *sweeping beams across
+   13.04–14.80  space like a *lighthouse
+   14.80–15.84  *Twenty-two years ago
+   15.84–17.35  *tonight one of
+   17.35–18.58  *these dead stars
+   18.58–19.75  *reached out and
+   19.75–20.83  *touched Earth
+   20.83–21.66  from fifty *thousand
+   21.66–22.57  *light-years away
+   22.57–23.20  So what *would
+   23.20–23.70  one *do to
+   23.70–25.09  you up *close?
+   25.09–26.32  First its *gravity
+   26.32–27.18  *grabs you and
+   27.18–28.89  *stretches you like taffy
+   28.89–30.12  Then its *magnetism
+   30.12–31.15  *goes after the
+   31.15–32.78  *atoms you're made of
+   32.78–33.37  And the *last
+   33.37–34.56  one the *moment
+   34.56–35.47  you *actually hit
+   35.47–36.51  the *surface
+   36.51–37.44  is the *scariest
+   37.44–38.16  of *all
+   38.16–39.16  Oh and *that
+   39.16–40.12  *flash that hit
+   40.12–41.40  Earth? Stick *around
+   41.40–42.28  *because what it
+   42.28–42.96  *did to our
+   42.96–43.93  sky is *wild
+   43.93–45.78  *Okay Let's fall
+   45.78–47.00  *Picture this
+   47.00–47.50  *you're on a
+   47.50–49.07  ship *drifting toward
+   49.07–50.31  the *strangest object
+   50.31–51.47  in our *galaxy
+   51.47–52.39  *Long ago
+   52.39–53.23  a *giant star
+   53.23–54.96  blew *itself apart
+   54.96–55.79  and its *core
+   55.79–56.85  *collapsed so hard
+   56.85–57.78  that *more mass
+   57.78–58.60  than the *Sun
+   58.60–59.62  got *crushed into
+   59.62–60.36  a *ball the
+   60.36–61.78  length of *Manhattan
+   61.78–63.19  *Through the window
+   63.19–64.11  it *doesn't look
+   64.11–64.94  like *much at
+   64.94–65.88  *first just a
+   65.88–66.97  tiny blue *spark
+   66.97–67.92  *flashing on and off
+   67.92–69.12  Your *copilot checks
+   69.12–70.17  the *readings and
+   70.17–71.44  goes very *quiet
+   71.44–72.42  *Because the first
+   72.42–73.26  *thing out here
+   73.26–74.07  that can *kill
+   74.07–74.83  you *isn't the
+   74.83–75.63  *light It's the
+   75.63–76.35  *weight of a
+   76.35–78.29  single *spoonful
+CHECK OK

@@ -1,0 +1,109 @@
+{
+ "duration": 82.085,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why would gravity pull harder on your feet than on your head?",
+   "start": 0.3,
+   "end": 3.373
+  },
+  {
+   "i": 1,
+   "text": "Because near a neutron star, gravity changes a lot, even across the length of one body.",
+   "start": 3.633,
+   "end": 9.674
+  },
+  {
+   "i": 2,
+   "text": "At the surface, gravity is about two hundred billion times stronger than here on Earth.",
+   "start": 9.933,
+   "end": 15.237
+  },
+  {
+   "i": 3,
+   "text": "If you weigh a hundred and eighty pounds at home, you'd weigh about thirty-six trillion pounds there.",
+   "start": 15.497,
+   "end": 21.301
+  },
+  {
+   "i": 4,
+   "text": "That's heavier than about fifty thousand Empire State Buildings.",
+   "start": 21.561,
+   "end": 25.299
+  },
+  {
+   "i": 5,
+   "text": "But you never get to stand on it, because the difference between your feet and your head gets you first.",
+   "start": 25.559,
+   "end": 31.366
+  },
+  {
+   "i": 6,
+   "text": "Your feet are a little closer, so they get pulled a little harder.",
+   "start": 31.626,
+   "end": 35.09
+  },
+  {
+   "i": 7,
+   "text": "Near a normal planet, that difference is tiny. Here, it becomes enormous.",
+   "start": 35.35,
+   "end": 39.9
+  },
+  {
+   "i": 8,
+   "text": "Scientists have a real name for this. They call it spaghettification.",
+   "start": 40.16,
+   "end": 44.35
+  },
+  {
+   "i": 9,
+   "text": "Your body gets stretched long and thin, like a noodle, while it's squeezed in from the sides.",
+   "start": 44.85,
+   "end": 50.105
+  },
+  {
+   "i": 10,
+   "text": "One NASA engineer put it simply: in reality, you'd kinda get ripped to shreds.",
+   "start": 50.365,
+   "end": 55.547
+  },
+  {
+   "i": 11,
+   "text": "And you're not drifting anymore. You're falling faster, and faster.",
+   "start": 55.807,
+   "end": 59.512
+  },
+  {
+   "i": 12,
+   "text": "Near the end, the star is pulling you along at around two-thirds of the speed of light.",
+   "start": 59.772,
+   "end": 64.634
+  },
+  {
+   "i": 13,
+   "text": "That's fast enough to circle the Earth about five times in a single second.",
+   "start": 64.894,
+   "end": 69.327
+  },
+  {
+   "i": 14,
+   "text": "Through the window, the tiny spark has become a glowing wall.",
+   "start": 69.587,
+   "end": 73.079
+  },
+  {
+   "i": 15,
+   "text": "But wait. Before this star's magnet gets you, there's something about it that's way closer to home.",
+   "start": 73.339,
+   "end": 79.225
+  },
+  {
+   "i": 16,
+   "text": "Like, on your finger close.",
+   "start": 79.486,
+   "end": 81.025
+  }
+ ]
+}

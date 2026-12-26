@@ -1,0 +1,84 @@
+{
+ "title": "Neutron star ch5",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "tension",
+ "sources": [
+  "NASA, Swift / SGR 1806-20 giant flare, Dec 27 2004 (50,000 light-years; more energy than the Sun emits in 150,000 years; ~1,000 trillion gauss, credit card halfway to the Moon; within 10 ly would severely damage our atmosphere)",
+  "NASA Science, 'Neutron Stars Are Weird!' (sugar cube ~1 billion tons; up to two solar masses in a city-size sphere; fastest pulsar PSR J1748-2446ad spins 43,000 times a minute; magnetars ~1,000x stronger fields)"
+ ],
+ "lines": [
+  {
+   "text": "How strong can a magnet actually get?",
+   "caps": "How *strong can | a magnet *actually get?"
+  },
+  {
+   "text": "Earth's magnetic field is about half a gauss. That's what moves the needle on a compass.",
+   "caps": "Earth's *magnetic field | is about *half | a *gauss | *That's what moves | the *needle on | a *compass"
+  },
+  {
+   "text": "A typical fridge magnet is around a hundred gauss.",
+   "caps": "A *typical fridge | *magnet is around | a *hundred gauss"
+  },
+  {
+   "text": "An ordinary neutron star is about a trillion gauss.",
+   "caps": "An *ordinary neutron | *star is about | a *trillion gauss"
+  },
+  {
+   "text": "And a special kind, called a magnetar, can be a thousand times stronger, around a thousand trillion gauss.",
+   "caps": "And a *special | kind *called a | *magnetar can be | a *thousand times | *stronger around a | *thousand trillion gauss"
+  },
+  {
+   "text": "NASA says that's strong enough to wipe a credit card from halfway to the Moon.",
+   "caps": "NASA says *that's | *strong enough to | wipe a *credit | card from *halfway | to the *Moon"
+  },
+  {
+   "text": "Now imagine being right next to it.",
+   "caps": "Now *imagine being | *right next to it",
+   "gap": 0.6
+  },
+  {
+   "text": "Anything made of iron on your ship would be yanked toward it, from your tools to the bolts in the walls.",
+   "caps": "*Anything made of | *iron on your | *ship would be | *yanked toward it | from your *tools | to the *bolts | in the *walls"
+  },
+  {
+   "text": "Even empty space around it gets strange. The field is strong enough to disturb the vacuum itself.",
+   "caps": "Even *empty space | *around it gets | *strange The field | is *strong enough | to *disturb the | *vacuum itself"
+  },
+  {
+   "text": "Normally, the electrons in your atoms sit in soft, round clouds.",
+   "caps": "Normally the *electrons | in your *atoms | sit in *soft | round *clouds"
+  },
+  {
+   "text": "In a field this strong, those clouds get squeezed into long, thin needles, all pointing the same way.",
+   "caps": "In a *field | this *strong | those *clouds get | *squeezed into long | thin *needles | all *pointing the | *same way"
+  },
+  {
+   "text": "The chemistry that holds your molecules together simply stops working.",
+   "caps": "The *chemistry that | holds your *molecules | *together simply stops working"
+  },
+  {
+   "text": "And magnetars have another trick. Their crust can crack in a starquake.",
+   "caps": "And *magnetars have | *another trick | Their *crust can | crack in a *starquake"
+  },
+  {
+   "text": "When that happens, the twisted magnetic field snaps and releases a giant flare.",
+   "caps": "When that *happens | the twisted *magnetic | *field snaps and | *releases a giant flare"
+  },
+  {
+   "text": "For you, falling past it, that would be the end, long before you ever hit the ground.",
+   "caps": "*For you | *falling past it | that *would be | the *end | long *before you | ever hit the *ground"
+  },
+  {
+   "text": "But let's say you somehow made it through all of this.",
+   "caps": "But *let's say | you *somehow made | it *through all | of *this"
+  },
+  {
+   "text": "Because the very last moment, when you actually hit the surface, is the scariest one yet.",
+   "caps": "*Because the very | last *moment | when you *actually | hit the *surface | is the *scariest | one *yet"
+  }
+ ]
+}

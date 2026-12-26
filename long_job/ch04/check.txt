@@ -1,0 +1,103 @@
+duration 90.41 s
+S01     0.00 →   5.16  (5.16 s)  gold ring turning on velvet
+S02     5.16 →  11.54  (6.38 s)  Max MS talk: the common belief
+S03    11.54 →  16.69  (5.15 s)  Max MS: head shake, normal stars cannot
+S04    16.69 →  23.62  (6.92 s)  neutron star with field: flood of neutrons
+S05    23.62 →  27.86  (4.24 s)  Earth + date card Aug 17 2017
+S06    27.86 →  34.79  (6.93 s)  LIGO detectors WA + LA, ripple passes
+S07    34.79 →  40.03  (5.24 s)  two neutron stars spiral in, ripples
+S08    40.03 →  46.49  (6.46 s)  inspiral closer, 130 million light-years
+S09    46.49 →  51.13  (4.64 s)  two-shot: Max and copilot turn to the screen
+S10    51.13 →  58.10  (6.96 s)  merger flash, gold cloud blooms
+S11    58.10 →  64.82  (6.72 s)  gold cloud wide, up to an Earth of gold
+S12    64.82 →  68.38  (3.56 s)  Max MS curious: a lot of our gold
+S13    68.38 →  72.76  (4.38 s)  ring with golden sparks: forged before the Sun
+S14    72.76 →  77.68  (4.92 s)  ring close, sparks: atoms from a collision
+S15    77.68 →  82.78  (5.10 s)  Max MS: subscribe line, warm
+S16    82.78 →  90.41  (7.63 s)  Max CU worried as the magnet wakes, lamps flicker
+captions:
+    0.25–0.85   *Look at a
+    0.85–1.48   *gold ring
+    1.48–2.22   or a *gold
+    2.22–3.27   *chain Where did
+    3.27–5.19   that *gold come from?
+    5.19–6.14   Most *people think
+    6.14–7.04   gold just *formed
+    7.04–8.60   *inside the Earth
+    8.60–9.92   or inside *ordinary
+    9.92–11.57  *stars like our Sun
+   11.57–12.47  But a *normal
+   12.47–13.47  *star can't make
+   13.47–14.37  *much gold at
+   14.37–15.21  all It *just
+   15.21–16.72  isn't *violent enough
+   16.72–17.97  To *build gold
+   17.97–18.86  you *need a
+   18.86–20.26  flood of *neutrons
+   20.26–21.24  all at *once
+   21.24–22.12  and *neutron stars
+   22.12–22.76  are *made of
+   22.76–23.65  *exactly that
+   23.65–25.17  On August *seventeenth
+   25.17–25.71  twenty *seventeen
+   25.71–27.42  two giant *detectors
+   27.42–28.88  one in *Washington
+   28.88–30.07  *State and one
+   30.07–31.23  in *Louisiana
+   31.23–32.25  *felt a tiny
+   32.25–33.76  ripple pass *through
+   33.76–34.82  the *Earth
+   34.82–35.38  It *was a
+   35.38–36.95  *gravitational wave
+   36.95–37.96  from two *neutron
+   37.96–39.15  stars *spiraling into
+   39.15–40.06  each *other
+   40.06–41.03  The crash *happened
+   41.03–41.87  about a *hundred
+   41.87–42.84  and thirty *million
+   42.84–44.20  *light-years away
+   44.20–45.34  while *dinosaurs still
+   45.34–46.52  *walked the Earth
+   46.52–47.49  The LIGO *detectors
+   47.49–48.51  *caught it
+   48.51–49.59  and *telescopes around
+   49.59–50.46  the world *turned
+   50.46–51.16  to *look
+   51.16–51.72  *And in the
+   51.72–52.83  glowing *wreckage
+   52.83–53.80  they *found the
+   53.80–55.22  *fingerprints of freshly
+   55.22–56.55  made heavy *elements
+   56.55–58.13  like gold and *platinum
+   58.13–59.25  One NASA *estimate
+   59.25–60.33  says that *single
+   60.33–61.31  *crash may have
+   61.31–62.18  *made as much
+   62.18–63.01  *gold as the
+   63.01–63.79  *mass of an
+   63.79–64.85  *entire Earth
+   64.85–65.91  So *scientists now
+   65.91–66.68  *think a lot
+   66.68–67.46  of the *gold
+   67.46–68.33  on our *planet
+   68.33–69.20  was *forged in
+   69.20–70.77  *crashes like this
+   70.77–71.72  long *before the
+   71.72–72.79  Sun was *born
+   72.79–73.86  *Which means that
+   73.86–74.79  *ring may hold
+   74.79–75.91  atoms made *inside
+   75.91–77.71  a neutron star *collision
+   77.71–78.61  If that *blew
+   78.61–79.35  your *mind
+   79.35–80.31  *subscribe to How
+   80.31–80.94  *Things Run
+   80.94–81.72  *There's a new
+   81.72–82.81  one *every day
+   82.81–83.74  But that *crash
+   83.74–84.81  *happened long ago
+   84.81–85.98  You're still *falling
+   85.98–87.00  *toward one right
+   87.00–88.11  *now and its
+   88.11–90.41  *magnet is waking up
+CHECK OK

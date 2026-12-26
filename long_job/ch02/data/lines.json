@@ -1,0 +1,115 @@
+{
+ "duration": 89.038,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How heavy can something sixteen miles wide really be?",
+   "start": 0.3,
+   "end": 3.432
+  },
+  {
+   "i": 1,
+   "text": "Imagine scooping up one sugar cube of neutron star material and carrying it home.",
+   "start": 3.692,
+   "end": 9.1
+  },
+  {
+   "i": 2,
+   "text": "Here on Earth, that little cube would weigh about a billion tons.",
+   "start": 9.36,
+   "end": 13.178
+  },
+  {
+   "i": 3,
+   "text": "That's heavier than every car in America, all put together.",
+   "start": 13.438,
+   "end": 16.912
+  },
+  {
+   "i": 4,
+   "text": "That's as much as an entire mountain, packed into something smaller than a dice.",
+   "start": 17.172,
+   "end": 21.688
+  },
+  {
+   "i": 5,
+   "text": "You couldn't lift it, of course. It would punch straight through the floor.",
+   "start": 21.948,
+   "end": 25.533
+  },
+  {
+   "i": 6,
+   "text": "But that's not even the worst part.",
+   "start": 25.793,
+   "end": 27.525
+  },
+  {
+   "i": 7,
+   "text": "As you get closer, the flashing turns into beams, two of them, whipping past your ship.",
+   "start": 28.225,
+   "end": 33.207
+  },
+  {
+   "i": 8,
+   "text": "This kind of neutron star is called a pulsar, and those beams are how we found them.",
+   "start": 33.468,
+   "end": 38.545
+  },
+  {
+   "i": 9,
+   "text": "In 1967, astronomers picked up a radio signal so perfectly regular that they nicknamed it LGM-1, for little green men.",
+   "start": 38.805,
+   "end": 48.724
+  },
+  {
+   "i": 10,
+   "text": "The signal was found by a young graduate student named Jocelyn Bell Burnell, and it changed astronomy forever.",
+   "start": 48.984,
+   "end": 56.025
+  },
+  {
+   "i": 11,
+   "text": "It wasn't aliens. It was a dead star, spinning like a top.",
+   "start": 56.285,
+   "end": 60.061
+  },
+  {
+   "i": 12,
+   "text": "And some of them spin unbelievably fast.",
+   "start": 60.321,
+   "end": 62.616
+  },
+  {
+   "i": 13,
+   "text": "The record holder, a pulsar out in a star cluster, turns about forty-three thousand times every minute.",
+   "start": 62.876,
+   "end": 69.819
+  },
+  {
+   "i": 14,
+   "text": "That's more than seven hundred spins every single second.",
+   "start": 70.079,
+   "end": 73.387
+  },
+  {
+   "i": 15,
+   "text": "At its equator, the surface would be racing along at about a quarter of the speed of light.",
+   "start": 73.647,
+   "end": 78.57
+  },
+  {
+   "i": 16,
+   "text": "Your ship's engines are pushing as hard as they can to hold you back.",
+   "start": 78.83,
+   "end": 82.734
+  },
+  {
+   "i": 17,
+   "text": "Then an alarm goes off, because something is pulling on your feet harder than on your head.",
+   "start": 82.994,
+   "end": 87.978
+  }
+ ]
+}
