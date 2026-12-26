@@ -1,0 +1,161 @@
+{
+  "slug": "q012_linux_disk_full_interview",
+  "tag": "LINUX · INTERVIEW Q12",
+  "title": "Production Disk Full",
+  "title_highlight": "Zero Downtime Fix?",
+  "steps": [
+    "Identify",
+    "Analyze",
+    "Clear"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Production is down because the Linux server disk is 100% full. How do you identify the culprit?",
+      "label": "Interview question",
+      "text": "How to fix a Linux server disk 100% full without downtime?",
+      "highlight": [
+        "100% full"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Disk Management",
+        "meta": "ns: production-db",
+        "chart_label": "IOPS / LATENCY",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I check four things: first, df to see mount points, then du to find big folders, lsof for open files, and finally check for deleted file handles.",
+      "label": "Analysis checklist",
+      "label_icon": "check",
+      "items": [
+        {
+          "icon": "terminal",
+          "tone": "info",
+          "title": "df -h",
+          "sub": "Check mount usage",
+          "cue": "df"
+        },
+        {
+          "icon": "folder",
+          "tone": "warn",
+          "title": "du -sh *",
+          "sub": "Locate huge dirs",
+          "cue": "du"
+        },
+        {
+          "icon": "eye",
+          "tone": "neutral",
+          "title": "lsof | grep del",
+          "sub": "Find ghost files",
+          "cue": "lsof"
+        },
+        {
+          "icon": "x",
+          "tone": "bad",
+          "title": "deleted handles",
+          "sub": "Release disk space",
+          "cue": "deleted"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I run lsof with grep deleted to find files still held by processes, then restart the service to reclaim that space without rebooting.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ lsof / | grep deleted",
+        "  nginx 1234 root 5w REG 8,1 10G 12345 /var/log/app.log (deleted)",
+        "! nginx 1234 root 5w REG 8,1 10G 12345 /var/log/app.log (deleted)",
+        "$ systemctl restart nginx",
+        "+ systemctl status nginx"
+      ],
+      "note": "Restarting processes releases unlinked file descriptors.",
+      "note_highlight": [
+        "releases"
+      ],
+      "cues": [
+        "restart"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "I clear the space by restarting the service, then implement log rotation and set up alerts to prevent this from ever happening again.",
+      "label": "Strong answer",
+      "title": "Clear space and automate",
+      "highlight": [
+        "rotation"
+      ],
+      "points": [
+        "Restart service to release handles",
+        "Configure logrotate for all logs",
+        "Set Prometheus alerts at 80 percent"
+      ],
+      "cues": [
+        "restarting",
+        "log",
+        "alerts"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "What specific flag do you use to exclude network mounts? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Exclude network mount flag?",
+      "highlight": [
+        "flag"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q13 · High latency after deploy",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "linux disk full",
+    "secondary": [
+      "lsof deleted files",
+      "linux troubleshooting",
+      "disk usage analysis",
+      "devops interview questions"
+    ],
+    "title": "How To Fix Linux Disk Full Without Downtime #shorts",
+    "description": "How do you handle a production Linux disk full scenario without downtime? Senior engineers use lsof to find deleted files still held by processes and restart services to reclaim space. This prevents server crashes and avoids unnecessary reboots in your production cluster. We also cover log rotation and setting up early warning alerts to catch storage issues before they impact your users. Subscribe for a new DevOps interview question every day.\n\n#shorts #linux #devops #devopsinterview",
+    "hashtags": [
+      "linux",
+      "devops"
+    ],
+    "tags": [
+      "linux disk full",
+      "lsof deleted files",
+      "linux troubleshooting",
+      "disk usage analysis",
+      "devops interview questions",
+      "linux server maintenance",
+      "fix disk full without downtime",
+      "system administration",
+      "linux command line",
+      "production troubleshooting",
+      "linux storage management",
+      "devops engineer interview",
+      "how to clear disk space linux",
+      "devops interview questions and answers",
+      "sre interview questions"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
