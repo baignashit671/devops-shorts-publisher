@@ -9,3 +9,4 @@ Kubernetes requests too high — pods Pending while nodes look empty
 Docker image is 2 GB — shrink it with multi-stage builds and distroless
 Terraform state lock error in a team pipeline — fix it safely
 Linux server disk 100% full — find and fix without downtime
+High latency after a deploy — find the cause with Prometheus and Grafana

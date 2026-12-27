@@ -1,0 +1,160 @@
+{
+  "slug": "q013_debug_high_latency_deploy",
+  "tag": "K8S · INTERVIEW Q13",
+  "title": "High Latency Deploy",
+  "title_highlight": "What Broke P99?",
+  "steps": [
+    "Triage",
+    "Isolate",
+    "Resolve"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Checkout is hemorrhaging revenue right now: you have high latency after deploy, p99 hit four seconds. Where do you look first?",
+      "label": "Interview question",
+      "text": "Checkout p99 spiked to four seconds immediately after deploy. How do you find the root cause?",
+      "highlight": [
+        "root cause"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "P99 Latency Spike",
+        "meta": "svc: checkout-api",
+        "chart_label": "P99 LATENCY / 15M",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Never guess. I correlate Grafana deploy markers with duration histograms, check database query pools, verify CPU throttling, and inspect downstream dependencies.",
+      "label": "Triage vectors",
+      "label_icon": "chart",
+      "items": [
+        {
+          "icon": "chart",
+          "tone": "good",
+          "title": "Histogram p99",
+          "sub": "le bucket breakdown",
+          "cue": "histograms"
+        },
+        {
+          "icon": "db",
+          "tone": "warn",
+          "title": "DB Conn Pool",
+          "sub": "wait duration metrics",
+          "cue": "database"
+        },
+        {
+          "icon": "bolt",
+          "tone": "bad",
+          "title": "CPU Throttling",
+          "sub": "cgroups v2 limits",
+          "cue": "throttling"
+        },
+        {
+          "icon": "cloud",
+          "tone": "neutral",
+          "title": "Downstream API",
+          "sub": "client call duration",
+          "cue": "downstream"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I run PromQL against our histogram buckets to isolate the slow path, then check container throttling in Kubernetes.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ promql 'histogram_quantile(0.99, sum(rate(http_request_duration_seconds_bucket[5m])) by (le, route))'",
+        "  /checkout/pay -> 3.82s (baseline 120ms)",
+        "! sum(rate(container_cpu_cfs_throttled_periods_total{pod=~\"checkout.*\"}[5m])) > 0.4",
+        "$ kubectl top pod -l app=checkout",
+        "+ pod/checkout-78d9-x8k2 cpu 1980m (limit 2000m)"
+      ],
+      "note": "CPU throttling silently spikes p99 request latency",
+      "note_highlight": [
+        "throttling"
+      ],
+      "cues": [
+        "throttling"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "The deploy introduced unindexed queries that saturated the CPU limit. We roll back with Argo CD, scale pod limits, and add an index.",
+      "label": "Strong answer",
+      "title": "Correlate Metrics and Rollback Fast",
+      "highlight": [
+        "Rollback"
+      ],
+      "points": [
+        "Correlate p99 route histograms with CPU throttles",
+        "Instant rollback via Argo CD automated canary",
+        "Fix missing database index in staging profiling"
+      ],
+      "cues": [
+        "Argo",
+        "scale",
+        "index"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Would you raise CPU limits or rollback immediately? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Raise limits or rollback immediately?",
+      "highlight": [
+        "rollback"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q14 · Image Has 300 CVEs: Fix Order",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "high latency after deploy",
+    "secondary": [
+      "prometheus p99 latency",
+      "grafana cpu throttling",
+      "kubernetes latency debugging",
+      "promql histogram quantile"
+    ],
+    "title": "High Latency After Deploy? Find It in Seconds #shorts",
+    "description": "Facing high latency after deploy during a critical release? In this scenario, p99 latency spikes immediately after rolling out a new release to production. Learn how senior engineers use PromQL histogram quantile queries to isolate the failing route and correlate Grafana markers with container CPU throttling. Discover why automated rollback pipelines in Argo CD beat blind limit increases when unindexed queries saturate your worker nodes. Subscribe for a new DevOps interview question every day.\n\n#shorts #prometheus #kubernetes #devopsinterview #devops",
+    "hashtags": [
+      "prometheus",
+      "kubernetes"
+    ],
+    "tags": [
+      "high latency after deploy",
+      "prometheus p99 latency",
+      "grafana cpu throttling",
+      "kubernetes latency debugging",
+      "promql histogram quantile",
+      "how to debug latency in kubernetes",
+      "prometheus grafana tutorial",
+      "devops interview questions",
+      "kubernetes troubleshooting",
+      "argo cd rollback",
+      "sre interview questions",
+      "site reliability engineering",
+      "devops interview questions and answers",
+      "devops"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
