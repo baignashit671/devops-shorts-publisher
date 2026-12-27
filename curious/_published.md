@@ -82,3 +82,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-27 | What happens if you throw a baseball on the Moon? | gh-template | What Happens If You Throw a Baseball on the Moon? #shorts | https://www.youtube.com/watch?v=7gnSIsB5u1w
 - 2026-12-27 | What happens if a propane tank explodes? | gh-template | What Happens If a Propane Tank Explodes? #shorts | https://www.youtube.com/watch?v=aiCST1lZbqk
 - 2026-12-27 | What happens if you fall into the Sun? | gh-template | What Happens If You Fell Into the Sun #shorts | https://www.youtube.com/watch?v=EZ0_CrWbczo
+- 2026-12-27 | What happens if a hippo chases you? | gh-template | What Happens If a Hippo Chases You? The Surprising Truth #shorts | https://www.youtube.com/watch?v=yMJ_ELo3Wzo
