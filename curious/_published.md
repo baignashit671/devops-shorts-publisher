@@ -85,3 +85,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-27 | What happens if a hippo chases you? | gh-template | What Happens If a Hippo Chases You? The Surprising Truth #shorts | https://www.youtube.com/watch?v=yMJ_ELo3Wzo
 - 2026-12-27 | Why does bright sunlight make you sneeze? | gh-template | Why Does the Sun Make You Sneeze? The Glitch #shorts | https://www.youtube.com/watch?v=JpDN2RQPZZA
 - 2026-12-27 | pilot sucked out of plane window (BA 5390, 1990) | deep-dive | What If You Got Sucked Out of a Plane? #shorts | https://www.youtube.com/watch?v=HFaw_Tp8_lc
+- 2026-12-28 | What happens if a lightning bolt hits your golf cart? | gh-template | What Happens If Lightning Hits Your Golf Cart? #shorts | https://www.youtube.com/watch?v=xbnL4OuiZCo
