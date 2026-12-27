@@ -1,0 +1,135 @@
+{
+ "topic": "What happens if you fall into the Sun?",
+ "category": "space",
+ "slug": "2026-12-27-what-if-you-fell-into-the-sun",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☀️",
+   "text": "WHAT IF YOU FELL INTO THE SUN",
+   "line": "What happens if you fall straight into the center of the Sun?",
+   "key": "Sun"
+  },
+  {
+   "type": "journey",
+   "from": "🌍",
+   "to": "☀️",
+   "label": "93 Million Miles",
+   "line": "You would travel ninety three million miles across the freezing vacuum of space.",
+   "key": "vacuum"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "10000",
+   "unit": "°F",
+   "label": "Surface Temperature",
+   "line": "As you get closer, the solar photosphere hits about ten thousand degrees Fahrenheit.",
+   "key": "degrees"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔥",
+     "text": "Instant flash"
+    },
+    {
+     "emoji": "💨",
+     "text": "Vaporize flesh"
+    },
+    {
+     "emoji": "✨",
+     "text": "Turn to gas"
+    }
+   ],
+   "cues": [
+    "flash",
+    "flesh",
+    "gas"
+   ],
+   "line": "Before you even touch the surface, extreme radiation will instantly flash melt and vaporize you.",
+   "line_spoken": "Before you even touch the surface, extreme radiation will instantly flash melt and vaporize you.",
+   "key": "radiation"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🔥",
+    "label": "Solar Corona",
+    "value": 2
+   },
+   "b": {
+    "emoji": "🌋",
+    "label": "Lava",
+    "value": 1
+   },
+   "unit": "million deg",
+   "line": "The outer corona is actually two million degrees hot, way hotter than the actual surface.",
+   "key": "degrees"
+  },
+  {
+   "type": "myth",
+   "myth": "You would drown in liquid fire",
+   "fact": "The Sun is superheated gas plasma",
+   "line": "There is no solid ground to land on, because the Sun is entirely made of dense plasma.",
+   "key": "plasma"
+  },
+  {
+   "type": "meter",
+   "emoji": "💥",
+   "label": "DESTRUCTION RATE",
+   "value": 1.0,
+   "line": "Your atoms break apart into basic elements within a fraction of a second.",
+   "key": "fraction"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌌",
+   "text": "You become solar wind",
+   "line": "The craziest part? Your vaporized remains get blown right back out into the solar system.",
+   "key": "system"
+  },
+  {
+   "type": "cta",
+   "emoji": "☀️",
+   "text": "Could we ever fly a probe into the Sun?",
+   "line": "Could we ever fly a probe into the Sun without melting? Drop your guess below.",
+   "key": "guess"
+  }
+ ],
+ "sources": [
+  "NASA Solar Dynamics Observatory",
+  "ESA Parker Solar Probe Mission",
+  "Smithsonian Astrophysical Observatory"
+ ],
+ "youtube": {
+  "keyword": "what happens if you fall into the sun",
+  "title": "What Happens If You Fell Into the Sun #shorts",
+  "description": "What happens if you fall straight into the center of the Sun? Journey across the vacuum of space to discover how extreme radiation and solar plasma destroy your body before you even hit the surface. Learn the surprising science of solar heat and what happens to your atoms. Sources: NASA, ESA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #sun #nasa #science",
+  "hashtags": [
+   "space",
+   "sun",
+   "nasa"
+  ],
+  "tags": [
+   "what happens if you fall into the sun",
+   "falling into the sun",
+   "sun surface temperature",
+   "solar plasma facts",
+   "what if space questions",
+   "extreme space science",
+   "nasa solar probe",
+   "sun science explained",
+   "astronomy facts",
+   "universe mysteries",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected the Sun's surface temperature value from 27000 to 10000 degrees Fahrenheit to match accurate scientific data.",
+ "brand": "CURIOUS UNIVERSE"
+}
