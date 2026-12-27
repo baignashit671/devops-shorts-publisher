@@ -1,0 +1,119 @@
+{
+ "topic": "Why does bright sunlight make you sneeze?",
+ "category": "body",
+ "slug": "2026-12-27-why-does-sunlight-make-you-sneeze",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☀️",
+   "text": "WHY DOES SUNLIGHT TRIGGER SNEEZES?",
+   "line": "Have you ever stepped outside into bright sunlight and instantly sneezed?",
+   "key": "sneezed"
+  },
+  {
+   "type": "stat",
+   "emoji": "👥",
+   "value": "35",
+   "unit": "%",
+   "label": "POPULATION AFFECTED",
+   "cue": "thirty-five",
+   "line": "You are not alone, because this happens to about thirty-five percent of all humans.",
+   "key": "humans"
+  },
+  {
+   "type": "myth",
+   "myth": "SUN HEATS UP NOSTRIL DUST",
+   "fact": "IT IS CROSSED NERVES",
+   "line": "Most people assume warm sunlight tickles dust loose inside your nostrils.",
+   "key": "dust"
+  },
+  {
+   "type": "journey",
+   "from": "☀️",
+   "to": "🧠",
+   "label": "LIGHT SURGE TO BRAIN",
+   "line": "In reality, blinding light hits your retina and sends a massive electrical surge inward.",
+   "key": "surge"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧠",
+   "inner": "⚡",
+   "label": "CROSS-WIRED CRANIAL NERVES",
+   "line": "Deep in your brainstem, that optic pathway runs right next to your trigeminal nerve.",
+   "key": "nerve"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⚡",
+     "text": "Signal Jumps Tracks"
+    },
+    {
+     "emoji": "🧠",
+     "text": "Brain Confuses Light"
+    },
+    {
+     "emoji": "🤧",
+     "text": "Explosive Sneeze Reflex"
+    }
+   ],
+   "cues": [
+    "jumps",
+    "brain",
+    "reflex"
+   ],
+   "line": "The signal jumps tracks, tricks your brain, and fires an explosive nasal reflex.",
+   "key": "tracks"
+  },
+  {
+   "type": "reveal",
+   "emoji": "✈️",
+   "text": "FIGHTER PILOTS GET TESTED",
+   "line": "The craziest part? Combat fighter pilots get tested for this so they never crash.",
+   "key": "pilots"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤧",
+   "text": "DOES SUNLIGHT MAKE YOU SNEEZE?",
+   "line": "Are you one of the sun sneezers, or does bright light leave you alone?",
+   "key": "sneezers"
+  }
+ ],
+ "sources": [
+  "National Institutes of Health (MedlinePlus ACHOO Syndrome)",
+  "Scientific American",
+  "Cleveland Clinic"
+ ],
+ "youtube": {
+  "keyword": "why does the sun make you sneeze",
+  "title": "Why Does the Sun Make You Sneeze? The Glitch #shorts",
+  "description": "Why does the sun make you sneeze? If stepping into bright daylight makes you instantly sneeze, you have a genetic quirk called the photic sneeze reflex. Instead of sunlight tickling your nose, intense light stimulates your optic nerve and accidentally leaks electrical signals into the neighboring trigeminal nerve. Your brain mistakes bright sunshine for an itchy nasal irritant and triggers an explosive sneeze.\n\nSources: NIH, Scientific American, Cleveland Clinic.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #biology #science",
+  "hashtags": [
+   "humanbody",
+   "biology",
+   "science"
+  ],
+  "tags": [
+   "why does the sun make you sneeze",
+   "photic sneeze reflex",
+   "achoo syndrome",
+   "why do i sneeze in the sun",
+   "sun sneezing explained",
+   "human body facts",
+   "reflexes",
+   "optic nerve trigeminal nerve",
+   "science shorts",
+   "what if",
+   "weird human body quirks",
+   "curious universe",
+   "sneezing in bright light",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
