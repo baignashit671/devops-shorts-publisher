@@ -1,0 +1,124 @@
+{
+ "topic": "What happens if a propane tank explodes?",
+ "category": "survival",
+ "slug": "2026-12-27-what-happens-if-a-propane-tank-explodes",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "text": "PROPANE TANK BLEVE EXPLOSION",
+   "line": "PROPANE TANK BLEVE EXPLOSION",
+   "key": "EXPLOSION"
+  },
+  {
+   "type": "stat",
+   "emoji": "💥",
+   "value": "600",
+   "unit": "psi",
+   "label": "pressure at high temperatures",
+   "cue": "six hundred",
+   "line": "Extreme heat forces internal pressure to climb toward six hundred pounds per square inch.",
+   "key": "internal"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌡️",
+     "text": "steel weakens"
+    },
+    {
+     "emoji": "💨",
+     "text": "pressure spikes"
+    },
+    {
+     "emoji": "🧨",
+     "text": "violent rupture"
+    }
+   ],
+   "cues": [
+    "weakens",
+    "spikes",
+    "rupture"
+   ],
+   "line": "First the steel weakens, then pressure spikes, leading to a sudden and violent rupture.",
+   "key": "pressure"
+  },
+  {
+   "type": "meter",
+   "emoji": "📏",
+   "label": "blast zone feet",
+   "value": 1.0,
+   "line": "Firefighters require a large safety perimeter because flying shrapnel travels significant distances.",
+   "key": "Firefighters"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🏠",
+    "label": "backyard grill",
+    "value": 20
+   },
+   "b": {
+    "emoji": "🚚",
+    "label": "delivery truck",
+    "value": 3000
+   },
+   "unit": "gallons",
+   "line": "A backyard grill tank holds twenty pounds, while a commercial delivery truck carries three thousand gallons.",
+   "key": "commercial"
+  },
+  {
+   "type": "myth",
+   "myth": "Throwing water puts it out",
+   "fact": "Water can affect fire spread",
+   "line": "Never throw water on a burning tank, as it can complicate managing the fire safely.",
+   "key": "complicate"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛡️",
+   "text": "Relief valves prevent most disasters.",
+   "line": "Relief valves prevent most disasters.",
+   "key": "disasters"
+  },
+  {
+   "type": "cta",
+   "emoji": "🔥",
+   "text": "Would you store gas indoors?",
+   "line": "Would you store gas indoors?",
+   "key": "indoors"
+  }
+ ],
+ "sources": [
+  "National Fire Protection Association",
+  "Occupational Safety and Health Administration",
+  "Propane Education & Research Council"
+ ],
+ "youtube": {
+  "keyword": "propane tank explosion",
+  "title": "What Happens If a Propane Tank Explodes? #shorts",
+  "description": "What happens if a propane tank explodes? When extreme heat causes a boiling liquid expanding vapor explosion, or BLEVE, metal walls fail under extreme pressure. Learn how safety relief valves prevent disasters and why firefighters maintain a large safety zone during a fire hazard. Sources: NFPA, OSHA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #propane #survival #science",
+  "hashtags": [
+   "propane",
+   "survival",
+   "science"
+  ],
+  "tags": [
+   "propane tank explosion",
+   "what happens if a propane tank explodes",
+   "bleve explosion science",
+   "grill tank safety",
+   "propane safety tips",
+   "firefighter safety zone",
+   "pressure vessel failure",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected exaggerated psi pressure from 2000 to realistic 600 psi, adjusted vague distance claim for firefighter safety, and refined water myth phrasing.",
+ "brand": "CURIOUS UNIVERSE"
+}
