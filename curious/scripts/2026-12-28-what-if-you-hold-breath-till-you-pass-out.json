@@ -1,0 +1,95 @@
+{
+ "topic": "What happens if you hold your breath until you pass out?",
+ "category": "body",
+ "slug": "2026-12-28-what-if-you-hold-breath-till-you-pass-out",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "lungs",
+   "text": "HOLD YOUR BREATH TILL YOU FAINT?",
+   "line": "Can you actually hold your breath until you pass out from lack of oxygen?",
+   "key": "breath"
+  },
+  {
+   "type": "stat",
+   "emoji": "brain",
+   "value": "20",
+   "unit": "seconds",
+   "label": "oxygen drop starts",
+   "cue": "seconds",
+   "line": "After just twenty seconds, carbon dioxide starts building up inside your bloodstream.",
+   "key": "bloodstream"
+  },
+  {
+   "type": "meter",
+   "emoji": "lungs",
+   "label": "AIR HUNGER SPIKE",
+   "value": 0.85,
+   "line": "Your brainstem sounds an alarm, triggering an intense urge to breathe that feels impossible to ignore.",
+   "key": "triggering"
+  },
+  {
+   "type": "myth",
+   "myth": "You can suffocate yourself by willpower",
+   "fact": "Your autonomic nervous system takes over",
+   "line": "People think sheer willpower can keep it going, but that is a total misconception.",
+   "key": "misconception"
+  },
+  {
+   "type": "zoom",
+   "emoji": "brain",
+   "inner": "carotid artery",
+   "label": "blood pressure drops",
+   "line": "If you somehow fight past the panic, blood pressure to your brain plummets rapidly.",
+   "key": "pressure"
+  },
+  {
+   "type": "reveal",
+   "emoji": "zzz",
+   "text": "Automatic breathing restarts instantly",
+   "line": "The moment you lose consciousness, your body relaxes and you start breathing normally again all by yourself.",
+   "key": "consciousness"
+  },
+  {
+   "type": "cta",
+   "emoji": "lungs",
+   "text": "How long is your personal record?",
+   "line": "So, how many seconds can you go before your lungs force you to give up?",
+   "key": "seconds"
+  }
+ ],
+ "sources": [
+  "NIH MedlinePlus",
+  "Cleveland Clinic",
+  "Scientific American"
+ ],
+ "youtube": {
+  "keyword": "what happens if you hold your breath",
+  "title": "What Happens If You Hold Your Breath Until You Pass Out? #shorts",
+  "description": "What happens if you hold your breath until you pass out? Discover the science of air hunger, carbon dioxide buildup, and how your autonomic nervous system prevents you from actually suffocating yourself. Learn why passing out from holding your breath triggers an instant recovery. Sources: NIH, Cleveland Clinic, Scientific American. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #science #biology",
+  "hashtags": [
+   "humanbody",
+   "science",
+   "biology"
+  ],
+  "tags": [
+   "what happens if you hold your breath",
+   "holding breath",
+   "passing out",
+   "air hunger",
+   "human body facts",
+   "oxygen deprivation",
+   "brain science",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "biology facts",
+   "respiratory system",
+   "body safety",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
