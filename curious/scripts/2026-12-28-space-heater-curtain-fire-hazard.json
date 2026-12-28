@@ -1,0 +1,119 @@
+{
+ "topic": "What happens if you use a space heater near curtains?",
+ "category": "survival",
+ "slug": "2026-12-28-space-heater-curtain-fire-hazard",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "text": "CAN A HEATER BURN YOUR HOUSE?",
+   "line": "Could a tiny space heater actually burn your entire house down tonight?",
+   "key": "heater"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "500",
+   "unit": "°F",
+   "label": "Heater surface temp",
+   "cue": "five",
+   "line": "Many portable heaters reach five hundred degrees Fahrenheit in just a few minutes.",
+   "key": "Fahrenheit"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧣",
+   "inner": "🔥",
+   "label": "Fabric ignition point",
+   "line": "Most household fabrics like curtains or blankets ignite long before reaching that heat.",
+   "key": "ignite"
+  },
+  {
+   "type": "meter",
+   "emoji": "⏱️",
+   "label": "Ignition time",
+   "value": 0.8,
+   "line": "If a curtain touches the heating element, fire can spread in seconds.",
+   "key": "seconds"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "📏",
+     "text": "THREE FEET CLEAR"
+    },
+    {
+     "emoji": "🔌",
+     "text": "PLUG DIRECTLY IN"
+    },
+    {
+     "emoji": "💤",
+     "text": "TURN OFF SLEEPING"
+    }
+   ],
+   "cues": [
+    "three",
+    "directly",
+    "sleeping"
+   ],
+   "line": "Keep everything three feet away, plug it directly into the wall, and never leave it on while sleeping.",
+   "key": "feet"
+  },
+  {
+   "type": "myth",
+   "myth": "Heaters have automatic safety sensors",
+   "fact": "Sensors can fail or get blocked",
+   "line": "You might trust the safety sensor, but those switches often fail or get blocked.",
+   "key": "fail"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚡",
+   "text": "EXTENSION CORDS CAUSE FIRES",
+   "line": "The biggest hidden danger is actually using an extension cord, which overheats and sparks.",
+   "key": "overheats"
+  },
+  {
+   "type": "cta",
+   "emoji": "🏠",
+   "text": "IS YOUR HEATER TOO CLOSE?",
+   "line": "Is your space heater too close to something flammable right now?",
+   "key": "flammable"
+  }
+ ],
+ "sources": [
+  "National Fire Protection Association",
+  "Consumer Product Safety Commission"
+ ],
+ "youtube": {
+  "keyword": "space heater fire safety",
+  "title": "What Happens If Your Space Heater Touches A Curtain #shorts",
+  "description": "What happens if your space heater touches a curtain? We look at the extreme temperatures of heating elements and why common household fabrics ignite so quickly. Learn the critical 3-foot rule and why extension cords are a leading cause of winter house fires. Protecting your home starts with understanding how these appliances actually work in real-world conditions. Sources: National Fire Protection Association, Consumer Product Safety Commission. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #safety #science #home",
+  "hashtags": [
+   "safety",
+   "science",
+   "home"
+  ],
+  "tags": [
+   "space heater fire safety",
+   "how to prevent house fires",
+   "space heater safety tips",
+   "are space heaters dangerous",
+   "winter heating safety",
+   "fire prevention science",
+   "curious universe",
+   "what if",
+   "science shorts",
+   "home safety hacks",
+   "how heaters work",
+   "electrical fire hazards",
+   "winter survival guide",
+   "fire safety facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}

@@ -89,3 +89,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-28 | Can you actually outrun a lava flow? | gh-template | Can You Outrun A Lava Flow? The Reality #shorts | https://www.youtube.com/watch?v=YL630Gb2G_Y
 - 2026-12-28 | What happens to your footsteps on the Moon? | gh-template | What Happens to Your Footsteps on the Moon? #shorts | https://www.youtube.com/watch?v=WzHRM4TABA0
 - 2026-12-28 | What happens if you hold your breath until you pass out? | gh-template | What Happens If You Hold Your Breath Until You Pass Out? #shorts | https://www.youtube.com/watch?v=rkwWuXTrwXg
+- 2026-12-28 | What happens if you use a space heater near curtains? | gh-template | What Happens If Your Space Heater Touches A Curtain #shorts | https://www.youtube.com/watch?v=kap8c5nqG0k
