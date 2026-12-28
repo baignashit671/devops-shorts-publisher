@@ -7,3 +7,4 @@
 - 2026-12-25 | teaspoon of neutron star on Earth | 8.4 min | What If a Teaspoon of Neutron Star Hit Earth? Two Endings | https://www.youtube.com/watch?v=ySvu3bGnCLM
 - 2026-12-26 | bear charging you (bluff vs real, black vs grizzly, bear spray, predatory bears) | 8.4 min | What If a Bear Charges You? Playing Dead Can Backfire | https://www.youtube.com/watch?v=CCMVQw7J7v0
 - 2026-12-27 | Great Molasses Flood 1919 (outrun, swim, cold viscosity, tank failure, engineering rules) | 8.4 min | What If the Great Molasses Flood Hit You? You Can't Swim | https://www.youtube.com/watch?v=qe3VjU9cfQc
+- 2026-12-28 | sucked out of a plane (BA 5390, cabin pressure, Alaska 1282, decompression, window myth) | 8.2 min | Can You Get Sucked Out of a Plane? One Pilot Was | https://www.youtube.com/watch?v=UMoahZtO-Qg
