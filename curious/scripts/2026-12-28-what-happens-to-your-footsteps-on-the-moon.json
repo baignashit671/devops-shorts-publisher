@@ -1,0 +1,127 @@
+{
+ "topic": "What happens to your footsteps on the Moon?",
+ "category": "space",
+ "slug": "2026-12-28-what-happens-to-your-footsteps-on-the-moon",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌕",
+   "text": "MOON FOOTPRINTS LAST FOR AGES",
+   "line": "MOON FOOTPRINTS LAST FOR AGES",
+   "key": "FOOTPRINTS"
+  },
+  {
+   "type": "stat",
+   "emoji": "👟",
+   "value": "10",
+   "unit": "million years",
+   "label": "Footprint permanence time",
+   "cue": "million",
+   "line": "Your lunar footsteps will last for millions of years because there is no weather.",
+   "key": "footsteps"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌑",
+   "inner": "💨",
+   "label": "Zero atmospheric wind",
+   "line": "Without an atmosphere to blow weather around, the surface stays mostly undisturbed.",
+   "key": "undisturbed"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌍",
+    "label": "Earth erosion",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🌙",
+    "label": "Moon preservation",
+    "value": 10000000
+   },
+   "unit": "multiplier",
+   "line": "While beach prints vanish in a single tide, the Moon has zero liquid water or weather erosion.",
+   "key": "erosion"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "☄️",
+     "text": "Micrometeorites"
+    },
+    {
+     "emoji": "☀️",
+     "text": "Solar wind"
+    },
+    {
+     "emoji": "⏳",
+     "text": "Slow wear"
+    }
+   ],
+   "cues": [
+    "meteorites",
+    "wind",
+    "slow"
+   ],
+   "line": "The things that slowly erase them over immense time are tiny micrometeorites and solar wind.",
+   "key": "micrometeorites"
+  },
+  {
+   "type": "meter",
+   "emoji": "🛡️",
+   "label": "EROSION RATE",
+   "value": 0.05,
+   "line": "That breakdown rate is so microscopic that the Apollo bootprints are still preserved today.",
+   "key": "microscopic"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚀",
+   "text": "Apollo prints last for millions of years",
+   "line": "Apollo prints last for millions of years",
+   "key": "millions"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Would you visit a lunar footprint?",
+   "line": "Would you visit a lunar footprint?",
+   "key": "footprint"
+  }
+ ],
+ "sources": [
+  "NASA Lunar Reconnaissance Orbiter",
+  "Smithsonian National Air and Space Museum",
+  "USGS Astrogeology Science Center"
+ ],
+ "youtube": {
+  "keyword": "what happens to footprints on the moon",
+  "title": "What Happens to Your Footsteps on the Moon? #shorts",
+  "description": "What happens to your footsteps on the moon? Discover why the bootprints left by Apollo astronauts will last for millions of years. Because the Moon has no atmosphere, wind, or liquid water, there is virtually no erosion to wash them away. The weathering comes from slow micrometeorite impacts and solar wind. Sources: NASA, Smithsonian. Subscribe for more space facts.\n\n#shorts #moon #astronaut #space #science",
+  "hashtags": [
+   "moon",
+   "astronaut",
+   "space"
+  ],
+  "tags": [
+   "what happens to footprints on the moon",
+   "apollo moon landings",
+   "moon dust",
+   "lunar surface",
+   "space facts",
+   "nasa apollo",
+   "moon erosion",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "astronomy facts",
+   "space exploration",
+   "science facts"
+  ]
+ },
+ "factcheck": "Adjusted the estimated years and specific phrasing for scientific accuracy regarding exact footprint degradation timelines.",
+ "brand": "CURIOUS UNIVERSE"
+}

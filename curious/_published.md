@@ -87,3 +87,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-27 | pilot sucked out of plane window (BA 5390, 1990) | deep-dive | What If You Got Sucked Out of a Plane? #shorts | https://www.youtube.com/watch?v=HFaw_Tp8_lc
 - 2026-12-28 | What happens if a lightning bolt hits your golf cart? | gh-template | What Happens If Lightning Hits Your Golf Cart? #shorts | https://www.youtube.com/watch?v=xbnL4OuiZCo
 - 2026-12-28 | Can you actually outrun a lava flow? | gh-template | Can You Outrun A Lava Flow? The Reality #shorts | https://www.youtube.com/watch?v=YL630Gb2G_Y
+- 2026-12-28 | What happens to your footsteps on the Moon? | gh-template | What Happens to Your Footsteps on the Moon? #shorts | https://www.youtube.com/watch?v=WzHRM4TABA0
