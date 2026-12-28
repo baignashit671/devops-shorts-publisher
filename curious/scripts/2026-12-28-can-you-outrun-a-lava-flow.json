@@ -1,0 +1,134 @@
+{
+ "topic": "Can you actually outrun a lava flow?",
+ "category": "nature",
+ "slug": "2026-12-28-can-you-outrun-a-lava-flow",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌋",
+   "text": "COULD YOU OUTRUN LAVA?",
+   "line": "Could you actually outrun a fast moving river of molten lava?",
+   "key": "actually"
+  },
+  {
+   "type": "stat",
+   "emoji": "🏃",
+   "value": "2",
+   "unit": "mph",
+   "label": "average flow speed",
+   "cue": "two",
+   "line": "Most basaltic lava flows actually move at a sluggish two miles per hour.",
+   "key": "actually"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🐢",
+    "label": "lava flow",
+    "value": 2
+   },
+   "b": {
+    "emoji": "🚶",
+    "label": "you walking",
+    "value": 3
+   },
+   "unit": "mph",
+   "line": "That means you could easily outwalk it without breaking a sweat.",
+   "key": "breaking"
+  },
+  {
+   "type": "meter",
+   "emoji": "🔥",
+   "label": "DANGER LEVEL",
+   "value": 0.8,
+   "line": "But the real danger isn't the speed, it's the intense heat.",
+   "key": "intense"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "toxic gases"
+    },
+    {
+     "emoji": "🌡️",
+     "text": "radiant heat"
+    },
+    {
+     "emoji": "🌋",
+     "text": "falling debris"
+    }
+   ],
+   "cues": [
+    "gases",
+    "heat",
+    "debris"
+   ],
+   "line": "You face invisible toxic gases, blistering radiant heat, and falling volcanic debris.",
+   "key": "blistering"
+  },
+  {
+   "type": "myth",
+   "myth": "Lava flows are always fast",
+   "fact": "Most flows are very slow",
+   "line": "People think lava rushes like water, but it's thick and sticky.",
+   "key": "People"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🪨",
+   "inner": "🔥",
+   "label": "internal rock temperature",
+   "line": "Once the outer crust cools, the inside stays two thousand degrees.",
+   "key": "thousand"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚡",
+   "text": "STEEP SLOPES MOVE FAST",
+   "line": "The craziest part is that on steep slopes, lava can hit thirty miles per hour.",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌋",
+   "text": "WOULD YOU STAY AND WATCH?",
+   "line": "Would you stay to watch a volcano erupt, or run away immediately?",
+   "key": "immediately"
+  }
+ ],
+ "sources": [
+  "USGS Volcano Hazards Program",
+  "National Park Service"
+ ],
+ "youtube": {
+  "keyword": "can you outrun lava",
+  "title": "Can You Outrun A Lava Flow? The Reality #shorts",
+  "description": "Can you outrun a lava flow? We break down the science of volcanic eruptions and how fast molten rock actually travels. While the average lava flow moves at a slow walking pace, steep terrain can create deadly surges. We explore why lava is dangerous beyond just its speed, including toxic gases and extreme heat. Discover if you could escape a volcanic event in this quick science breakdown. Sources: USGS, NPS. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #volcano #science #nature",
+  "hashtags": [
+   "volcano",
+   "science",
+   "nature"
+  ],
+  "tags": [
+   "can you outrun lava",
+   "lava flow speed",
+   "how fast is lava",
+   "volcano facts",
+   "what if a volcano erupted",
+   "molten rock",
+   "geology facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "volcanic eruption",
+   "is lava dangerous",
+   "lava safety",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
