@@ -1,0 +1,135 @@
+{
+ "topic": "Why are train wheels cone shaped instead of flat?",
+ "category": "engineering",
+ "slug": "2026-12-28-why-arent-train-wheels-flat",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚆",
+   "text": "WHY TRAIN WHEELS ARE CONES",
+   "line": "Ever notice train wheels aren't flat cylinders? They are secretly slanted.",
+   "key": "slanted"
+  },
+  {
+   "type": "myth",
+   "myth": "Raised rims steer the train",
+   "fact": "Rims rarely touch the track",
+   "line": "Most people assume the raised edge keeps the massive train from derailing.",
+   "key": "edge"
+  },
+  {
+   "type": "stat",
+   "emoji": "🔊",
+   "value": "0",
+   "unit": "TOUCHES",
+   "label": "IDEAL FLANGE CONTACT",
+   "cue": "touches",
+   "line": "In fact, if that metal flange touches the rail, it screeches horribly.",
+   "key": "touches"
+  },
+  {
+   "type": "reveal",
+   "emoji": "📐",
+   "text": "WHEELS ARE SLANTED CONES",
+   "line": "The secret is simple geometry: every single train wheel is a cone.",
+   "key": "cone"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🚆",
+   "inner": "SOLID STEEL AXLE",
+   "label": "FIXED AXLE DESIGN",
+   "line": "Because both wheels are locked to one solid steel axle, they turn together.",
+   "key": "locked"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "➡️",
+     "text": "Drifts Outward"
+    },
+    {
+     "emoji": "🔄",
+     "text": "Changes Radius"
+    },
+    {
+     "emoji": "🎯",
+     "text": "Centers Automatically"
+    }
+   ],
+   "cues": [
+    "hitting",
+    "slides",
+    "track"
+   ],
+   "line": "When hitting a curve, the wheelset slides slightly toward the outside track.",
+   "key": "curve"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🎡",
+    "label": "Outer Wheel",
+    "value": 33.1
+   },
+   "b": {
+    "emoji": "🎡",
+    "label": "Inner Wheel",
+    "value": 32.9
+   },
+   "unit": "inches",
+   "line": "The outer wheel rolls on its wider diameter, automatically steering the train.",
+   "key": "wider"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚙️",
+   "label": "SELF-STEERING FORCE",
+   "value": 1.0,
+   "line": "It centers itself through pure physics without any computer or steering wheel.",
+   "key": "physics"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚆",
+   "text": "DID YOU KNOW THIS TRICK?",
+   "line": "Did you already know this trick, or did you think the rims did everything?",
+   "key": "rims"
+  }
+ ],
+ "sources": [
+  "Federal Railroad Administration",
+  "American Society of Mechanical Engineers",
+  "Feynman Lectures on Physics"
+ ],
+ "youtube": {
+  "keyword": "why train wheels are cone shaped",
+  "title": "Why Aren't Train Wheels Flat? The Trick #shorts",
+  "description": "Why aren't train wheels flat? Most people assume train wheels are shaped like flat cylinders with a metal lip that stops the train from slipping off the tracks. But if that lip ever touches the rail, it creates screeching metal friction and wear. Instead, railroad engineers discovered a brilliant geometry trick: train wheels are actually tapered cones. Because two wheels share one solid axle, drifting on a curve forces the outer wheel onto a wider circle, rolling farther and instantly self-steering the train around turns with zero steering parts. Sources: Federal Railroad Administration, American Society of Mechanical Engineers, Richard Feynman Lectures. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #trains #physics #science",
+  "hashtags": [
+   "engineering",
+   "trains",
+   "physics"
+  ],
+  "tags": [
+   "why train wheels are cone shaped",
+   "how train wheels work",
+   "how do trains turn curves",
+   "train wheel conical geometry",
+   "why are train wheels tapered",
+   "train wheel flange",
+   "richard feynman train wheels",
+   "engineering marvels",
+   "railroad physics",
+   "how trains stay on tracks",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected the physically impossible 3-inch wheel diameter difference to realistic effective rolling diameters (33.1 vs 32.9 inches) and refined 'zero moving parts' to 'zero steering parts'.",
+ "brand": "CURIOUS UNIVERSE"
+}
