@@ -1,0 +1,161 @@
+{
+  "slug": "q014_container_image_cve_triage",
+  "tag": "DOCKER · INTERVIEW Q14",
+  "title": "Container Has 300 CVEs",
+  "title_highlight": "What To Fix First?",
+  "steps": [
+    "Triage",
+    "Isolate",
+    "Remediate"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Your security audit blocks deployment because a container image vulnerabilities report flagged three hundred CVEs. What do you fix first?",
+      "label": "Interview question",
+      "text": "A container scan flags 300 CVEs blocking deployment. What do you fix first?",
+      "highlight": [
+        "300 CVEs"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "CVE Priority Matrix",
+        "meta": "registry: prod-ecr",
+        "chart_label": "RISK SCORE / ASSET",
+        "trend": "down"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "I never patch chronologically. I prioritize known exploits, reachable code paths, base layer packages, and finally unfixable upstream vendor alerts.",
+      "label": "Triage Order",
+      "label_icon": "shield",
+      "items": [
+        {
+          "icon": "bug",
+          "tone": "bad",
+          "title": "Known Exploits",
+          "sub": "CISA KEV and EPSS > 10%",
+          "cue": "exploits"
+        },
+        {
+          "icon": "eye",
+          "tone": "warn",
+          "title": "Reachable Code",
+          "sub": "VEX runtime exposure",
+          "cue": "reachable"
+        },
+        {
+          "icon": "layers",
+          "tone": "info",
+          "title": "Base Image OS",
+          "sub": "Rebase to distroless",
+          "cue": "base"
+        },
+        {
+          "icon": "shield",
+          "tone": "good",
+          "title": "Vendor Lows",
+          "sub": "Filtered or suppressed",
+          "cue": "unfixable"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Filter immediately using Trivy and EPSS to catch actively weaponized vulnerabilities, then rebase to distroless to drop attack surface.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ trivy image --severity CRITICAL,HIGH --ignore-unfixed payments:v2.4",
+        "  Total: 312 (CRITICAL: 18, HIGH: 84)",
+        "! CVE-2026-3841 remote code execution (EPSS: 0.84, CISA KEV)",
+        "$ docker build --build-arg BASE=cgr.dev/chainguard/static -t payments:v2.5 .",
+        "+ Total CVEs: 0 (reduced attack surface 100%)"
+      ],
+      "note": "Rebasing to distroless eliminates OS package CVEs",
+      "note_highlight": [
+        "distroless"
+      ],
+      "cues": [
+        "Trivy"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Triage with EPSS scores and runtime reachability, rebase legacy images onto minimal distroless roots, and sign OpenVEX attestations in CI.",
+      "label": "Strong answer",
+      "title": "Remediation Strategy",
+      "highlight": [
+        "Remediation"
+      ],
+      "points": [
+        "Prioritize CISA KEV and high EPSS exploit scores",
+        "Swap bloated Debian base images for distroless",
+        "Sign OpenVEX statements to silence harmless CVEs"
+      ],
+      "cues": [
+        "EPSS",
+        "rebase",
+        "OpenVEX"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Would you break production over an unfixable CVE? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Block Release on Unfixable CVE?",
+      "highlight": [
+        "Unfixable"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q15 · AIOps in Incidents",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "container image vulnerabilities",
+    "secondary": [
+      "trivy container scan",
+      "epss exploit score",
+      "distroless docker",
+      "cve remediation"
+    ],
+    "title": "Fix Container Image Vulnerabilities Fast? #shorts",
+    "description": "How do you triage container image vulnerabilities when a scanner dumps three hundred CVEs before deployment? You never patch every CVE one by one. Senior engineers prioritize active threats using EPSS exploit score and CISA KEV data, then swap bloated base layers for distroless docker images to instantly wipe out OS bloat. Finally, use trivy container scan with VEX to document non-reachable noise and pass CI gates without risking downtime. Subscribe for a new DevOps interview question every day.\n\n#shorts #docker #devops #devopsinterview",
+    "hashtags": [
+      "docker",
+      "devops"
+    ],
+    "tags": [
+      "container image vulnerabilities",
+      "trivy container scan",
+      "epss exploit score",
+      "distroless docker",
+      "cve remediation",
+      "how to triage container cves",
+      "trivy vs grype",
+      "cisa kev container",
+      "docker security best practices",
+      "container vulnerability management",
+      "chainguard images",
+      "devops interview questions",
+      "devops interview questions and answers",
+      "sre interview questions",
+      "devops"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
