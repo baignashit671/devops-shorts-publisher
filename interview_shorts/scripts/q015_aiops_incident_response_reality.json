@@ -1,0 +1,161 @@
+{
+  "slug": "q015_aiops_incident_response_reality",
+  "tag": "AIOPS · INTERVIEW Q15",
+  "title": "What Does AIOps",
+  "title_highlight": "Really Fix?",
+  "steps": [
+    "Triage",
+    "Telemetry",
+    "Automate"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Prod crashed at three AM. How does aiops incident response actually help before our engineers wake up?",
+      "label": "Interview question",
+      "text": "What does AIOps really do during a major outage?",
+      "highlight": [
+        "AIOps"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "AIOps Incident Triage",
+        "meta": "ns: checkout-api",
+        "chart_label": "MTTR / MIN",
+        "trend": "down"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Real AIOps suppresses duplicate noise, correlates cross-service traces, analyzes root causes, and suggests safe automated rollbacks.",
+      "label": "AIOps Pipeline",
+      "label_icon": "bolt",
+      "items": [
+        {
+          "icon": "shield",
+          "tone": "good",
+          "title": "Deduplicate",
+          "sub": "Suppresses raw alert storm",
+          "cue": "noise"
+        },
+        {
+          "icon": "chart",
+          "tone": "info",
+          "title": "Correlate",
+          "sub": "Links traces and metrics",
+          "cue": "traces"
+        },
+        {
+          "icon": "eye",
+          "tone": "warn",
+          "title": "Root Cause",
+          "sub": "Pinpoints broken commit",
+          "cue": "causes"
+        },
+        {
+          "icon": "rocket",
+          "tone": "good",
+          "title": "Remediate",
+          "sub": "Argo rollback proposal",
+          "cue": "rollbacks"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We query OpenTelemetry trace anomalies with our AI agent to isolate the cascading timeout to checkout database locks.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ kagent inspect incident --active",
+        "  Cluster: prod-us-east-1 (k8s 1.32)",
+        "! ANOMALY: otel span timeout spike on checkout-db",
+        "$ kagent correlate --window 15m --git-diff",
+        "+ ROOT CAUSE: unindexed query merged in commit d4a8f9b"
+      ],
+      "note": "AI correlates spans and commits instantly",
+      "note_highlight": [
+        "correlates"
+      ],
+      "cues": [
+        "timeout"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "AIOps does not replace human engineers. It condenses thousands of OpenTelemetry traces into one causal timeline so engineers approve fixes in seconds.",
+      "label": "Strong answer",
+      "title": "Autonomous Triage, Human Approval",
+      "highlight": [
+        "Human"
+      ],
+      "points": [
+        "Deduplicates alert storms across microservices",
+        "Maps spans to recent git commits automatically",
+        "Prepares remediation for human confirmation"
+      ],
+      "cues": [
+        "replace",
+        "timeline",
+        "seconds"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Would you trust an AI agent to execute automated rollbacks? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Trust AI with Prod Rollbacks?",
+      "highlight": [
+        "Trust"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q16 · Platform Engineering Shift",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "aiops incident response",
+    "secondary": [
+      "ai in devops",
+      "opentelemetry anomaly detection",
+      "kubernetes incident management",
+      "site reliability engineering"
+    ],
+    "title": "AIOps Incident Response: What Really Happens? #shorts",
+    "description": "How does aiops incident response actually work during a production outage? A senior engineer breaks down the difference between AI hype and real-world SRE tooling. Instead of hallucinating fixes, modern AIOps platforms correlate OpenTelemetry traces, deduplicate alert storms, and map latency spikes back to bad commits. Subscribe for a new DevOps interview question every day.\n\n#shorts #devops #aiops #devopsinterview",
+    "hashtags": [
+      "devops",
+      "aiops"
+    ],
+    "tags": [
+      "aiops incident response",
+      "ai in devops",
+      "opentelemetry anomaly detection",
+      "kubernetes incident management",
+      "site reliability engineering",
+      "how to use ai in devops",
+      "automated incident remediation",
+      "aiops root cause analysis",
+      "opentelemetry",
+      "argo cd",
+      "kubernetes",
+      "devops interview questions",
+      "devops interview questions and answers",
+      "sre interview questions",
+      "devops"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}

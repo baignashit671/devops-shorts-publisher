@@ -11,3 +11,4 @@ Terraform state lock error in a team pipeline — fix it safely
 Linux server disk 100% full — find and fix without downtime
 High latency after a deploy — find the cause with Prometheus and Grafana
 Container image has 300 CVEs — what to fix first
+AI in DevOps — what AIOps really does in an incident
