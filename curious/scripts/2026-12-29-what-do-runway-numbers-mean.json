@@ -1,0 +1,114 @@
+{
+ "topic": "What do the giant numbers on airport runways actually mean?",
+ "category": "engineering",
+ "slug": "2026-12-29-what-do-runway-numbers-mean",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🛫",
+   "text": "WHAT DO RUNWAY NUMBERS MEAN?",
+   "line": "Ever wonder what those giant numbers painted on airport runways actually mean?",
+   "key": "numbers"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛫",
+   "inner": "🧭",
+   "label": "MAGNETIC COMPASS HEADING",
+   "line": "They aren't runway lengths; they actually match a magnetic compass heading.",
+   "key": "compass"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧭",
+   "value": "270",
+   "unit": "°",
+   "label": "RUNWAY 27 HEADING",
+   "cue": "two-hundred-seventy",
+   "line": "Pilots drop the last zero, so runway two-seven points west at two-hundred-seventy degrees.",
+   "key": "west"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🛬",
+    "label": "RUNWAY 09",
+    "value": 90
+   },
+   "b": {
+    "emoji": "🛫",
+    "label": "RUNWAY 27",
+    "value": 270
+   },
+   "unit": "°",
+   "line": "And runway nine points the exact opposite way, due east at ninety degrees.",
+   "key": "east"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧲",
+   "value": "30",
+   "unit": "MI/YR",
+   "label": "MAGNETIC POLE DRIFT",
+   "cue": "thirty",
+   "line": "Well, Earth's magnetic north pole can drift up to several dozen miles every single year.",
+   "key": "magnetic"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌍",
+   "label": "MAGNETIC DRIFT",
+   "value": 0.8,
+   "line": "So as the planet's magnetic field shifts, that runway's official compass angle changes.",
+   "key": "shifts"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🎨",
+   "text": "AIRPORTS MUST REPAINT RUNWAYS",
+   "line": "The craziest part? Airports are sometimes forced to close overnight and repaint numbers.",
+   "key": "repaint"
+  },
+  {
+   "type": "cta",
+   "emoji": "✈️",
+   "text": "DID YOU KNOW THIS SECRET?",
+   "line": "Tampa and Denver have adjusted runways, so check the numbers next time you fly.",
+   "key": "numbers"
+  }
+ ],
+ "sources": [
+  "FAA Aeronautical Information Manual",
+  "NOAA National Centers for Environmental Information",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "what do runway numbers mean",
+  "title": "What Do Runway Numbers Mean? The Hidden Trick #shorts",
+  "description": "What do runway numbers mean? Those giant numbers painted on airport tarmac aren't arbitrary codes or runway lengths—they represent the runway's compass heading rounded to the nearest ten degrees. But because Earth's magnetic north pole is constantly drifting, that magnetic alignment slowly shifts over time. In fact, airports like Tampa and Denver have been forced to temporarily close runways just to repaint the numbers to keep pilots safe. Sources: FAA, NOAA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #aviation #airports #engineering #science",
+  "hashtags": [
+   "aviation",
+   "airports",
+   "engineering"
+  ],
+  "tags": [
+   "what do runway numbers mean",
+   "runway numbers explained",
+   "why do runway numbers change",
+   "airport runway numbers",
+   "how runway numbers work",
+   "magnetic pole drift",
+   "aviation facts",
+   "airplane facts",
+   "engineering marvels",
+   "tampa airport runway change",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
