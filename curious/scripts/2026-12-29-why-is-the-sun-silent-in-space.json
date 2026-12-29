@@ -1,0 +1,127 @@
+{
+ "topic": "Why is the Sun silent in space?",
+ "category": "space",
+ "slug": "2026-12-29-why-is-the-sun-silent-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☀️",
+   "text": "WHY IS THE SUN SILENT?",
+   "line": "Why is the Sun actually silent despite its massive, raging explosions?",
+   "key": "silent"
+  },
+  {
+   "type": "stat",
+   "emoji": "🔊",
+   "value": "290",
+   "unit": "dB",
+   "label": "SUN SOUND PRESSURE",
+   "cue": "two hundred ninety",
+   "line": "The Sun produces internal acoustic waves with energy equivalent to over two hundred decibels.",
+   "key": "equivalent"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌌",
+     "text": "VACUUM SPACE VOID"
+    },
+    {
+     "emoji": "🔕",
+     "text": "NO AIR PARTICLES"
+    },
+    {
+     "emoji": "👂",
+     "text": "SOUND CANNOT TRAVEL"
+    }
+   ],
+   "cues": [
+    "vacuum",
+    "air",
+    "sound"
+   ],
+   "line": "But space is a vacuum, so there are no air particles for sound to travel.",
+   "key": "particles"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌍",
+    "label": "EARTH AIR",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🚀",
+    "label": "DEEP SPACE",
+    "value": 0
+   },
+   "unit": "density",
+   "line": "Sound is just vibrating atoms, but in deep space, those atoms are missing.",
+   "key": "vibrating"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚡",
+   "label": "SOLAR ACTIVITY",
+   "value": 0.9,
+   "line": "The Sun is constantly erupting with flares that would generate vast sound in Earth's atmosphere.",
+   "key": "constantly"
+  },
+  {
+   "type": "myth",
+   "myth": "Sun explosions create loud booms",
+   "fact": "Space prevents all sound waves",
+   "line": "Most people assume solar flares cause huge booms, but that is a myth.",
+   "key": "people"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌌",
+   "text": "THE UNIVERSE IS EERILY QUIET",
+   "line": "The craziest part is that even a supernova would be completely, hauntingly silent.",
+   "key": "completely"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "WHAT WOULD SPACE SOUND LIKE?",
+   "line": "What do you think space would sound like if we had sensors?",
+   "key": "sensors"
+  }
+ ],
+ "sources": [
+  "NASA Space Place",
+  "Scientific American Physics",
+  "ESA Space Science"
+ ],
+ "youtube": {
+  "keyword": "why is the sun silent",
+  "title": "Why Is The Sun Silent In Space? The Science Of Silence #shorts",
+  "description": "Why is the Sun silent despite its massive solar flares? We explore why sound cannot travel through the vacuum of space, even if the Sun is constantly erupting with incredible energy. While you might imagine a solar flare sounds like a massive explosion, space is eerily quiet because there is no air to carry sound waves. Learn the physics of why space is silent and how sound actually works in the vacuum of the solar system. Sources: NASA, ESA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #sun #physics #science",
+  "hashtags": [
+   "space",
+   "sun",
+   "physics"
+  ],
+  "tags": [
+   "why is the sun silent",
+   "does the sun make sound",
+   "sound in space",
+   "why is space quiet",
+   "space facts",
+   "solar flares explained",
+   "what if the sun exploded",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "astrophysics for beginners",
+   "is space a vacuum",
+   "space mysteries",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected Sun decibel value to reflect theoretical acoustic power and adjusted imprecise wording on solar flare sound generation.",
+ "brand": "CURIOUS UNIVERSE"
+}
