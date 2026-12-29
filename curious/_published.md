@@ -99,3 +99,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-29 | Does a rusty nail actually cause tetanus? | gh-template | Does a Rusty Nail Really Give You Tetanus? The Truth #shorts | https://www.youtube.com/watch?v=SpSeKj1jkQE
 - 2026-12-30 | What Happens If a Cassowary Attacks You? | gh-template | What Happens If a Cassowary Attacks You? #shorts | https://www.youtube.com/watch?v=CYDwcSYctlc
 - 2026-12-30 | Why is the Sun silent in space? | gh-template | Why Is The Sun Silent In Space? The Science Of Silence #shorts | https://www.youtube.com/watch?v=DGgoaEENGx4
+- 2026-12-29 | Randy Gardner 11 days without sleep | deep-dive | What If You Didn't Sleep for 11 Days? #shorts | https://www.youtube.com/watch?v=8qyYB50LJIg
