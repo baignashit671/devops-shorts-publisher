@@ -1,0 +1,112 @@
+{
+ "topic": "Why Do Suspension Bridges Have Trusses Underneath?",
+ "category": "engineering",
+ "slug": "2026-12-29-why-suspension-bridges-have-trusses",
+ "theme": "deep",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌉",
+   "text": "WHY ARE BRIDGES HOLLOW METAL BOXES?",
+   "line": "WHY ARE BRIDGES HOLLOW METAL BOXES?",
+   "key": "BRIDGES"
+  },
+  {
+   "type": "stat",
+   "emoji": "💨",
+   "value": "42",
+   "unit": "mph",
+   "label": "WIND SPEED TWISTED TACOMA",
+   "cue": "forty-two",
+   "line": "When winds hit forty-two miles per hour in nineteen forty, the Tacoma Narrows bridge literally tore itself apart.",
+   "key": "literally"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌉",
+   "inner": "🏗️",
+   "label": "HIDDEN TRUSS GIRDERS",
+   "line": "Engineers learned that flat solid road decks act like airplane wings, catching air and starting dangerous waves.",
+   "key": "Engineers"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌊",
+   "label": "VIBRATION DAMPENING",
+   "value": 0.85,
+   "line": "So modern suspension designs hide massive steel trusses underneath to let the wind blow straight through.",
+   "key": "suspension"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌬️",
+     "text": "Wind passes through"
+    },
+    {
+     "emoji": "🔩",
+     "text": "Trusses absorb shock"
+    },
+    {
+     "emoji": "🚗",
+     "text": "Traffic stays steady"
+    }
+   ],
+   "cues": [
+    "through",
+    "shock",
+    "steady"
+   ],
+   "line": "Instead of fighting nature, these open triangle frames break up the airflow so traffic stays extremely safe.",
+   "key": "extremely"
+  },
+  {
+   "type": "reveal",
+   "emoji": "📐",
+   "text": "TRIANGLES RESIST DEFORMATION UNDER PRESSURE",
+   "line": "TRIANGLES RESIST DEFORMATION UNDER PRESSURE",
+   "key": "TRIANGLES"
+  },
+  {
+   "type": "cta",
+   "emoji": "🌉",
+   "text": "Would you drive across this bridge?",
+   "line": "Would you drive across this bridge?",
+   "key": "across"
+  }
+ ],
+ "sources": [
+  "ASCE",
+  "Federal Highway Administration",
+  "Britannica"
+ ],
+ "youtube": {
+  "keyword": "why suspension bridges have trusses",
+  "title": "Why Suspension Bridges Have Trusses Underneath #shorts",
+  "description": "Why suspension bridges have trusses underneath is a masterclass in structural engineering. After the tragic collapse of the Tacoma Narrows Bridge, engineers realized that solid road decks act like airplane wings in high winds. Adding open steel trusses underneath allows air to flow right through, preventing destructive vibrations. Learn how American bridge design keeps millions of drivers safe every day. Sources: ASCE, FHWA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #bridges #science",
+  "hashtags": [
+   "engineering",
+   "bridges",
+   "science"
+  ],
+  "tags": [
+   "why suspension bridges have trusses",
+   "bridge engineering",
+   "tacoma narrows bridge collapse",
+   "how suspension bridges work",
+   "civil engineering",
+   "structural engineering",
+   "science shorts",
+   "what if",
+   "engineering marvels",
+   "bridge design",
+   "steel trusses",
+   "wind aerodynamics",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Changed 'completely safe' to 'extremely safe' to avoid absolute safety claims, and updated triangle claim from 'never bend' to 'resist deformation'.",
+ "brand": "CURIOUS UNIVERSE"
+}
