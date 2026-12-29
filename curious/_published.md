@@ -96,3 +96,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-29 | What happens if a raccoon attacks you? | gh-template | What Happens If a Raccoon Attacks You? #shorts | https://www.youtube.com/watch?v=qGRQSzc4yAs
 - 2026-12-29 | Why are escalators outside always covered? | gh-template | Why Are Outdoor Escalators Always Covered? #shorts | https://www.youtube.com/watch?v=7poTJkNRSDQ
 - 2026-12-29 | What happens if you drink a glass of saltwater? | gh-template | What Happens If You Drink Saltwater? The Survival Truth #shorts | https://www.youtube.com/watch?v=4OlMenQK9xc
+- 2026-12-29 | Does a rusty nail actually cause tetanus? | gh-template | Does a Rusty Nail Really Give You Tetanus? The Truth #shorts | https://www.youtube.com/watch?v=SpSeKj1jkQE

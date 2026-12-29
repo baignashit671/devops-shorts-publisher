@@ -1,0 +1,119 @@
+{
+ "topic": "Does a rusty nail actually cause tetanus?",
+ "category": "survival",
+ "slug": "2026-12-29-does-a-rusty-nail-cause-tetanus",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦶",
+   "text": "DOES RUST CAUSE TETANUS?",
+   "line": "If you step on a rusty nail, does the rust give you tetanus?",
+   "key": "rust"
+  },
+  {
+   "type": "myth",
+   "myth": "RUST CAUSES TETANUS",
+   "fact": "RUST IS JUST IRON OXIDE",
+   "line": "No! Rust is just iron oxide, which is not what causes the infection.",
+   "key": "infection"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌱",
+   "inner": "🦠",
+   "label": "TETANUS BACTERIA",
+   "line": "The real danger is Clostridium tetani, a lethal bacterium living in ordinary dirt.",
+   "key": "dirt"
+  },
+  {
+   "type": "stat",
+   "emoji": "🩸",
+   "value": "0",
+   "unit": "%",
+   "label": "OXYGEN NEEDED",
+   "cue": "oxygen",
+   "line": "A deep puncture seals those spores away from all oxygen so they wake up.",
+   "key": "oxygen"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🤐",
+     "text": "JAW LOCKS"
+    },
+    {
+     "emoji": "⚡",
+     "text": "MUSCLES SEIZE"
+    },
+    {
+     "emoji": "🦴",
+     "text": "BONES SNAP"
+    }
+   ],
+   "cues": [
+    "jaw",
+    "muscles",
+    "snap"
+   ],
+   "line": "They release potent toxins, locking your jaw, seizing your muscles, and causing severe spasms.",
+   "key": "muscles"
+  },
+  {
+   "type": "meter",
+   "emoji": "💀",
+   "label": "HISTORIC FATALITY RATE",
+   "value": 0.82,
+   "line": "Without modern medical treatment, severe tetanus kills over eighty percent of victims.",
+   "key": "kills"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🌹",
+   "text": "DIRT IS THE REAL DANGER",
+   "line": "The craziest part? A sterile rusty nail cannot infect you, but a dirty thorn can.",
+   "key": "thorn"
+  },
+  {
+   "type": "cta",
+   "emoji": "💉",
+   "text": "WHEN WAS YOUR LAST SHOT?",
+   "line": "So before you panic, did you get your booster in the last ten years?",
+   "key": "booster"
+  }
+ ],
+ "sources": [
+  "CDC - About Tetanus Infection",
+  "NIH / MedlinePlus - Tetanus Overview",
+  "Mayo Clinic - Tetanus Symptoms and Causes"
+ ],
+ "youtube": {
+  "keyword": "does rust cause tetanus",
+  "title": "Does a Rusty Nail Really Give You Tetanus? The Truth #shorts",
+  "description": "Does rust cause tetanus when you step on a nail? Surprisingly, rust itself is just iron oxide and not the cause of the disease. The real danger is Clostridium tetani, a microscopic bacterium lurking in garden soil and animal feces. When an old nail or sharp thorn creates a deep puncture wound, it seals those bacterial spores into an oxygen-free environment where lethal toxins thrive. Stay up to date on your booster shot every ten years to stay protected.\n\nSources: CDC, NIH MedlinePlus, Mayo Clinic.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #tetanus #medicalmyths #survival #science",
+  "hashtags": [
+   "tetanus",
+   "medicalmyths",
+   "survival"
+  ],
+  "tags": [
+   "does rust cause tetanus",
+   "stepping on a rusty nail",
+   "rusty nail tetanus myth",
+   "how do you get tetanus",
+   "tetanus shot booster",
+   "clostridium tetani",
+   "lockjaw symptoms",
+   "puncture wound first aid",
+   "medical myths explained",
+   "survival science",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Changed 'completely harmless to your blood' to 'not what causes the infection' and 'snapping bones' to 'causing severe spasms' for medical accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
