@@ -1,0 +1,109 @@
+{
+ "topic": "What happens if a raccoon attacks you?",
+ "category": "survival",
+ "slug": "2026-12-29-what-if-a-raccoon-attacks-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦝",
+   "text": "WHAT IF A RACCOON ATTACKS YOU?",
+   "line": "What happens if a rabid raccoon actually attacks you in your backyard?",
+   "key": "attacks"
+  },
+  {
+   "type": "stat",
+   "emoji": "🦷",
+   "value": "200",
+   "unit": "PSI",
+   "label": "Bite Force Pressure",
+   "cue": "two",
+   "line": "Most people think they are just cute trash pandas, but they pack a two hundred PSI bite.",
+   "key": "hundred"
+  },
+  {
+   "type": "meter",
+   "emoji": "🦠",
+   "label": "RABIES RISK LEVEL",
+   "value": 0.85,
+   "line": "That is strong enough to crush bone, and they are one of the top rabies vectors in America.",
+   "key": "rabies"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛡️",
+     "text": "Never run away"
+    },
+    {
+     "emoji": "📣",
+     "text": "Make loud noises"
+    },
+    {
+     "emoji": "🪵",
+     "text": "Back away slowly"
+    }
+   ],
+   "cues": [
+    "run",
+    "noises",
+    "slowly"
+   ],
+   "line": "If one charges you, never run away, make loud noises, and back away slowly.",
+   "key": "charges"
+  },
+  {
+   "type": "myth",
+   "myth": "Raccoons always act foaming mad",
+   "fact": "They can look totally normal while infected",
+   "line": "Don't trust the myth that rabid animals always foam at the mouth because many act totally normal.",
+   "key": "animals"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💉",
+   "text": "Post exposure shots save your life",
+   "line": "The craziest part is that if bitten, post exposure shots have a one hundred percent success rate if taken fast.",
+   "key": "success"
+  },
+  {
+   "type": "cta",
+   "emoji": "🦝",
+   "text": "Ever had a raccoon fight your trash?",
+   "line": "Have you ever had a midnight showdown with a trash panda?",
+   "key": "midnight"
+  }
+ ],
+ "sources": [
+  "CDC",
+  "Humane Society of the United States",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "what if a raccoon attacks you",
+  "title": "What Happens If a Raccoon Attacks You? #shorts",
+  "description": "What happens if a rabid raccoon actually attacks you in your backyard? Most people think they are just cute trash pandas, but they pack a two hundred PSI bite. That is strong enough to crush bone, and they are one of the top rabies vectors in America. Learn what to do if you encounter an aggressive wildlife animal and why prompt medical care is critical for rabies prevention. Sources: CDC, Humane Society. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #raccoon #survival #wildlife #science",
+  "hashtags": [
+   "raccoon",
+   "survival",
+   "wildlife"
+  ],
+  "tags": [
+   "what if a raccoon attacks you",
+   "raccoon attack survival",
+   "are raccoons dangerous",
+   "rabies vector animals",
+   "wildlife attack safety",
+   "trash panda bite force",
+   "cdc rabies prevention",
+   "animal attack defense",
+   "backyard animal dangers",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "brand": "CURIOUS UNIVERSE"
+}

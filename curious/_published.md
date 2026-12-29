@@ -93,3 +93,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-28 | standing on the surface of Venus | deep-dive | What If You Stood on Venus? #shorts | https://www.youtube.com/watch?v=1DluBgrLv1s
 - 2026-12-29 | Why are train wheels cone shaped instead of flat? | gh-template | Why Aren't Train Wheels Flat? The Trick #shorts | https://www.youtube.com/watch?v=uafOaBA9P_4
 - 2026-12-29 | What do the giant numbers on airport runways actually mean? | gh-template | What Do Runway Numbers Mean? The Hidden Trick #shorts | https://www.youtube.com/watch?v=EtCIqU3Xv_Y
+- 2026-12-29 | What happens if a raccoon attacks you? | gh-template | What Happens If a Raccoon Attacks You? #shorts | https://www.youtube.com/watch?v=qGRQSzc4yAs
