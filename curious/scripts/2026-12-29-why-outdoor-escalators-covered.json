@@ -1,0 +1,118 @@
+{
+ "topic": "Why are escalators outside always covered?",
+ "category": "engineering",
+ "slug": "2026-12-29-why-outdoor-escalators-covered",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": " escalator",
+   "text": "WHY ARE OUTDOOR ESCALATORS COVERED?",
+   "line": "WHY ARE OUTDOOR ESCALATORS COVERED?",
+   "key": "ESCALATORS"
+  },
+  {
+   "type": "stat",
+   "emoji": " rain",
+   "value": 1500,
+   "unit": "L",
+   "label": "Water trapped inside",
+   "cue": "thousand",
+   "line": "You see them at transit hubs and malls, protected by glass canopies, but the reason goes way beyond keeping you dry from rain.",
+   "key": "protected"
+  },
+  {
+   "type": "zoom",
+   "emoji": " escalator",
+   "inner": "gear",
+   "label": "Hidden drive chain",
+   "cue": "rust",
+   "line": "Outdoor steps are packed with steel links, and prolonged moisture exposure causes corrosion and mechanical wear over time.",
+   "key": "mechanical"
+  },
+  {
+   "type": "myth",
+   "myth": "Rain is the main danger",
+   "fact": "Debris and moisture buildup",
+   "line": "Yet falling leaves and debris pose another significant maintenance challenge.",
+   "key": "falling"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": " leaf",
+     "text": "Clog drains"
+    },
+    {
+     "emoji": " ice",
+     "text": "Freeze gears"
+    },
+    {
+     "emoji": " gear",
+     "text": "Wear chain"
+    }
+   ],
+   "cues": [
+    "drains",
+    "freeze",
+    "chain"
+   ],
+   "line": "Leaves and debris can clog internal drainage systems, which may trap water that freezes in winter and strains the drive mechanism.",
+   "key": "internal"
+  },
+  {
+   "type": "meter",
+   "emoji": " snow",
+   "label": "FREEZE DAMAGE RISK",
+   "value": 0.85,
+   "line": "Without overhead protection, maintenance requirements and costs increase significantly in regions with harsh winter weather.",
+   "key": "maintenance"
+  },
+  {
+   "type": "reveal",
+   "emoji": " gear",
+   "text": "Heating elements are built underneath",
+   "line": "Heating elements are often built underneath to prevent ice accumulation.",
+   "key": "underneath"
+  },
+  {
+   "type": "cta",
+   "emoji": " comment",
+   "text": "Would you ride an uncovered escalator?",
+   "line": "Would you ride an uncovered escalator?",
+   "key": "uncovered"
+  }
+ ],
+ "sources": [
+  "ASME A17.1 Safety Code for Elevators and Escalators",
+  "Elevator World Engineering Journal"
+ ],
+ "youtube": {
+  "keyword": "why outdoor escalators are covered",
+  "title": "Why Are Outdoor Escalators Always Covered? #shorts",
+  "description": "Why are outdoor escalators covered? You see them protected by glass canopies at transit stations, but the engineering reason goes way beyond keeping you dry from rain. Outdoor steps hide complex steel drive mechanisms that require protection from moisture and debris. Discover the engineering secrets behind outdoor transit infrastructure. Sources: ASME, Elevator World. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #architecture #science",
+  "hashtags": [
+   "engineering",
+   "architecture",
+   "science"
+  ],
+  "tags": [
+   "why outdoor escalators are covered",
+   "escalator engineering",
+   "how escalators work",
+   "outdoor escalator mechanism",
+   "engineering marvels",
+   "urban infrastructure",
+   "transit engineering",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "how things work",
+   "mechanical engineering",
+   "science facts"
+  ]
+ },
+ "factcheck": "Refined phrases about rust and freeze damage to reflect accurate engineering realities without exaggeration.",
+ "brand": "CURIOUS UNIVERSE"
+}
