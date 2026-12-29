@@ -1,0 +1,127 @@
+{
+ "topic": "What Happens If a Cassowary Attacks You?",
+ "category": "nature",
+ "slug": "2026-12-29-what-happens-if-a-cassowary-attacks-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "bird",
+   "text": "WHAT IF A CASSOWARY ATTACKS?",
+   "line": "Meet the world's most dangerous bird, the cassowary, which can kick with terrifying force.",
+   "key": "bird"
+  },
+  {
+   "type": "stat",
+   "emoji": "foot",
+   "value": "5",
+   "unit": "inches",
+   "label": "dagger-like inner claw",
+   "cue": "five",
+   "line": "Each foot hides a razor sharp, five inch dagger claw capable of slicing open flesh.",
+   "key": "capable"
+  },
+  {
+   "type": "meter",
+   "emoji": "bolt",
+   "label": "RUN SPEED",
+   "value": 0.85,
+   "line": "These prehistoric looking beasts can sprint through dense jungle at thirty miles per hour.",
+   "key": "prehistoric"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "bird",
+    "label": "Cassowary",
+    "value": 160
+   },
+   "b": {
+    "emoji": "man",
+    "label": "Average Human",
+    "value": 180
+   },
+   "unit": "lbs",
+   "line": "Weighing up to one hundred sixty pounds, a cornered adult can easily tower over you.",
+   "key": "Weighing"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "shield",
+     "text": "Back away slowly"
+    },
+    {
+     "emoji": "tree",
+     "text": "Keep tree between"
+    },
+    {
+     "emoji": "bag",
+     "text": "Use bag as shield"
+    }
+   ],
+   "cues": [
+    "slowly",
+    "between",
+    "shield"
+   ],
+   "line": "If you encounter one, back away slowly, keep a tree between you, and use a backpack as a shield.",
+   "key": "encounter"
+  },
+  {
+   "type": "myth",
+   "myth": "Playing dead works",
+   "fact": "They will keep kicking you",
+   "line": "Many think playing dead helps, but a cassowary will keep kicking until you are severely injured.",
+   "key": "cassowary"
+  },
+  {
+   "type": "reveal",
+   "emoji": "skull",
+   "text": "One slice can sever arteries",
+   "line": "The craziest part? A single downward strike can slice your femoral artery and prove fatal in minutes.",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "question",
+   "text": "Could you survive a jungle attack?",
+   "line": "Could you outrun the bird? Let us know in the comments, and meet the world's most dangerous bird.",
+   "key": "dangerous"
+  }
+ ],
+ "sources": [
+  "San Diego Zoo",
+  "Australian Department of Environment and Science",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "cassowary attack",
+  "title": "What Happens If a Cassowary Attacks You? #shorts",
+  "description": "What happens if a cassowary attacks you? Discover the terrifying power of the world's most dangerous bird, featuring a five-inch dagger claw and thirty mile per hour sprint speeds. Learn how to survive a close encounter in the wild and why these prehistoric creatures demand absolute respect. Sources: San Diego Zoo, Smithsonian Magazine. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #animals #nature #wildlife #science",
+  "hashtags": [
+   "animals",
+   "nature",
+   "wildlife"
+  ],
+  "tags": [
+   "cassowary attack",
+   "most dangerous bird",
+   "wild animal attack",
+   "australian wildlife",
+   "dangerous animals in the world",
+   "animal facts",
+   "nature shorts",
+   "survival tips",
+   "bird attacks",
+   "wildlife encounters",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected safety step text and cue from 'behind' to 'between' to match wildlife defense guidelines, and replaced teleological 'designed' with 'capable of slicing'.",
+ "brand": "CURIOUS UNIVERSE"
+}
