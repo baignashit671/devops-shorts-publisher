@@ -1,0 +1,111 @@
+{
+ "topic": "What Happens If You Step on a Box Jellyfish?",
+ "category": "nature",
+ "slug": "2026-12-30-what-happens-if-you-step-on-a-box-jellyfish",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": " jellyfish ",
+   "text": "BOX JELLYFISH STING",
+   "line": "What happens if you step on a box jellyfish in the ocean?",
+   "key": "jellyfish"
+  },
+  {
+   "type": "meter",
+   "emoji": " poison ",
+   "label": "VENOM POTENCY",
+   "value": 0.95,
+   "line": "Each tentacle packs millions of microscopic venomous harpoons called nematocysts.",
+   "key": "microscopic"
+  },
+  {
+   "type": "stat",
+   "emoji": " timer ",
+   "value": "3",
+   "unit": "minutes",
+   "label": "TO CARDIAC ARREST",
+   "cue": "three",
+   "line": "Their potent venom can cause severe cardiovascular collapse in minutes.",
+   "key": "cardiovascular"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": " fire ",
+     "text": "Excruciating burning"
+    },
+    {
+     "emoji": " wave ",
+     "text": "Muscle cramps"
+    },
+    {
+     "emoji": " cross ",
+     "text": "Cardiac arrest"
+    }
+   ],
+   "cues": [
+    "burning",
+    "cramps",
+    "arrest"
+   ],
+   "line": "You will feel an excruciating burning pain followed rapidly by severe systemic effects.",
+   "key": "excruciating"
+  },
+  {
+   "type": "myth",
+   "myth": "Pee on a jellyfish sting",
+   "fact": "Vinegar neutralizes unexploded stingers",
+   "line": "Forget the old myth about peeing on the wound because vinegar is what you actually need.",
+   "key": "actually"
+  },
+  {
+   "type": "reveal",
+   "emoji": " magnifying glass ",
+   "text": "Nearly invisible in water",
+   "line": "The craziest part is they are nearly transparent making them very difficult to spot.",
+   "key": "transparent"
+  },
+  {
+   "type": "cta",
+   "emoji": " ocean ",
+   "text": "Would you swim in Australia?",
+   "line": "Would you still go swimming in Australia after learning this?",
+   "key": "Australia"
+  }
+ ],
+ "sources": [
+  "NOAA Ocean Service",
+  "Australian Institute of Marine Science",
+  "CDC"
+ ],
+ "youtube": {
+  "keyword": "box jellyfish sting",
+  "title": "What Happens If You Step on a Box Jellyfish? #shorts",
+  "description": "What happens if you step on a box jellyfish? Discover the power of venomous marine animals and why their microscopic harpoons can cause severe medical emergencies. Learn the truth about box jellyfish stings and how vinegar saves lives. Sources: NOAA, AIMS. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #jellyfish #ocean #animals #science",
+  "hashtags": [
+   "jellyfish",
+   "ocean",
+   "animals"
+  ],
+  "tags": [
+   "box jellyfish sting",
+   "box jellyfish venom",
+   "most venomous animal",
+   "ocean danger",
+   "marine biology",
+   "what happens if",
+   "science shorts",
+   "animal attacks",
+   "venomous creatures",
+   "curious universe",
+   "australia dangerous animals",
+   "first aid for jellyfish",
+   "science facts",
+   "what if"
+  ]
+ },
+ "factcheck": "Corrected minor exaggerations regarding venom speed and certainty, changing 'poisoned' to 'venomous'.",
+ "brand": "CURIOUS UNIVERSE"
+}
