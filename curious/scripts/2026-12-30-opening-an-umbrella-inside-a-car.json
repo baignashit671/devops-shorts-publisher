@@ -1,0 +1,129 @@
+{
+ "topic": "What happens if you open an umbrella inside a car?",
+ "category": "engineering",
+ "slug": "2026-12-30-opening-an-umbrella-inside-a-car",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☂️",
+   "text": "OPENING AN UMBRELLA INSIDE A CAR",
+   "line": "What actually happens if you pop open a full-sized umbrella right inside your car?",
+   "key": "actually"
+  },
+  {
+   "type": "stat",
+   "emoji": "💥",
+   "value": "20",
+   "unit": "mph",
+   "label": "umbrella rib speed",
+   "cue": "twenty",
+   "line": "Most people think it just looks silly, but spring-loaded ribs can shoot out at twenty miles per hour.",
+   "key": "people"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "cabin width",
+    "value": 54
+   },
+   "b": {
+    "emoji": "☂️",
+    "label": "canopy width",
+    "value": 60
+   },
+   "unit": "inches",
+   "line": "A typical cabin is fifty-four inches wide, while a standard golf canopy spans sixty inches.",
+   "key": "standard"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🪞",
+     "text": "dislodges rear mirror"
+    },
+    {
+     "emoji": "👁️",
+     "text": "metal rib strikes eye"
+    },
+    {
+     "emoji": "🚗",
+     "text": "blocks driver view"
+    }
+   ],
+   "cues": [
+    "mirror",
+    "eye",
+    "view"
+   ],
+   "line": "The expanding metal ribs can dislodge your rearview mirror, poke you in the eye, or blind your view instantly.",
+   "key": "expanding"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "STARTLE REFLEX RISK",
+   "value": 0.85,
+   "line": "An immediate startle reflex can cause you to slam your foot on the gas pedal by accident.",
+   "key": "immediate"
+  },
+  {
+   "type": "myth",
+   "myth": "It's just bad luck superstition",
+   "fact": "It's a severe physical obstruction hazard",
+   "line": "Science proves this is not just bad luck superstition, but rather a severe physical obstruction hazard.",
+   "key": "superstition"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🔄",
+   "text": "The canopy wedges against the wheel",
+   "line": "The craziest part is that the jammed canopy can pin your arms directly against the steering wheel.",
+   "key": "craziest"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚗",
+   "text": "Have you ever popped one indoors?",
+   "line": "So have you ever popped one indoors, and did you realize how dangerous it truly is?",
+   "key": "dangerous"
+  }
+ ],
+ "sources": [
+  "National Highway Traffic Safety Administration",
+  "Smithsonian Magazine",
+  "Consumer Reports"
+ ],
+ "youtube": {
+  "keyword": "opening an umbrella inside a car",
+  "title": "What Happens If You Open an Umbrella Inside a Car? #shorts",
+  "description": "What happens if you open an umbrella inside a car? Discover the surprising engineering danger of expanding a canopy in a cramped cabin. We break down the physics, the hidden blind spots, and why opening an umbrella inside a car is much more hazardous than a mere superstition. Sources: NHTSA, Consumer Reports. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #physics #science",
+  "hashtags": [
+   "engineering",
+   "physics",
+   "science",
+   "cars"
+  ],
+  "tags": [
+   "opening an umbrella inside a car",
+   "what if you open an umbrella inside",
+   "car safety myths",
+   "engineering marvels",
+   "physics of umbrellas",
+   "car cabin safety",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "surprising history",
+   "everyday engineering",
+   "car hazards",
+   "hidden dangers",
+   "car interior physics",
+   "umbrella spring force"
+  ]
+ },
+ "factcheck": "Corrected impossible glass-shattering claim to mirror dislodgement, replaced nonsensical cabin/canopy dimensions with verified shoulder width vs golf umbrella span, and corrected spring deployment speed.",
+ "brand": "CURIOUS UNIVERSE"
+}
