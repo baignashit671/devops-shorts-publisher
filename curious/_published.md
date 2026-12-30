@@ -107,3 +107,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-30 | Why are spacesuits pressurized with pure oxygen? | gh-template | Why Do Spacesuits Use Pure Oxygen? The Astronaut Secret #shorts | https://www.youtube.com/watch?v=SGxAJpBIiq8
 - 2026-12-30 | Can a hot shower kill you after freezing? | gh-template | Can a Hot Shower Kill You When Freezing? Deadly Shock #shorts | https://www.youtube.com/watch?v=L3PNIGu8Wvk
 - 2026-12-30 | Why are house cats technically liquid? | gh-template | Are Cats Actually Liquid? The Science Of Feline Physics #shorts | https://www.youtube.com/watch?v=FFUI9NrFLSw
+- 2026-12-31 | Why do skyscrapers sway in the wind? | gh-template | Why Do Skyscrapers Sway In The Wind? #shorts | https://www.youtube.com/watch?v=S1mXPre-GCM

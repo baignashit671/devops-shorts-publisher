@@ -1,0 +1,133 @@
+{
+ "topic": "Why do skyscrapers sway in the wind?",
+ "category": "engineering",
+ "slug": "2026-12-30-why-do-skyscrapers-sway-in-wind",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏙️",
+   "text": "WHY DO SKYSCRAPERS SWAY?",
+   "line": "Did you know that massive skyscrapers are actually designed to sway in the wind?",
+   "key": "sway"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": "3",
+   "unit": "FEET",
+   "label": "MAXIMUM BUILDING SWAY",
+   "cue": "three",
+   "line": "Top floors of giant towers can physically move up to three feet during storms.",
+   "key": "physically"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌳",
+    "label": "TALL TREE",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🏢",
+    "label": "SKYSCRAPER",
+    "value": 1
+   },
+   "unit": "FLEX",
+   "line": "Just like a tree, steel frames must flex to avoid snapping under high pressure.",
+   "key": "snapping"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🏗️",
+   "inner": "⚖️",
+   "label": "TUNED MASS DAMPER",
+   "line": "Engineers hide a massive steel block near the roof called a tuned mass damper.",
+   "key": "Engineers"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🌬️",
+     "text": "WIND HITS"
+    },
+    {
+     "emoji": "➡️",
+     "text": "BLOCK SHIFTS"
+    },
+    {
+     "emoji": "⬅️",
+     "text": "FORCE CANCELS"
+    }
+   ],
+   "cues": [
+    "wind",
+    "shifts",
+    "cancels"
+   ],
+   "line": "When wind hits, the block shifts opposite to the sway, which effectively cancels motion.",
+   "key": "effectively"
+  },
+  {
+   "type": "myth",
+   "myth": "Buildings are perfectly rigid",
+   "fact": "Flexing prevents structural failure",
+   "line": "It is a myth that rigid buildings are safer, because flexing prevents structural failure.",
+   "key": "structural"
+  },
+  {
+   "type": "meter",
+   "emoji": "🤢",
+   "label": "MOTION SICKNESS RISK",
+   "value": 0.2,
+   "line": "Without this tech, the slow movement would make people on top floors quite sick.",
+   "key": "movement"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🤫",
+   "text": "THEY ARE DESIGNED TO MOVE",
+   "line": "The craziest part is that you usually cannot feel it happening while inside them.",
+   "key": "happening"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "WOULD YOU WORK UP HIGH?",
+   "line": "So, would you be brave enough to work on the top floor of a skyscraper?",
+   "key": "skyscraper"
+  }
+ ],
+ "sources": [
+  "CTBUH Structural Engineering Council",
+  "Structural Engineering Institute",
+  "Scientific American"
+ ],
+ "youtube": {
+  "keyword": "why do skyscrapers sway",
+  "title": "Why Do Skyscrapers Sway In The Wind? #shorts",
+  "description": "Why do skyscrapers sway in the wind? You might be surprised to learn that giant buildings are intentionally designed to move to stay safe. We explore the engineering behind tuned mass dampers, the massive counterweights hidden near the rooftops of famous towers. Learn why rigid structures would actually be more dangerous during high-altitude storms and how engineers keep you from getting motion sickness on the hundredth floor. Sources: CTBUH, Structural Engineering Institute. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #skyscrapers #architecture #science",
+  "hashtags": [
+   "engineering",
+   "skyscrapers",
+   "architecture"
+  ],
+  "tags": [
+   "why do skyscrapers sway",
+   "how do skyscrapers work",
+   "tuned mass damper",
+   "skyscraper engineering",
+   "tall buildings sway",
+   "engineering marvels",
+   "how things work",
+   "science facts",
+   "skyscraper safety",
+   "civil engineering",
+   "science shorts",
+   "what if",
+   "curious universe"
+  ]
+ },
+ "brand": "CURIOUS UNIVERSE"
+}
