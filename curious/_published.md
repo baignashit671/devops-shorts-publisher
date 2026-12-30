@@ -104,3 +104,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-30 | Why Do Suspension Bridges Have Trusses Underneath? | gh-template | Why Suspension Bridges Have Trusses Underneath #shorts | https://www.youtube.com/watch?v=85knyoGpCfs
 - 2026-12-30 | What Happens If You Eat Snow? | gh-template | What Happens If You Eat Snow? (The Hidden Truth) #shorts | https://www.youtube.com/watch?v=vr37FXomPFA
 - 2026-12-30 | What Happens If You Step on a Box Jellyfish? | gh-template | What Happens If You Step on a Box Jellyfish? #shorts | https://www.youtube.com/watch?v=TxcitSF3Lm8
+- 2026-12-30 | Why are spacesuits pressurized with pure oxygen? | gh-template | Why Do Spacesuits Use Pure Oxygen? The Astronaut Secret #shorts | https://www.youtube.com/watch?v=SGxAJpBIiq8
