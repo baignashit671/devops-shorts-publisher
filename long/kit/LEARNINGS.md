@@ -9,12 +9,26 @@ thumbnail/retention rules here (their own hero, not Max). Keep it short: rules, 
 More views AND people watching to the end: CTR ≥ 6 %, average view duration ≥ 50 % of the video,
 retention at 50 % of the video ≥ 35 % of starters.
 
-## Current rules (2026-12-27 review, stats/latest.json + history; views still small = direction, not proof)
+## Current rules (2026-12-30 review; views at ~48 h of age from stats history)
+- EXTREME SPACE OBJECT CONFIRMED (4th data point): Neutron Star 50 views at 48 h = 2nd best start after Sun 69
+  (Black Hole 39, Spacesuit 33, Venus 20). Space "fall into" avg ~42 at 48 h vs 7 Earth/other videos avg ~14
+  (Trench 11, Ice 25, Volcano 6, Titanic 8, Polar Bear 10, 8 Places 26, Asteroid 14) = ~3x. Earth/history/animal
+  topics: at most 1 per WEEK now (was 1 in 4), and only with an extreme-survival hook.
+- THE VIEWER MUST GO INTO THE OBJECT: "What If an Asteroid Hit Earth?" (space topic, but it comes to us, no
+  "You") = 14 at 46 h, Earth level. Title = "What If You Fell Into <object>?" with YOU travelling to the object;
+  avoid "<thing> hits Earth / happens to Earth" framings.
+- NEVER put "#shorts" (or any hashtag) in a LONG video title or description: Betelgeuse (12-29) was uploaded
+  as "... The Star Is Dying #shorts". It can push the video into the Shorts shelf / confuse suggested traffic.
+- 7-DAY GROWTH confirms the long tail is space-only: Black Hole 39 → 110, Sun 69 → 101, Spacesuit 33 → 54;
+  Earth ones +0-7 (Ice 25 → 27, Polar Bear 10 → 14, Titanic 8 → 10). Neutron Star stalled 50 → 54 (49 h → 76 h):
+  keep the end-screen/tease chain to the best space video (Black Hole / Sun), not to the newest one.
+- Too early: Saturn (12-28) 7 views at 28 h is a weak start for a gas giant; Betelgeuse 4 at 4 h. Re-check
+  both at the next review before ranking gas giants/stars.
+
+## Rules from 2026-12-27 review, stats/latest.json + history; views still small = direction, not proof)
 - TOPIC > TITLE: the win is SPACE/COSMIC objects, not the "What If You Fell Into" wording. Same title format,
   views at ~48 h: Sun 69, Black Hole 46, Venus 20 vs Earth places Ice 25, Mariana Trench 11, Volcano ~5 (32 h).
-  All space videos at 48 h avg ~42 (incl. Spacesuit 33) vs Earth/history/animal/list avg ~16 (Titanic ~6,
-  Polar Bear ~10, 8 Places 26) = ~2.5x. DEFAULT = "What If You Fell Into <giant space object>?" (star, black
-  hole, gas giant, magnetar, quasar...). Earth "fall into" topics are NOT a safe default any more: at most 1 in 4.
+  DEFAULT = "What If You Fell Into <giant space object>?" (star, black hole, gas giant, magnetar, quasar...).
 - BIGGER/MORE EXTREME OBJECT WINS: Black Hole, Sun, Jupiter (100-210 views) >> Venus (23, rocky planet).
   One data point for rocky planets; prefer the most extreme object over "nearby" planets.
 - SPACE VIDEOS KEEP GROWING, EARTH ONES DIE: Black Hole 46 → 109 (48 h → 6 d), Sun 69 → 99 (51 h → 4.6 d), but
@@ -24,7 +38,6 @@ retention at 50 % of the video ≥ 35 % of starters.
   ("Time Breaks"), not a hedge ("It's Harder Than You Think" did fine only because of the Sun topic).
 - ONE video per day (done 12-23 → 12-26, no crowding); Volcano still weakest, so crowding was not the cause.
 - Don't repeat a topic within 2 weeks ("Space Without a Spacesuit" overlaps "Body in Space").
-- Neutron Star (12-26) started at 1.1 views/h, best start since Sun: too early, re-check next review.
 
 ## Earlier rules (2026-12-21, from YouTube Studio 22 Nov - 20 Dec)
 - Long-form RPM ≈ $2.23 vs Shorts $0.21: one long view ≈ 10 Short views. Long videos are worth the effort.
@@ -41,6 +54,6 @@ retention at 50 % of the video ≥ 35 % of starters.
 
 ## Open questions to check next review
 - Does the object-first thumbnail lift CTR above 4 %?
-- Does Neutron Star (space, extreme object) reach Black Hole/Sun level (~45-70 at 48 h)?
+- Saturn & Betelgeuse at 48 h / 7 d: do gas giants and dying stars match Sun/Black Hole/Neutron Star?
 - Do rocky planets (Venus, Mars, Mercury) really lag gas giants/stars, or was Venus a one-off?
 - Where exactly do viewers drop (stats "retention" curve, needs the analytics token scope)?
