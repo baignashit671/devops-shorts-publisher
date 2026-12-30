@@ -14,3 +14,4 @@
 - 2026-12-27 | asteroid impact on Earth (Chelyabinsk, Meteor Crater, Tunguska, Chicxulub, DART, Apophis) | 8.4 min | What If an Asteroid Hit Earth? The Sky Would Burn | https://www.youtube.com/watch?v=aR2lBzh3PnQ
 - 2026-12-28 | falling into Saturn (rings, hexagon, 1,100 mph winds, diamond rain, metallic hydrogen, Cassini finale) | 8.6 min | What If You Fell Into Saturn? The Sky Turns to Metal | https://www.youtube.com/watch?v=NlWxOA5AJ8E
 - 2026-12-29 | falling into Betelgeuse (size, Great Dimming, companion Siwarha, iron core, supernova from Earth) | 8.4 min | What If You Fell Into Betelgeuse? The Star Is Dying #shorts | https://www.youtube.com/watch?v=ijbRoPDSBz8
+- 2026-12-30 | falling into a quasar (J0529-4351, radiation pressure, accretion disk, jets, TON 618, Sgr A* Fermi bubbles) | 8.4 min | What If You Fell Into a Quasar? It Eats a Sun a Day | https://www.youtube.com/watch?v=Df8kFNXTurk
