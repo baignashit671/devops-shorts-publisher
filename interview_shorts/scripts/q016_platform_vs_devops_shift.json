@@ -1,0 +1,161 @@
+{
+  "slug": "q016_platform_vs_devops_shift",
+  "tag": "DEVOPS · INTERVIEW Q16",
+  "title": "DevOps is dead?",
+  "title_highlight": "Platform Shift?",
+  "steps": [
+    "Evolution",
+    "Analysis",
+    "Strategy"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Your team is burning out because platform engineering and DevOps are colliding, but most candidates get this wrong. How did the industry shift?",
+      "label": "Interview question",
+      "text": "How is platform engineering different from standard DevOps?",
+      "highlight": [
+        "platform engineering"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · INDUSTRY TREND",
+        "title": "Ops Evolution",
+        "meta": "ns: production-infra",
+        "chart_label": "VELOCITY / Q4 2026",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "The shift is clear: DevOps was a culture, Platform Engineering is a product, SRE is the stability layer, and AI agents are the new interface.",
+      "label": "The 4 Pillars",
+      "label_icon": "layers",
+      "items": [
+        {
+          "icon": "bolt",
+          "tone": "good",
+          "title": "DevOps Culture",
+          "sub": "Shared ownership",
+          "cue": "DevOps"
+        },
+        {
+          "icon": "box",
+          "tone": "info",
+          "title": "Platform Eng",
+          "sub": "Product mindset",
+          "cue": "Platform"
+        },
+        {
+          "icon": "shield",
+          "tone": "warn",
+          "title": "SRE Stability",
+          "sub": "Error budgets",
+          "cue": "SRE"
+        },
+        {
+          "icon": "gear",
+          "tone": "neutral",
+          "title": "AI Agents",
+          "sub": "Automated ops",
+          "cue": "Agents"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "We replace manual scripts with OpenTofu modules and Argo CD templates. We stop tickets by building self-service portals that abstract the underlying Kubernetes 1.32 complexity.",
+      "window": "bash — platform-api",
+      "lines": [
+        "$ tofu init",
+        "  Initializing provider...",
+        "! Error: state locked",
+        "$ argocd app sync",
+        "+ Status: Synced & Healthy"
+      ],
+      "note": "Platform engineering treats infra as a product",
+      "note_highlight": [
+        "product"
+      ],
+      "cues": [
+        "Tofu"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "DevOps is the philosophy, Platform Engineering is the delivery vehicle. We move from manual toil to internal developer platforms that scale globally without constant human intervention.",
+      "label": "Strong answer",
+      "title": "Platform as a Product",
+      "highlight": [
+        "Product"
+      ],
+      "points": [
+        "Culture versus product delivery",
+        "Abstracting K8s complexity",
+        "Scaling via self-service APIs"
+      ],
+      "cues": [
+        "philosophy",
+        "delivery",
+        "scale"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "Does your team use internal portals or raw manifests? Comment your answer, and follow for a new DevOps interview question every day.",
+      "title": "Portal or Raw Manifests?",
+      "highlight": [
+        "Portal"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q17 · 502 Bad Gateway Troubleshooting",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "platform engineering vs devops",
+    "secondary": [
+      "internal developer platform",
+      "devops interview questions",
+      "kubernetes 1.32",
+      "opentofu"
+    ],
+    "title": "Is Platform Engineering Replacing DevOps In 2026? #shorts",
+    "description": "Is platform engineering replacing DevOps in 2026? This interview question explores the shift from manual DevOps culture to product-focused internal developer platforms. We discuss how teams use OpenTofu and Argo CD to abstract complex Kubernetes 1.32 environments, effectively turning infrastructure into a scalable product. Understanding this distinction is critical for senior engineers aiming to reduce developer toil and improve velocity in high-stakes production environments. Subscribe for a new DevOps interview question every day.\n\n#shorts #devops #platformengineering #devopsinterview",
+    "hashtags": [
+      "devops",
+      "platformengineering"
+    ],
+    "tags": [
+      "platform engineering vs devops",
+      "internal developer platform",
+      "devops interview questions",
+      "kubernetes 1.32",
+      "opentofu",
+      "what is platform engineering",
+      "opentofu tutorial",
+      "argo cd",
+      "devops culture",
+      "sre vs devops",
+      "devops engineer interview",
+      "cloud native",
+      "infrastructure as code",
+      "how to build idp",
+      "devops career 2026"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
