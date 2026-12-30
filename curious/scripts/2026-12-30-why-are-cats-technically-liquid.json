@@ -1,0 +1,135 @@
+{
+ "topic": "Why are house cats technically liquid?",
+ "category": "nature",
+ "slug": "2026-12-30-why-are-cats-technically-liquid",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐈",
+   "text": "ARE CATS ACTUALLY LIQUID?",
+   "line": "Have you ever wondered if your cat is secretly a liquid?",
+   "key": "liquid"
+  },
+  {
+   "type": "stat",
+   "emoji": "📏",
+   "value": 0,
+   "unit": "none",
+   "label": "no specific skull width limit",
+   "cue": "none",
+   "line": "Physics shows they possess the strange ability to flow into containers, but they remain solid.",
+   "key": "container"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🧊",
+    "label": "Solid",
+    "value": 1
+   },
+   "b": {
+    "emoji": "💧",
+    "label": "Liquid",
+    "value": 0
+   },
+   "unit": "state",
+   "line": "A French scientist published an Ig Nobel-winning study using rheology to humorously model cat shapes.",
+   "key": "humorously"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🦴",
+     "text": "Floating collar bone"
+    },
+    {
+     "emoji": "🤸",
+     "text": "Super flexible spine"
+    },
+    {
+     "emoji": "🐈",
+     "text": "Pouring into boxes"
+    }
+   ],
+   "cues": [
+    "collar",
+    "spine",
+    "boxes"
+   ],
+   "line": "They have a free-floating collar bone, a highly flexible spine, and a talent for tight spaces.",
+   "key": "floating"
+  },
+  {
+   "type": "meter",
+   "emoji": "🧪",
+   "label": "FLOW STATE",
+   "value": 0.1,
+   "line": "If the container is big enough, the cat will simply adjust its body to fit inside.",
+   "key": "container"
+  },
+  {
+   "type": "myth",
+   "myth": "Cats have rigid skeletons",
+   "fact": "Cats have highly mobile joints",
+   "line": "It is a myth that they are liquid; their skeletal structure is just built for extreme mobility.",
+   "key": "structure"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🐈",
+   "inner": "🦴",
+   "label": "skeletal adaptation",
+   "line": "Their bones act as rigid supports, but their joints allow for a wide range of motion.",
+   "key": "supports"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🤯",
+   "text": "CAT IS NOT A FLUID",
+   "line": "But the fun part is that they can be modeled as fluids in specific mathematical contexts.",
+   "key": "fluid"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "DOES YOUR CAT MELT?",
+   "line": "Does your cat melt into weird shapes, or is it just mine?",
+   "key": "melt"
+  }
+ ],
+ "sources": [
+  "Rheology Journal: On the Rheology of Cats",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "are cats liquid",
+  "title": "Are Cats Actually Liquid? The Science Of Feline Physics #shorts",
+  "description": "Are cats actually liquid? We dive into the physics of why your cat can fit into any container. Research shows that cats possess unique skeletal adaptations that allow them to change their shape, humorously satisfying the definition of a fluid in certain mathematical models. Discover the science behind feline flexibility. Sources: Rheology Journal, Smithsonian Magazine. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #cats #science #physics",
+  "hashtags": [
+   "cats",
+   "science",
+   "physics"
+  ],
+  "tags": [
+   "are cats liquid",
+   "science of cats",
+   "cat physics",
+   "feline anatomy",
+   "strange science facts",
+   "are cats solid or liquid",
+   "funny science facts",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "animal facts",
+   "physics for beginners",
+   "why do cats fit in boxes",
+   "cat flexibility",
+   "science facts"
+  ]
+ },
+ "factcheck": "Clarified that cats are solids, corrected the 'fluid' claim to be a mathematical model/humorous study, and removed unsupported skull measurements.",
+ "brand": "CURIOUS UNIVERSE"
+}
