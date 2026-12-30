@@ -1,0 +1,121 @@
+{
+ "topic": "What Happens If You Eat Snow?",
+ "category": "body",
+ "slug": "2026-12-30-what-happens-if-you-eat-snow",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "❄️",
+   "text": "EATING FRESH SNOW?",
+   "line": "What actually happens to your body if you eat a handful of fresh white snow?",
+   "key": "fresh"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌡️",
+   "value": "98.6",
+   "unit": "°F",
+   "label": "body temperature",
+   "cue": "degrees",
+   "line": "First, your body has to expend valuable heat just to melt those frozen crystals inside your stomach.",
+   "key": "valuable"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "☁️",
+     "text": "traps pollution"
+    },
+    {
+     "emoji": "🚗",
+     "text": "exhaust soot"
+    },
+    {
+     "emoji": "🦠",
+     "text": "bacteria"
+    }
+   ],
+   "cues": [
+    "air",
+    "exhaust",
+    "bacteria"
+   ],
+   "line": "As snowflakes fall, they act like a sponge, trapping airborne dust, car exhaust, and microscopic bacteria.",
+   "key": "microscopic"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "HYPOTHERMIA RISK",
+   "value": 0.4,
+   "line": "Eating unmelted snow chills your core and provides surprisingly little water because snow is mostly trapped air.",
+   "key": "chills"
+  },
+  {
+   "type": "myth",
+   "myth": "Snow is pure distilled water",
+   "fact": "It traps atmospheric pollutants",
+   "line": "Many people think pristine white snow is pure water, but science shows it acts like an atmospheric mop.",
+   "key": "atmospheric"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🌨️",
+   "inner": "soot and heavy metals",
+   "label": "hidden inside snowflakes",
+   "line": "Lab studies on fresh snow samples often find traces of pollen, soot, and even heavy metals near cities.",
+   "key": "studies"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🤢",
+   "text": "hidden contaminants",
+   "line": "Even worse? That fresh white drift can conceal road salt, chemicals, and animal waste that trigger painful stomach upset.",
+   "key": "chemicals"
+  },
+  {
+   "type": "cta",
+   "emoji": "🧊",
+   "text": "Would you eat fresh snow?",
+   "line": "Would you ever eat a snowball after a heavy storm, or do you strictly stick to tap water?",
+   "key": "snowball"
+  }
+ ],
+ "sources": [
+  "CDC",
+  "McGill University Office for Science and Society",
+  "American Chemical Society"
+ ],
+ "youtube": {
+  "keyword": "what happens if you eat snow",
+  "title": "What Happens If You Eat Snow? (The Hidden Truth) #shorts",
+  "description": "What happens if you eat snow? Find out what is really hiding inside pristine white snowflakes when they fall from the sky. Science explains why eating snow chills your core, provides surprisingly little hydration, and exposes you to atmospheric pollutants. Sources: CDC, McGill University. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #science #body #winter",
+  "hashtags": [
+   "science",
+   "body",
+   "winter",
+   "curiousuniverse"
+  ],
+  "tags": [
+   "what happens if you eat snow",
+   "eating snow safety",
+   "is snow clean to eat",
+   "what is in snow",
+   "body temperature science",
+   "winter science facts",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "human body facts",
+   "pollution in snow",
+   "stomach cramps snow",
+   "eating yellow snow",
+   "snow composition",
+   "survival snow eating"
+  ]
+ },
+ "factcheck": "Corrected the myth that melting snow 'burns more calories than it gives back' (water has 0 calories) to focus accurately on core chilling and high air content, and aligned reveal text and meter label with verified physiology.",
+ "brand": "CURIOUS UNIVERSE"
+}

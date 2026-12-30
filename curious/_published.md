@@ -102,3 +102,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-29 | Randy Gardner 11 days without sleep | deep-dive | What If You Didn't Sleep for 11 Days? #shorts | https://www.youtube.com/watch?v=8qyYB50LJIg
 - 2026-12-30 | What happens if you fall into an active volcano? | gh-template | What Happens If You Fall Into A Volcano? #shorts | https://www.youtube.com/watch?v=0xbJNyFYVRo
 - 2026-12-30 | Why Do Suspension Bridges Have Trusses Underneath? | gh-template | Why Suspension Bridges Have Trusses Underneath #shorts | https://www.youtube.com/watch?v=85knyoGpCfs
+- 2026-12-30 | What Happens If You Eat Snow? | gh-template | What Happens If You Eat Snow? (The Hidden Truth) #shorts | https://www.youtube.com/watch?v=vr37FXomPFA
