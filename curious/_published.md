@@ -120,3 +120,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-31 | What happens if a satellite falls out of orbit? | gh-template | What If a Satellite Falls on Your House? #shorts | https://www.youtube.com/watch?v=tVdvThJtUj8
 - 2027-01-01 | What happens if you put your feet on the dashboard in a car crash? | gh-template | What If Your Feet Are on the Dashboard? Airbag Science #shorts | https://www.youtube.com/watch?v=z173zyfH05I
 - 2026-12-31 | boiling water turns to snow at -30F | deep-dive | What If You Threw Boiling Water at -30°F? #shorts | https://www.youtube.com/watch?v=MfYYEk7s7tw
+- 2027-01-01 | Why does the room spin when you lie down after drinking? | gh-template | Why Does the Room Spin After Drinking? #shorts | https://www.youtube.com/watch?v=InXugzBCafc

@@ -1,0 +1,120 @@
+{
+ "topic": "Why does the room spin when you lie down after drinking?",
+ "category": "body",
+ "slug": "2026-12-31-why-does-the-room-spin-alcohol",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😵",
+   "text": "WHY DOES THE ROOM SPIN?",
+   "line": "Ever lie down after drinking and feel the whole bedroom start violently spinning?",
+   "key": "spinning"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👂",
+   "inner": "cupula sensor",
+   "label": "INNER EAR BALANCE",
+   "line": "Well, that terrifying spin is actually a physical glitch in your inner ear.",
+   "key": "glitch"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚖️",
+   "value": "0.79",
+   "unit": "g/mL",
+   "label": "ALCOHOL DENSITY",
+   "cue": "lighter",
+   "line": "Alcohol is significantly lighter than the fluid inside your head's balance canals.",
+   "key": "lighter"
+  },
+  {
+   "type": "journey",
+   "from": "🍷",
+   "to": "🧠",
+   "label": "BLOOD TO INNER EAR",
+   "line": "When ethanol hits your bloodstream, it absorbs into your motion sensors first.",
+   "key": "sensors"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "💧",
+    "label": "Ear fluid",
+    "value": 1.0
+   },
+   "b": {
+    "emoji": "🍾",
+    "label": "Alcohol",
+    "value": 0.79
+   },
+   "unit": "g/mL",
+   "line": "Suddenly, that balance sensor floats upward like a tiny helium balloon.",
+   "key": "balloon"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌀",
+   "label": "DIZZINESS LEVEL",
+   "value": 0.95,
+   "line": "Your brain screams that you are flipping over, even while lying dead still.",
+   "key": "flipping"
+  },
+  {
+   "type": "myth",
+   "myth": "CLOSING EYES STOPS THE SPINS",
+   "fact": "IT REMOVES VISUAL HORIZON",
+   "line": "Closing your eyes makes it worse by deleting your visual horizon.",
+   "key": "worse"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🦶",
+   "text": "ONE FOOT ON THE FLOOR",
+   "line": "The craziest part? Putting one foot on the floor gives your brain anchor signals.",
+   "key": "anchor"
+  },
+  {
+   "type": "cta",
+   "emoji": "🛌",
+   "text": "DOES THE FOOT TRICK WORK?",
+   "line": "Did that foot trick ever save you, or did the room keep on...",
+   "key": "trick"
+  }
+ ],
+ "sources": [
+  "National Institute on Alcohol Abuse and Alcoholism (NIAAA)",
+  "Vestibular Disorders Association (VeDA)",
+  "Journal of Neurophysiology: Positional Alcohol Nystagmus"
+ ],
+ "youtube": {
+  "keyword": "why does the room spin when drunk",
+  "title": "Why Does the Room Spin After Drinking? #shorts",
+  "description": "Why does the room spin when drunk? It feels like the entire bedroom is tumbling, but it is actually a mechanical illusion called positional alcohol nystagmus. Because alcohol is less dense than water, it diffuses into the cupula sensor in your inner ear and makes it float like a tiny balloon. Shutting your eyes cuts your brain's visual horizon, sending vertigo out of control. Sources: NIAAA, Vestibular Disorders Association, Journal of Neurophysiology. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #biology #humanbody #sciencefacts #science",
+  "hashtags": [
+   "biology",
+   "humanbody",
+   "sciencefacts"
+  ],
+  "tags": [
+   "why does the room spin when drunk",
+   "the bed spins",
+   "positional alcohol nystagmus",
+   "why do you get the spins",
+   "how to stop the spins",
+   "inner ear balance",
+   "science shorts",
+   "human body facts",
+   "what if",
+   "dizziness when lying down",
+   "alcohol balance inner ear",
+   "foot on the floor trick",
+   "vestibular system",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Verified science of Positional Alcohol Nystagmus (PAN I); specified density units in the comparison scene as g/mL.",
+ "brand": "CURIOUS UNIVERSE"
+}
