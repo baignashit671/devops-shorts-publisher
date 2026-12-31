@@ -110,3 +110,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-31 | Why do skyscrapers sway in the wind? | gh-template | Why Do Skyscrapers Sway In The Wind? #shorts | https://www.youtube.com/watch?v=S1mXPre-GCM
 - 2026-12-30 | falling into a crevasse / snow bridges hide them, up to ~150 ft deep (NatGeo), Denali climber wedged ~66 ft down for 16 h, no pulse, 79F, full recovery in 2 weeks (WEM 2022) | deep-dive | What If You Fell Into a Crevasse? #shorts | https://www.youtube.com/watch?v=NbN65L7D24Y
 - 2026-12-31 | What happens if you open an umbrella inside a car? | gh-template | What Happens If You Open an Umbrella Inside a Car? #shorts | https://www.youtube.com/watch?v=L4EBrEtwWE0
+- 2026-12-31 | Why do astronauts get shorter or taller in space? | gh-template | What Happens To Your Spine In Space #shorts | https://www.youtube.com/watch?v=fKsySy_Pj3o

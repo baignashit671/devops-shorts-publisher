@@ -1,0 +1,126 @@
+{
+ "topic": "Why do astronauts get shorter or taller in space?",
+ "category": "space",
+ "slug": "2026-12-30-do-astronauts-grow-taller-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📏",
+   "text": "DO YOU GROW TALLER IN SPACE?",
+   "line": "Did you know that going to space makes you significantly taller in just days?",
+   "key": "taller"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧬",
+   "value": "2",
+   "unit": "inches",
+   "label": "MAXIMUM HEIGHT INCREASE",
+   "line": "Astronauts can actually grow up to two inches while orbiting the planet above us.",
+   "cue": "two",
+   "key": "Astronauts"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦴",
+   "inner": "💧",
+   "label": "SPINAL DISC COMPRESSION",
+   "line": "This happens because without gravity, the discs in your spine expand like sponges.",
+   "key": "sponges"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "⬇️",
+     "text": "GRAVITY PULLS"
+    },
+    {
+     "emoji": "☁️",
+     "text": "DISCS EXPAND"
+    },
+    {
+     "emoji": "⬆️",
+     "text": "BODY STRETCHES"
+    }
+   ],
+   "cues": [
+    "gravity",
+    "expand",
+    "stretches"
+   ],
+   "line": "Normally, gravity compresses your spine all day, but up there, everything just stretches out.",
+   "key": "stretches"
+  },
+  {
+   "type": "myth",
+   "myth": "It is a permanent change.",
+   "fact": "You shrink back after landing.",
+   "line": "Some people think this amazing height increase lasts forever, but that is completely false.",
+   "key": "completely"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "BACK PAIN RISK",
+   "value": 0.8,
+   "line": "लेकिन यह rapid growth isn't exactly comfortable for the human body at all.",
+   "key": "comfortable"
+  },
+  {
+   "type": "journey",
+   "from": "🚀",
+   "to": "🌍",
+   "label": "RETURNING TO EARTH",
+   "line": "When you return home, your spine quickly compresses back down under Earth's constant pull.",
+   "key": "compresses"
+  },
+  {
+   "type": "reveal",
+   "emoji": "😱",
+   "text": "IT CAN CAUSE NERVE DAMAGE",
+   "line": "The craziest part is that this stretching can actually pinch your spinal nerves tight.",
+   "key": "pinch"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚀",
+   "text": "WOULD YOU GO TO SPACE?",
+   "line": "Would you risk the back pain just to grow a couple inches, or no?",
+   "key": "inches"
+  }
+ ],
+ "sources": [
+  "NASA Human Research Program",
+  "NIH MedlinePlus",
+  "European Space Agency"
+ ],
+ "youtube": {
+  "keyword": "do astronauts grow taller in space",
+  "title": "What Happens To Your Spine In Space #shorts",
+  "description": "Do astronauts grow taller in space? Find out why the lack of gravity causes the human spine to expand, leading to significant height gains and intense back pain for those on the International Space Station. We break down the science of spinal fluid shifts and how your body reacts to weightlessness. You might be surprised to learn how quickly you return to your normal height once you land back on Earth. This is how space travel changes the human skeleton in microgravity. Sources: NASA, ESA. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "do astronauts grow taller in space",
+   "what happens to your body in space",
+   "human body in microgravity",
+   "spinal disc expansion",
+   "astronaut height change",
+   "space travel facts",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "space exploration",
+   "human anatomy",
+   "gravity and the spine",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
