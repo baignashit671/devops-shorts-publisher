@@ -1,0 +1,127 @@
+{
+ "topic": "Why Do Airport Runway Numbers Change?",
+ "category": "engineering",
+ "slug": "2026-12-31-why-runway-numbers-change",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "✈️",
+   "text": "WHY RUNWAY NUMBERS ACTUALLY CHANGE",
+   "line": "Ever notice the giant two-digit numbers painted on airport runways?",
+   "key": "numbers"
+  },
+  {
+   "type": "myth",
+   "myth": "THEY ARE JUST RANDOM GATES",
+   "fact": "THEY ARE GIANT COMPASS HEADINGS",
+   "line": "Most people assume they are just random codes, but they are compass headings.",
+   "key": "compass"
+  },
+  {
+   "type": "stat",
+   "emoji": "🧭",
+   "value": "270",
+   "unit": "°",
+   "label": "RUNWAY 27 HEADING",
+   "cue": "west",
+   "line": "Runway two-seven points directly west at two hundred seventy degrees.",
+   "key": "west"
+  },
+  {
+   "type": "journey",
+   "from": "📍",
+   "to": "🧭",
+   "label": "MAGNETIC RUNWAY ALIGNMENT",
+   "line": "Pilots line up their compass heading with that exact heading to land safely.",
+   "key": "safely"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🧊",
+    "label": "Past Drift",
+    "value": 9
+   },
+   "b": {
+    "emoji": "🚀",
+    "label": "Peak Drift",
+    "value": 34
+   },
+   "unit": "miles per year",
+   "line": "Here is the catch: Earth's magnetic north pole drifts up to thirty-four miles a year.",
+   "key": "drifts"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🧲",
+     "text": "Molten Core Shifts"
+    },
+    {
+     "emoji": "🧭",
+     "text": "Headings Drift"
+    },
+    {
+     "emoji": "🎨",
+     "text": "Runway Repainted"
+    }
+   ],
+   "cues": [
+    "iron",
+    "shift",
+    "repainted"
+   ],
+   "line": "As molten iron moves inside Earth, magnetic angles shift until runways must be repainted.",
+   "key": "repainted"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛬",
+   "text": "TAMPA REPAINTED AFTER MAGNETIC DRIFT",
+   "line": "The craziest part? Tampa International spent thousands updating giant runway signs when magnetic north shifted.",
+   "key": "thousands"
+  },
+  {
+   "type": "cta",
+   "emoji": "✈️",
+   "text": "DID YOU NOTICE RUNWAY NUMBERS?",
+   "line": "So next time you land, look closely at those giant two-digit numbers.",
+   "key": "numbers"
+  }
+ ],
+ "sources": [
+  "Federal Aviation Administration (FAA)",
+  "NOAA National Centers for Environmental Information (NCEI)",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "why runway numbers change",
+  "title": "Why Do Runway Numbers Mysteriously Change? #shorts",
+  "description": "Why do runway numbers change over time? Those giant numbers painted on airport runways are not random lane codes; they represent magnetic compass headings rounded to the nearest ten degrees. Because molten liquid iron in Earth's outer core constantly churns, magnetic north drifts up to thirty-four miles every year. When magnetic variation shifts far enough, airports like Tampa International must shut down and repaint every number. Sources: FAA, NOAA National Centers for Environmental Information, Smithsonian National Air and Space Museum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #aviation #engineering #airports #science",
+  "hashtags": [
+   "aviation",
+   "engineering",
+   "airports"
+  ],
+  "tags": [
+   "why runway numbers change",
+   "what do runway numbers mean",
+   "airport runway numbers explained",
+   "how runway numbers work",
+   "magnetic north pole drift",
+   "tampa airport runway repaint",
+   "aviation facts",
+   "airplane landing runway numbers",
+   "engineering marvels",
+   "how airports work",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Clarified that magnetic north shifted rather than 'Earth shifted' or a 'pole shift', and noted pilots align with the actual magnetic heading rather than the painted two-digit number.",
+ "brand": "CURIOUS UNIVERSE"
+}
