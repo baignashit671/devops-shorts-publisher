@@ -1,0 +1,136 @@
+{
+ "topic": "What happens if you sneeze with your eyes open?",
+ "category": "body",
+ "slug": "2026-12-31-sneeze-with-eyes-open",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "👀",
+   "text": "DO YOUR EYES POP OUT?",
+   "line": "Can your eyeballs actually pop out of your head if you sneeze with your eyes open?",
+   "key": "eyeballs"
+  },
+  {
+   "type": "stat",
+   "emoji": "💨",
+   "value": "30",
+   "unit": "mph",
+   "label": "sneeze wind speed",
+   "cue": "thirty",
+   "line": "When a sneeze hits, air blasts from your nose at roughly thirty to forty miles per hour.",
+   "key": "roughly"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧠",
+   "inner": "autonomic nerve reflex",
+   "label": "brainstem reflex loop",
+   "line": "Your brain triggers an automatic reflex that often causes your eyelids to shut.",
+   "key": "automatic"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦴",
+    "label": "skull bone",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🎈",
+    "label": "air pressure",
+    "value": 10
+   },
+   "unit": "pressure barrier",
+   "line": "People worry the sudden spike in air pressure will blow their eyes right out.",
+   "key": "pressure"
+  },
+  {
+   "type": "myth",
+   "myth": "Eyeballs pop out",
+   "fact": "Anatomically impossible",
+   "line": "The urban legend says they will, but it is anatomically impossible for your eyes to pop out.",
+   "key": "anatomically"
+  },
+  {
+   "type": "meter",
+   "emoji": "💪",
+   "label": "SOCKET STRENGTH",
+   "value": 0.9,
+   "line": "Your eye socket bones and extraocular muscles hold everything securely in place.",
+   "key": "extraocular"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "👃",
+     "text": "irritant detected"
+    },
+    {
+     "emoji": "⚡",
+     "text": "nerve signal"
+    },
+    {
+     "emoji": "👁️",
+     "text": "eyes shut"
+    }
+   ],
+   "cues": [
+    "irritant",
+    "signal",
+    "shut"
+   ],
+   "line": "An irritant sparks a nerve signal, often causing those eyelids to snap shut.",
+   "key": "irritant"
+  },
+  {
+   "type": "reveal",
+   "emoji": "😎",
+   "text": "YOU CAN KEEP THEM OPEN",
+   "line": "The truth is that you can sneeze with your eyes open without any danger.",
+   "key": "without"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "CAN YOU KEEP YOUR EYES OPEN?",
+   "line": "Can you actually sneeze with your eyes open, or do they always slam shut?",
+   "key": "actually"
+  }
+ ],
+ "sources": [
+  "Library of Congress",
+  "NIH MedlinePlus",
+  "American Academy of Ophthalmology"
+ ],
+ "youtube": {
+  "keyword": "what happens if you sneeze with your eyes open",
+  "title": "What Happens If You Sneeze With Your Eyes Open? #shorts",
+  "description": "What happens if you sneeze with your eyes open? Discover the truth behind whether your eyeballs can pop out from air pressure. We look at the brainstem reflex, facial muscle strength, and why your eyelids often slam shut during a sneeze. Sources: Library of Congress, American Academy of Ophthalmology. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #body #science #anatomy",
+  "hashtags": [
+   "body",
+   "science",
+   "anatomy"
+  ],
+  "tags": [
+   "what happens if you sneeze with your eyes open",
+   "sneeze reflex",
+   "can eyes pop out when you sneeze",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "biology facts",
+   "eyelid reflex",
+   "sneeze speed",
+   "medical myths",
+   "body mysteries",
+   "reflex actions",
+   "how the body works",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected exaggerated sneeze speed from 100mph to 30-40mph and clarified that closing eyes is a reflex, not a mandatory lock.",
+ "brand": "CURIOUS UNIVERSE"
+}

@@ -113,3 +113,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-31 | Why do astronauts get shorter or taller in space? | gh-template | What Happens To Your Spine In Space #shorts | https://www.youtube.com/watch?v=fKsySy_Pj3o
 - 2026-12-31 | What happens if you accidentally drink pool water? | gh-template | What Happens If You Swallow Pool Water #shorts | https://www.youtube.com/watch?v=-aO2Jk5RpuQ
 - 2026-12-31 | What happens if a New Year's Eve fireworks shell explodes in your hand? | gh-template | What Happens If A Firework Explodes In Your Hand #shorts | https://www.youtube.com/watch?v=ob1-wHAlUq8
+- 2026-12-31 | What happens if you sneeze with your eyes open? | gh-template | What Happens If You Sneeze With Your Eyes Open? #shorts | https://www.youtube.com/watch?v=Jqdpx90zOqQ
