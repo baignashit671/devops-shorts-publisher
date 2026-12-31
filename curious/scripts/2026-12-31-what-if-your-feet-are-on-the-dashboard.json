@@ -1,0 +1,111 @@
+{
+ "topic": "What happens if you put your feet on the dashboard in a car crash?",
+ "category": "survival",
+ "slug": "2026-12-31-what-if-your-feet-are-on-the-dashboard",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚗",
+   "text": "FEET ON DASHBOARD?",
+   "line": "Ever kicked your feet up on the car dashboard on a road trip?",
+   "key": "dashboard"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "INJURY RISK",
+   "value": 0.95,
+   "line": "Resting your feet on that plastic cover turns a minor fender bender catastrophic.",
+   "key": "catastrophic"
+  },
+  {
+   "type": "stat",
+   "emoji": "💥",
+   "value": "200",
+   "unit": "mph",
+   "label": "AIRBAG SPEED",
+   "cue": "two",
+   "line": "Underneath sits an airbag that deploys at up to two hundred miles per hour.",
+   "key": "deploys"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "👁️",
+    "label": "EYE BLINK",
+    "value": 100
+   },
+   "b": {
+    "emoji": "💥",
+    "label": "AIRBAG POP",
+    "value": 30
+   },
+   "unit": "ms",
+   "line": "It inflates in thirty milliseconds, three times faster than a human blink.",
+   "key": "milliseconds"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🦵",
+   "inner": "🦴",
+   "label": "FACIAL IMPACT",
+   "line": "Instead of cushioning you, that blast launches your knees directly into your face.",
+   "key": "knees"
+  },
+  {
+   "type": "myth",
+   "myth": "I CAN REACT IN TIME",
+   "fact": "EXPLOSION IS TOO FAST",
+   "line": "Most people think they can react in time, but physics always wins.",
+   "key": "physics"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🩻",
+   "text": "HIPS SHATTER AT LOW SPEED",
+   "line": "The craziest part? A low-speed crash can completely dislocate and shatter both hips.",
+   "key": "shatter"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚨",
+   "text": "DID YOU KNOW THIS?",
+   "line": "So keep both soles on the floor, especially if you have ever...",
+   "key": "floor"
+  }
+ ],
+ "sources": [
+  "National Highway Traffic Safety Administration (NHTSA)",
+  "Insurance Institute for Highway Safety (IIHS)",
+  "Orthopaedic Trauma Association"
+ ],
+ "youtube": {
+  "keyword": "feet on dashboard airbag",
+  "title": "What If Your Feet Are on the Dashboard? Airbag Science #shorts",
+  "description": "What if your feet are on the dashboard during a car crash? Putting your feet on the dashboard seems harmless while relaxing on a road trip, but passenger airbags are engineered to deploy at up to two hundred miles per hour in just thirty milliseconds. That explosive force instantly drives your knees back into your facial bones and dislocates both hips, turning minor fender benders into life-altering trauma. Always keep your feet flat on the vehicle floorboard. Sources: NHTSA, IIHS, Orthopaedic Trauma Association. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #carsafety #airbag #survival #science",
+  "hashtags": [
+   "carsafety",
+   "airbag",
+   "survival"
+  ],
+  "tags": [
+   "feet on dashboard airbag",
+   "feet on dash car crash",
+   "airbag deployment speed",
+   "car safety science",
+   "passenger airbag injury",
+   "why you should never put feet on dash",
+   "road trip safety tips",
+   "what happens if airbag hits legs",
+   "airbag physics",
+   "survival science",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected 'CRASH RISK' to 'INJURY RISK' (feet on dash raises injury severity, not crash likelihood) and changed 'detonates' to 'deploys' for pyrotechnic accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
