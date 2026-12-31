@@ -1,0 +1,119 @@
+{
+ "topic": "What happens if a satellite falls out of orbit?",
+ "category": "space",
+ "slug": "2026-12-31-what-if-a-satellite-falls-out-of-orbit",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🛰️",
+   "text": "WHAT IF A SATELLITE HITS YOU?",
+   "line": "What happens when a dead satellite finally falls out of orbit and plunges toward Earth?",
+   "key": "orbit"
+  },
+  {
+   "type": "stat",
+   "emoji": "🔥",
+   "value": "3000",
+   "unit": "°F",
+   "label": "reentry heat",
+   "cue": "thousand",
+   "line": "As it slams into the atmosphere at seventeen thousand miles an hour, friction creates three thousand degree heat.",
+   "key": "atmosphere"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛰️",
+   "inner": "🦴",
+   "label": "titanium frame survives",
+   "line": "Most of the metal vaporizes in the sky, but heavy titanium fuel tanks and stainless steel reaction wheels survive.",
+   "key": "vaporizes"
+  },
+  {
+   "type": "meter",
+   "emoji": "🎯",
+   "label": "OCEAN COVERAGE",
+   "value": 0.71,
+   "line": "Since oceans cover seventy one percent of the planet, most space debris splashes safely into the water.",
+   "key": "splashes"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "📡",
+     "text": "tracked by radar"
+    },
+    {
+     "emoji": "⚠️",
+     "text": "warnings issued"
+    },
+    {
+     "emoji": "🌊",
+     "text": "ocean impact"
+    }
+   ],
+   "cues": [
+    "tracked",
+    "warnings",
+    "splash"
+   ],
+   "line": "Space command tracks every falling piece, issues re-entry warnings, and waits for the final ocean splash.",
+   "key": "warnings"
+  },
+  {
+   "type": "myth",
+   "myth": "satellites destroy whole towns",
+   "fact": "almost everything burns up completely",
+   "line": "People think falling space stations crush neighborhoods, but ninety percent of hardware burns away into dust.",
+   "key": "neighborhoods"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🏖️",
+   "text": "debris washes up on beaches",
+   "line": "The craziest part? Heavy titanium debris occasionally washes ashore on remote beaches, completely intact.",
+   "key": "occasionally"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Would you keep a piece of space junk?",
+   "line": "Would you keep a piece of space junk if it landed in your backyard, or what?",
+   "key": "backyard"
+  }
+ ],
+ "sources": [
+  "NASA Orbital Debris Program Office",
+  "Aerospace Corporation Reentry Predictions",
+  "European Space Agency"
+ ],
+ "youtube": {
+  "keyword": "what happens when a satellite falls",
+  "title": "What If a Satellite Falls on Your House? #shorts",
+  "description": "What happens when a dead satellite falls out of orbit and plunges toward Earth? Discover how atmospheric friction creates extreme heat, what survives the fiery reentry, and where most space debris actually lands. Learn the surprising facts about falling space stations and orbital debris tracking. Sources: NASA Orbital Debris Program Office, European Space Agency. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #satellite #nasa #science",
+  "hashtags": [
+   "space",
+   "satellite",
+   "nasa"
+  ],
+  "tags": [
+   "what happens when a satellite falls",
+   "space debris",
+   "falling satellite",
+   "satellite reentry",
+   "orbital debris",
+   "nasa space junk",
+   "space facts",
+   "what if",
+   "science shorts",
+   "astronomy",
+   "earth orbit",
+   "satellite crash",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
