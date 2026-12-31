@@ -1,0 +1,162 @@
+{
+  "slug": "q017_load_balancer_502_bad_gateway",
+  "tag": "AWS · INTERVIEW Q17",
+  "title": "Fix Load Balancer",
+  "title_highlight": "502 Bad Gateway?",
+  "steps": [
+    "Problem",
+    "Debug",
+    "Fix"
+  ],
+  "scenes": [
+    {
+      "type": "question",
+      "speaker": "interviewer",
+      "step": 0,
+      "line": "Your application load balancer returns a 502 Bad Gateway error during traffic spikes. How do you troubleshoot this?",
+      "label": "Interview question",
+      "text": "How to troubleshoot a 502 Bad Gateway error on your application load balancer under traffic?",
+      "highlight": [
+        "502 Bad Gateway"
+      ],
+      "concept": {
+        "kicker": "CONCEPT · MOST-ASKED",
+        "title": "Gateway 502 Error",
+        "meta": "ns: production",
+        "chart_label": "HTTP 502 / MIN",
+        "trend": "up"
+      }
+    },
+    {
+      "type": "grid",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "First, check target health status, review upstream timeout configurations, inspect target group metrics, and finally analyze the application access logs.",
+      "label": "Debug strategy",
+      "label_icon": "bug",
+      "items": [
+        {
+          "icon": "shield",
+          "tone": "bad",
+          "title": "Target Health",
+          "sub": "Failing checks",
+          "cue": "health"
+        },
+        {
+          "icon": "clock",
+          "tone": "warn",
+          "title": "Timeouts",
+          "sub": "Idle limit low",
+          "cue": "timeout"
+        },
+        {
+          "icon": "chart",
+          "tone": "info",
+          "title": "Metrics",
+          "sub": "Spike in drops",
+          "cue": "metrics"
+        },
+        {
+          "icon": "db",
+          "tone": "neutral",
+          "title": "Access Logs",
+          "sub": "Check upstream",
+          "cue": "logs"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "speaker": "candidate",
+      "step": 1,
+      "line": "Query cloudwatch for target connection errors, then inspect target group unhealthy host counts to confirm the root cause.",
+      "window": "bash — prod-cluster",
+      "lines": [
+        "$ aws cloudwatch get-metric-data --query-params...",
+        "  MetricDataResults: [ { StatusCode: HTTP_502 } ]",
+        "! Target.ResponseTimeout reached by upstream",
+        "$ kubectl logs deployment/api-service --tail=50",
+        "+ upstream connect error or disconnect/reset"
+      ],
+      "note": "Verify upstream server timeout settings.",
+      "note_highlight": [
+        "timeout"
+      ],
+      "cues": [
+        "cloudwatch",
+        "unhealthy"
+      ]
+    },
+    {
+      "type": "answer",
+      "speaker": "candidate",
+      "step": 2,
+      "line": "Increase idle timeout values on the load balancer, tune application keep-alive settings to exceed idle limits, and adjust health check intervals for faster recovery.",
+      "label": "Strong answer",
+      "title": "Tune Timeouts And KeepAlives",
+      "highlight": [
+        "timeout"
+      ],
+      "points": [
+        "Increase load balancer idle timeout values",
+        "Align app keep-alive higher than idle limit",
+        "Tune health check intervals for fast failover"
+      ],
+      "cues": [
+        "timeout",
+        "keep-alive",
+        "intervals"
+      ]
+    },
+    {
+      "type": "cta",
+      "speaker": "interviewer",
+      "step": 2,
+      "line": "How do you fetch Kubernetes secrets from AWS Secrets Manager using the External Secrets Operator? Comment your answer below, and follow for a new DevOps interview question every day.",
+      "title": "How do you fetch AWS secrets?",
+      "highlight": [
+        "Secrets"
+      ],
+      "text": "Comment your answer below",
+      "button": "SUBSCRIBE",
+      "next": "Q18 · AWS Secrets Manager ESO",
+      "cues": [
+        "follow",
+        "every"
+      ]
+    }
+  ],
+  "youtube": {
+    "keyword": "load balancer 502 bad gateway",
+    "secondary": [
+      "aws alb 502 error",
+      "target group health check",
+      "kubernetes 502 bad gateway",
+      "devops interview questions"
+    ],
+    "title": "How To Fix Load Balancer 502 Bad Gateway #shorts",
+    "description": "How do you troubleshoot a load balancer 502 bad gateway error during high traffic? First check your target health status, review upstream timeout settings, and inspect access logs. Tune your load balancer idle timeout and keep-alive values to prevent dropped connections. Subscribe for a new DevOps interview question every day.\n\n#shorts #devops #aws #devopsinterview",
+    "hashtags": [
+      "devops",
+      "aws"
+    ],
+    "tags": [
+      "load balancer 502 bad gateway",
+      "aws alb 502 error",
+      "target group health check",
+      "kubernetes 502 bad gateway",
+      "devops interview questions",
+      "aws troubleshooting",
+      "senior devops engineer",
+      "backend interview questions",
+      "cloud engineering",
+      "aws secrets manager",
+      "external secrets operator",
+      "kubernetes 1.3x",
+      "opentofu",
+      "argo cd",
+      "opentelemetry"
+    ]
+  },
+  "handle": "@devopsgeniuszone"
+}
