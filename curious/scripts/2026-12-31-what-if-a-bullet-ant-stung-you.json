@@ -1,0 +1,129 @@
+{
+ "topic": "What happens if a bullet ant stings you?",
+ "category": "nature",
+ "slug": "2026-12-31-what-if-a-bullet-ant-stung-you",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐜",
+   "text": "WHAT IF A BULLET ANT STUNG YOU?",
+   "line": "What would happen if a bullet ant stung your hand?",
+   "key": "stung"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "24",
+   "unit": "hours",
+   "label": "HOURS OF PAIN",
+   "cue": "twenty-four",
+   "line": "Locals call it the twenty-four hour ant, because the agony lasts a full day.",
+   "key": "twenty-four"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🐜",
+   "inner": "⚡",
+   "label": "PONERATOXIN IN NERVES",
+   "line": "Its venom floods your nerves with poneratoxin, keeping pain signals firing non-stop.",
+   "key": "poneratoxin"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔥",
+     "text": "Burning fire"
+    },
+    {
+     "emoji": "🫨",
+     "text": "Shaking limbs"
+    },
+    {
+     "emoji": "💧",
+     "text": "Cold sweats"
+    }
+   ],
+   "cues": [
+    "fire",
+    "shaking",
+    "sweats"
+   ],
+   "line": "Within seconds, your limb burns like fire, triggering uncontrollable shaking and cold sweats.",
+   "key": "shaking"
+  },
+  {
+   "type": "meter",
+   "emoji": "📈",
+   "label": "PAIN SCALE",
+   "value": 1.0,
+   "line": "On the Schmidt pain index, it maxes out at a four plus.",
+   "key": "index"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🐝",
+    "label": "Honeybee",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🐜",
+    "label": "Bullet ant",
+    "value": 30
+   },
+   "unit": "x pain",
+   "line": "That makes it feel thirty times more intense than a honeybee sting.",
+   "key": "thirty"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛡️",
+   "text": "ZERO PERMANENT TISSUE DAMAGE",
+   "line": "The craziest part? Despite twenty-four hours of torture, it leaves zero permanent tissue damage.",
+   "key": "damage"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "COULD YOU SURVIVE THE STING?",
+   "line": "Could you endure the sting for ten thousand dollars, or panic wondering...",
+   "key": "dollars"
+  }
+ ],
+ "sources": [
+  "Smithsonian Institution",
+  "National Geographic",
+  "Toxicon Journal (Poneratoxin neurotoxin research)",
+  "Schmidt Sting Pain Index"
+ ],
+ "youtube": {
+  "keyword": "bullet ant sting",
+  "title": "What If a Bullet Ant Stung You? The Pain Index #shorts",
+  "description": "What would happen if a bullet ant stung your hand? Known across Central and South America as the twenty-four hour ant, its sting injects poneratoxin directly into your nervous system, keeping pain receptors locked open. Entomologist Justin Schmidt ranked the bullet ant sting at the very top of his pain scale, describing it as pure waves of burning agony thirty times stronger than a honeybee. Yet miraculously, the venom leaves behind zero permanent tissue damage.\n\nSources: Smithsonian Institution, National Geographic, Schmidt Sting Pain Index.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #insects #wildlife #biology #science",
+  "hashtags": [
+   "insects",
+   "wildlife",
+   "biology"
+  ],
+  "tags": [
+   "bullet ant sting",
+   "what happens if a bullet ant stings you",
+   "bullet ant pain",
+   "schmidt pain index",
+   "most painful insect sting",
+   "bullet ant venom",
+   "poneratoxin",
+   "bullet ant vs honeybee",
+   "dangerous animals",
+   "nature facts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected 'permanently on' to 'firing non-stop' since poneratoxin's neurotoxic action is temporary and subsides after roughly 24 hours.",
+ "brand": "CURIOUS UNIVERSE"
+}
