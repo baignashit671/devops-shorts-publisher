@@ -1,0 +1,127 @@
+{
+ "topic": "Why Does Hydrogen Peroxide Bubble on Cuts?",
+ "category": "body",
+ "slug": "2027-01-01-why-hydrogen-peroxide-bubbles-on-cuts",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🩹",
+   "text": "WHY DOES PEROXIDE FOAM ON CUTS?",
+   "line": "Why does hydrogen peroxide instantly foam the second you pour it on a cut?",
+   "key": "foam"
+  },
+  {
+   "type": "myth",
+   "myth": "FIZZ MEANS KILLING BACTERIA",
+   "fact": "YOUR OWN CELLS FIZZ",
+   "line": "Well, you were probably told that fizzing means it is killing bacteria.",
+   "key": "bacteria"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🩸",
+   "inner": "🧬",
+   "label": "CATALASE IN CELLS",
+   "line": "But those bubbles are actually your own damaged skin cells reacting.",
+   "key": "skin"
+  },
+  {
+   "type": "stat",
+   "emoji": "🫧",
+   "value": "5000000",
+   "unit": "H2O2/s",
+   "label": "CATALASE SPEED",
+   "cue": "millions",
+   "line": "Injured cells spill an enzyme called catalase, converting peroxide into millions of oxygen gas bubbles.",
+   "key": "catalase"
+  },
+  {
+   "type": "reveal",
+   "emoji": "💥",
+   "text": "IT CAN DAMAGE TISSUE",
+   "line": "The catch? That chemical reaction can also damage healthy new tissue.",
+   "key": "chemical"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔬",
+     "text": "Harms healthy cells"
+    },
+    {
+     "emoji": "⏳",
+     "text": "Delays skin healing"
+    },
+    {
+     "emoji": "🩹",
+     "text": "Increases scarring"
+    }
+   ],
+   "cues": [
+    "harms",
+    "healing",
+    "scars"
+   ],
+   "line": "It can harm delicate cells, slow down natural healing, and potentially worsen scarring.",
+   "key": "healing"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🧼",
+    "label": "Soap and Water",
+    "value": 1
+   },
+   "b": {
+    "emoji": "🧴",
+    "label": "Peroxide",
+    "value": 0
+   },
+   "unit": "Doctor Pick",
+   "line": "Which is why doctors recommend gentle soap and tap water instead of peroxide.",
+   "key": "water"
+  },
+  {
+   "type": "cta",
+   "emoji": "👀",
+   "text": "DID YOUR PARENTS USE THIS?",
+   "line": "Did your parents always pour this on your scrapes as a kid?",
+   "key": "scrapes"
+  }
+ ],
+ "sources": [
+  "Cleveland Clinic",
+  "Mayo Clinic",
+  "American College of Emergency Physicians",
+  "National Institutes of Health (NIH)"
+ ],
+ "youtube": {
+  "keyword": "hydrogen peroxide on cuts",
+  "title": "Why Does Hydrogen Peroxide Bubble on Cuts? (The Truth) #shorts",
+  "description": "Why does hydrogen peroxide bubble on cuts? Most of us grew up thinking that white fizz meant dangerous bacteria were dying. In reality, the foam comes from catalase, an enzyme inside your own damaged cells that breaks peroxide into water and oxygen. Even worse, that bubbling reaction can damage healthy skin cells, slow down wound healing, and increase scarring. That is why medical experts now recommend cleaning cuts with simple soap and water.\n\nSources: Cleveland Clinic, Mayo Clinic, NIH.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #sciencefacts #medicalmyths #science",
+  "hashtags": [
+   "humanbody",
+   "sciencefacts",
+   "medicalmyths"
+  ],
+  "tags": [
+   "hydrogen peroxide on cuts",
+   "why does hydrogen peroxide bubble",
+   "hydrogen peroxide wound care",
+   "hydrogen peroxide myth",
+   "why does peroxide fizz",
+   "cleaning cuts with peroxide",
+   "catalase enzyme",
+   "first aid myths",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Softened absolute language regarding tissue damage to align with accurate medical consensus.",
+ "brand": "CURIOUS UNIVERSE"
+}
