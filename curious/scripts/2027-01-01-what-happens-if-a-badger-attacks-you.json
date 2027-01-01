@@ -1,0 +1,120 @@
+{
+ "topic": "What happens if a badger attacks you?",
+ "category": "nature",
+ "slug": "2027-01-01-what-happens-if-a-badger-attacks-you",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🦡",
+   "text": "BADGER ATTACK: WHAT TO DO?",
+   "line": "What happens if a wild badger attacks you out on the trail?",
+   "key": "attacks"
+  },
+  {
+   "type": "stat",
+   "emoji": "🦷",
+   "value": "300",
+   "unit": "PSI",
+   "label": "interlocking jaw bite",
+   "cue": "three",
+   "line": "These stocky fighters deliver an estimated three hundred pounds of bite force pressure.",
+   "key": "fighters"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🦡",
+    "label": "Badger",
+    "value": 30
+   },
+   "b": {
+    "emoji": "🐕",
+    "label": "Pitbull",
+    "value": 50
+   },
+   "unit": "lbs",
+   "line": "Weighing only thirty pounds, they punch way above their weight against dogs and humans alike.",
+   "key": "pounds"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🛑",
+     "text": "back away"
+    },
+    {
+     "emoji": "🏃",
+     "text": "don't run"
+    },
+    {
+     "emoji": "🎒",
+     "text": "use backpack"
+    }
+   ],
+   "cues": [
+    "back",
+    "run",
+    "backpack"
+   ],
+   "line": "If one charges, slowly back away without running, and put a sturdy backpack between you.",
+   "key": "backpack"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "AGGRESSION LEVEL",
+   "value": 0.9,
+   "line": "Their loose skin and fierce tenacity make them nearly impossible to hold down in a scuffle.",
+   "key": "tenacity"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚡",
+   "text": "THEY SCARE OFF APEX PREDATORS",
+   "line": "The craziest part is they will aggressively face down predators ten times their size.",
+   "key": "aggressively"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "Could you win a fight with a badger?",
+   "line": "Drop a comment below and tell me if you could win a fight with one.",
+   "key": "comment"
+  }
+ ],
+ "sources": [
+  "National Park Service",
+  "Smithsonian Magazine",
+  "San Diego Zoo"
+ ],
+ "youtube": {
+  "keyword": "what happens if a badger attacks you",
+  "title": "What Happens If a Badger Attacks You? #shorts",
+  "description": "What happens if a wild badger attacks you out on the trail? American badgers are fierce fighters with a surprisingly powerful bite and loose skin that makes them tough opponents. Learn how to survive an aggressive wildlife encounter and what makes these animals so dangerous. Sources: National Park Service, Smithsonian Magazine. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #badger #wildlife #animals #science",
+  "hashtags": [
+   "badger",
+   "wildlife",
+   "animals"
+  ],
+  "tags": [
+   "what happens if a badger attacks you",
+   "badger attack survival",
+   "american badger facts",
+   "wild animal attack",
+   "animal bite force",
+   "badger defense",
+   "nature shorts",
+   "wildlife encounters",
+   "outdoors safety",
+   "dangerous animals",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected 'locking jaw' to anatomical interlocking joint, fixed safety advice cues/steps to back away slowly, corrected 'AGRESSION' typo, and replaced the myth of fighting through fatal injuries with their verified ability to confront apex predators.",
+ "brand": "CURIOUS UNIVERSE"
+}
