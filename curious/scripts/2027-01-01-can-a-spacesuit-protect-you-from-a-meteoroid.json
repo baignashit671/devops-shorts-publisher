@@ -1,0 +1,126 @@
+{
+ "topic": "Can a Space Suit Actually Protect You From a Meteoroid?",
+ "category": "space",
+ "slug": "2027-01-01-can-a-spacesuit-protect-you-from-a-meteoroid",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "meteor",
+   "text": "CAN A SPACESUIT STOP A METEOROID?",
+   "line": "Can a spacesuit actually protect you from a speeding space rock?",
+   "key": "spacesuit"
+  },
+  {
+   "type": "stat",
+   "emoji": "rocket",
+   "value": "17500",
+   "unit": "mph",
+   "label": "Orbital Speed",
+   "cue": "seventeen",
+   "line": "In low Earth orbit, space junk and meteoroids travel at seventeen thousand five hundred miles per hour.",
+   "key": "meteoroids"
+  },
+  {
+   "type": "meter",
+   "emoji": "shield",
+   "label": "FABRIC LAYERS",
+   "value": 0.85,
+   "line": "An EMU spacesuit uses up to eleven specialized layers of fabric, including Kevlar and Mylar.",
+   "key": "specialized"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "bullet",
+    "label": "Bullet",
+    "value": 2500
+   },
+   "b": {
+    "emoji": "meteor",
+    "label": "Space Rock",
+    "value": 17500
+   },
+   "unit": "mph",
+   "line": "While the tough outer shell stops tiny paint flecks and micrometeoroids like a ballistic shield, bigger rocks are a different story.",
+   "key": "micrometeoroids"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "layers",
+     "text": "Kevlar stop"
+    },
+    {
+     "emoji": "fire",
+     "text": "Heat absorb"
+    },
+    {
+     "emoji": "wind",
+     "text": "Pressure hold"
+    }
+   ],
+   "cues": [
+    "Kevlar",
+    "absorb",
+    "pressure"
+   ],
+   "line": "Each layer handles a specific threat, stopping shrapnel, absorbing thermal energy, and holding internal pressure.",
+   "key": "absorbing"
+  },
+  {
+   "type": "myth",
+   "myth": "Suits are bulletproof",
+   "fact": "Not against high speed rocks",
+   "line": "Many people mistakenly think these suits are completely bulletproof against high speed rocks.",
+   "key": "bulletproof"
+  },
+  {
+   "type": "reveal",
+   "emoji": "warning",
+   "text": "Direct hit means explosive decompression",
+   "line": "But if a pebble-sized meteoroid hits you directly, the suit cannot save you.",
+   "key": "meteoroid"
+  },
+  {
+   "type": "cta",
+   "emoji": "thinking",
+   "text": "Could you survive a spacewalk emergency?",
+   "line": "Could you survive an emergency spacewalk? Tell us in the comments and watch it loop again.",
+   "key": "emergency"
+  }
+ ],
+ "sources": [
+  "NASA Extravehicular Mobility Unit Specifications",
+  "ESA Space Debris Office",
+  "Smithsonian National Air and Space Museum"
+ ],
+ "youtube": {
+  "keyword": "can a spacesuit protect you from a meteoroid",
+  "title": "Can a Spacesuit Protect You From a Meteoroid? #shorts",
+  "description": "Can a spacesuit actually protect you from a speeding space rock? In low Earth orbit, orbital debris moves at extreme speeds. Discover how NASA spacesuits are engineered with Kevlar and Mylar layers to handle micrometeoroids, and find out what happens if a larger impact occurs. Sources: NASA, ESA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #astronaut #nasa #science",
+  "hashtags": [
+   "space",
+   "astronaut",
+   "nasa"
+  ],
+  "tags": [
+   "can a spacesuit protect you from a meteoroid",
+   "spacesuit layers",
+   "micrometeoroid shield",
+   "space debris speed",
+   "how do spacesuits work",
+   "nasa spacesuit design",
+   "kevlar in space",
+   "spacewalk safety",
+   "orbit dangers",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}

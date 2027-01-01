@@ -126,3 +126,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2027-01-01 | What happens if you use a microwave to dry your phone? | gh-template | What Happens If You Microwave Your Wet Phone #shorts | https://www.youtube.com/watch?v=XT66BwhEXB8
 - 2027-01-01 | Why do escalators flatten out at the ends? | gh-template | Why Do Escalators Flatten Out at the Ends? #shorts | https://www.youtube.com/watch?v=ODiyokEwYZ0
 - 2027-01-01 | Why Do Bridge Cables Sound Like Ghosts? | gh-template | Why Do Suspension Bridges Sound Like Ghosts? #shorts | https://www.youtube.com/watch?v=Iqecoa4R3bk
+- 2027-01-01 | Can a Space Suit Actually Protect You From a Meteoroid? | gh-template | Can a Spacesuit Protect You From a Meteoroid? #shorts | https://www.youtube.com/watch?v=Zc_j3qOvk8E
