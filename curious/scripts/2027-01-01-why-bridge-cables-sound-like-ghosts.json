@@ -1,0 +1,119 @@
+{
+ "topic": "Why Do Bridge Cables Sound Like Ghosts?",
+ "category": "engineering",
+ "slug": "2027-01-01-why-bridge-cables-sound-like-ghosts",
+ "theme": "deep",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌉",
+   "text": "BRIDGES SING SPOOKY GHOST SOUNDS",
+   "line": "Have you ever heard a massive suspension bridge start singing in the freezing wind?",
+   "key": "singing"
+  },
+  {
+   "type": "stat",
+   "emoji": "🥶",
+   "value": "32",
+   "unit": "°F",
+   "label": "freezing air temp",
+   "cue": "thirty",
+   "line": "When temperatures drop below thirty two degrees, something bizarre happens to the thick steel cables.",
+   "key": "temperatures"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧶",
+   "inner": "🧊",
+   "label": "ice tube forms",
+   "cue": "ice",
+   "line": "Moisture freezes into a smooth cylinder of ice wrapped completely around the thick metal strands.",
+   "key": "completely"
+  },
+  {
+   "type": "meter",
+   "emoji": "🌬️",
+   "label": "WIND RESONANCE",
+   "value": 0.85,
+   "line": "Steady winter winds blow across this smooth ice shape and create rapid air pressure vortices.",
+   "key": "pressure"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "wind hits"
+    },
+    {
+     "emoji": "🪈",
+     "text": "pipe acts"
+    },
+    {
+     "emoji": "🎵",
+     "text": "sound hums"
+    }
+   ],
+   "cues": [
+    "wind",
+    "pipe",
+    "hums"
+   ],
+   "line": "The entire cable turns into a giant flute, humming an eerie musical note across the bay.",
+   "key": "humming"
+  },
+  {
+   "type": "myth",
+   "myth": "ALIENS OR GHOSTS",
+   "fact": "AERODYNAMIC VIBRATION",
+   "line": "Some drivers think they are hearing ghosts, but engineers call this phenomenon aeolian whistling.",
+   "key": "phenomenon"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🔊",
+   "text": "CABLES REACH OVER MILES",
+   "line": "The craziest part is that these haunting noises can travel for miles along the hollow bridge deck.",
+   "key": "miles"
+  },
+  {
+   "type": "cta",
+   "emoji": "👇",
+   "text": "EVER HEARD THIS SPOOKY SOUND?",
+   "line": "Have you ever heard a bridge make this weird noise, or did you think it was just the wind?",
+   "key": "noise"
+  }
+ ],
+ "sources": [
+  "Federal Highway Administration",
+  "American Society of Civil Engineers",
+  "Smithsonian Magazine"
+ ],
+ "youtube": {
+  "keyword": "why do bridge cables sing",
+  "title": "Why Do Suspension Bridges Sound Like Ghosts? #shorts",
+  "description": "Why do suspension bridges sound like ghosts in the winter? When temperatures drop and ice forms around the thick steel cables, winter winds turn the bridge into a giant musical instrument. This aeolian vibration creates eerie humming noises that can travel for miles across the water. Discover the engineering science behind these spooky bridge sounds. Sources: FHWA, ASCE. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #science #physics",
+  "hashtags": [
+   "engineering",
+   "science",
+   "physics",
+   "architecture"
+  ],
+  "tags": [
+   "why do bridge cables sing",
+   "bridge humming sound",
+   "golden gate bridge singing sound",
+   "aeolian vibration bridge",
+   "suspension bridge ice",
+   "bridge ghost noises",
+   "engineering marvels",
+   "how bridges work",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
