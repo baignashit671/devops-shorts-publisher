@@ -1,0 +1,134 @@
+{
+ "topic": "Can you survive being struck by a meteor?",
+ "category": "survival",
+ "slug": "2027-01-01-can-you-survive-a-meteor-strike",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☄️",
+   "text": "COULD A METEOR KILL YOU?",
+   "line": "Could you actually survive being hit by a space rock from the sky?",
+   "key": "actually"
+  },
+  {
+   "type": "stat",
+   "emoji": "🪨",
+   "value": "100",
+   "unit": "tons",
+   "label": "daily space dust",
+   "cue": "tons",
+   "line": "Every single day, over one hundred tons of space debris rains down on Earth.",
+   "key": "hundred"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "car weight",
+    "value": 4000
+   },
+   "b": {
+    "emoji": "☄️",
+    "label": "meteor speed",
+    "value": 40000
+   },
+   "unit": "mph",
+   "line": "These rocks enter the atmosphere at forty thousand miles per hour, which is terrifying.",
+   "key": "atmosphere"
+  },
+  {
+   "type": "myth",
+   "myth": "Meteors hit with burning heat",
+   "fact": "They are actually cold",
+   "line": "People think meteors are burning hot, but fallen meteorites are often cold to the touch.",
+   "key": "meteorites"
+  },
+  {
+   "type": "meter",
+   "emoji": "🎯",
+   "label": "ODDS OF HIT",
+   "value": 0.05,
+   "line": "The chances of a meteorite hitting a specific person directly are extremely low.",
+   "key": "directly"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🏠",
+     "text": "Roof impact"
+    },
+    {
+     "emoji": "💥",
+     "text": "Energy bounce"
+    },
+    {
+     "emoji": "🤕",
+     "text": "Minor bruising"
+    }
+   ],
+   "cues": [
+    "roof",
+    "energy",
+    "bruising"
+   ],
+   "line": "If a slowed fragment hits a roof, energy slows down, potentially leaving someone with minor bruising.",
+   "key": "potentially"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🏠",
+   "inner": "🪨",
+   "label": "Ann Hodges event",
+   "line": "Just like Ann Hodges, who was struck in nineteen fifty four while resting on her sofa.",
+   "key": "nineteen"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚡",
+   "text": "YOU ARE MORE LIKELY STRUCK",
+   "line": "The craziest part is that you are statistically more likely to be struck by lightning.",
+   "key": "statistically"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "WOULD YOU KEEP THE ROCK?",
+   "line": "If a meteor landed in your house, would you keep it or report it?",
+   "key": "meteor"
+  }
+ ],
+ "sources": [
+  "NASA Meteoroid Environment Office",
+  "Smithsonian National Museum of Natural History",
+  "Ann Hodges case report, Alabama Museum of Natural History"
+ ],
+ "youtube": {
+  "keyword": "can you survive being hit by a meteor",
+  "title": "Can You Survive Being Hit By A Meteor? #shorts",
+  "description": "Can you survive being hit by a meteor? Most people assume a space rock strike is a death sentence, but the statistics and physics tell a different story. We look at the odds of a meteorite impact in the US and the famous case of Ann Hodges, the only person confirmed to be struck by a space rock. Learn about meteor velocity, the temperature of fallen space debris, and why you are much more likely to be struck by lightning. Sources: NASA, Smithsonian. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #science #meteor",
+  "hashtags": [
+   "space",
+   "science",
+   "meteor"
+  ],
+  "tags": [
+   "can you survive being hit by a meteor",
+   "meteorite strike",
+   "ann hodges meteor",
+   "what happens if a meteor hits you",
+   "space rocks",
+   "meteorite impact odds",
+   "science facts",
+   "curious universe",
+   "space science",
+   "astronomy",
+   "meteor shower",
+   "what if",
+   "science shorts"
+  ]
+ },
+ "factcheck": "Corrected meteor temperature myth claim to be scientifically accurate for fallen meteorites, adjusted specific odds and lightning comparison phrasing for general accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
