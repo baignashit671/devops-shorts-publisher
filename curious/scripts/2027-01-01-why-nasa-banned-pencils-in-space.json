@@ -1,0 +1,112 @@
+{
+ "topic": "Why are pencils banned in space?",
+ "category": "space",
+ "slug": "2027-01-01-why-nasa-banned-pencils-in-space",
+ "theme": "ice",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "✏️",
+   "text": "WHY ARE PENCILS BANNED IN SPACE?",
+   "line": "You probably heard NASA spent millions inventing a space pen while Russians used pencils.",
+   "key": "pencils"
+  },
+  {
+   "type": "myth",
+   "myth": "RUSSIANS USED PENCILS INSTEAD",
+   "fact": "PENCILS POSE DEADLY HAZARDS",
+   "line": "Well, that joke misses reality, because pencils pose serious hazards in space.",
+   "key": "reality"
+  },
+  {
+   "type": "zoom",
+   "emoji": "✏️",
+   "inner": "⚡",
+   "label": "CONDUCTIVE GRAPHITE DUST",
+   "line": "In zero gravity, brittle graphite tips snap and float around the spacecraft.",
+   "key": "graphite"
+  },
+  {
+   "type": "meter",
+   "emoji": "🔥",
+   "label": "FIRE HAZARD",
+   "value": 0.9,
+   "line": "Graphite conducts electricity, so a stray speck can short-circuit electronics and spark fires.",
+   "key": "electronics"
+  },
+  {
+   "type": "stat",
+   "emoji": "🫁",
+   "value": "100",
+   "unit": "%",
+   "label": "RECIRCULATED CABIN AIR",
+   "cue": "lungs",
+   "line": "Worse, floating graphite dust gets sucked straight into an astronaut's lungs.",
+   "key": "lungs"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🇺🇸",
+    "label": "NASA PEN",
+    "value": 3
+   },
+   "b": {
+    "emoji": "🇷🇺",
+    "label": "SOVIET PEN",
+    "value": 3
+   },
+   "unit": "$",
+   "line": "An outside inventor made pressurized pens, selling them to NASA for three dollars.",
+   "key": "dollars"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🖊️",
+   "text": "PRESSURIZED GAS PUSHES THE INK",
+   "line": "The craziest part? Fisher pens use compressed nitrogen gas to push the ink.",
+   "key": "nitrogen"
+  },
+  {
+   "type": "cta",
+   "emoji": "🚀",
+   "text": "WOULD YOU RISK A PENCIL?",
+   "line": "Would you risk a pencil, or trust the space pen that solved it all?",
+   "key": "pencil"
+  }
+ ],
+ "sources": [
+  "NASA History Division",
+  "Smithsonian National Air and Space Museum",
+  "Scientific American"
+ ],
+ "youtube": {
+  "keyword": "why pencils are banned in space",
+  "title": "Why Did NASA Ban Pencils in Space? It's Deadly #shorts",
+  "description": "Why are pencils banned in space? You have probably heard the famous joke about NASA spending millions on a pen while cosmonauts brought a pencil, but that urban legend is completely backwards. Pencils pose a fatal hazard in microgravity because brittle graphite breaks into microscopic conductive flakes that short-circuit spacecraft electronics and ignite cabin fires. NASA and the Soviet Union both ended up buying pressurized Fisher Space Pens for under three dollars each.\n\nSources: NASA History Division, Smithsonian National Air and Space Museum, Scientific American.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #nasa #astronaut #science",
+  "hashtags": [
+   "space",
+   "nasa",
+   "astronaut"
+  ],
+  "tags": [
+   "why pencils are banned in space",
+   "can you use a pencil in space",
+   "space pen vs pencil myth",
+   "why nasa banned pencils",
+   "fisher space pen history",
+   "space pen urban legend",
+   "astronaut pencil danger",
+   "graphite in zero gravity",
+   "nasa space pen facts",
+   "science shorts",
+   "what if",
+   "space trivia",
+   "apollo missions",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Corrected Fisher Space Pen cost to $3 (NASA paid $2.95 each), fixed CTA line repeating the myth that NASA spent millions, and clarified pencil safety hazard claims.",
+ "brand": "CURIOUS UNIVERSE"
+}

@@ -122,3 +122,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2026-12-31 | boiling water turns to snow at -30F | deep-dive | What If You Threw Boiling Water at -30°F? #shorts | https://www.youtube.com/watch?v=MfYYEk7s7tw
 - 2027-01-01 | Why does the room spin when you lie down after drinking? | gh-template | Why Does the Room Spin After Drinking? #shorts | https://www.youtube.com/watch?v=InXugzBCafc
 - 2027-01-01 | Can you survive being struck by a meteor? | gh-template | Can You Survive Being Hit By A Meteor? #shorts | https://www.youtube.com/watch?v=5xrqJNEJCpI
+- 2027-01-01 | Why are pencils banned in space? | gh-template | Why Did NASA Ban Pencils in Space? It's Deadly #shorts | https://www.youtube.com/watch?v=f6wY-vBDSFM
