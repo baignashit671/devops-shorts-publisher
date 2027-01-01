@@ -1,0 +1,120 @@
+{
+ "factcheck": "Corrected individual escalator step weight from 1,200 lbs to 60 lbs and clarified that steps flatten into a level surface at landings.",
+ "topic": "Why do escalators flatten out at the ends?",
+ "category": "engineering",
+ "slug": "2027-01-01-why-are-escalators-shaped-like-stairs",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "escalator",
+   "text": "WHY DO ESCALATORS FLATTEN OUT?",
+   "line": "Why do escalators flatten out from steps right before you reach the top?",
+   "key": "top"
+  },
+  {
+   "type": "stat",
+   "emoji": "gear",
+   "value": "60",
+   "unit": "lbs",
+   "label": "metal step weight",
+   "cue": "sixty",
+   "line": "Each individual metal step weighs nearly sixty pounds and runs on a hidden track system.",
+   "key": "track"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "stairs",
+     "text": "Steep incline"
+    },
+    {
+     "emoji": "ruler",
+     "text": "Level out"
+    },
+    {
+     "emoji": "foot",
+     "text": "Safe exit"
+    }
+   ],
+   "cues": [
+    "incline",
+    "level",
+    "exit"
+   ],
+   "line": "As you ride up the steep incline, the mechanism must force every single step to level out.",
+   "key": "level"
+  },
+  {
+   "type": "myth",
+   "myth": "Just for design style",
+   "fact": "Pure mechanical physics requirement",
+   "line": "Most people think it is just for style, but it is actually a pure mechanical safety requirement.",
+   "key": "requirement"
+  },
+  {
+   "type": "zoom",
+   "emoji": "stairs",
+   "inner": "combplate",
+   "label": "hidden comb teeth",
+   "line": "If steps stayed staggered at the exit, your feet would trip straight into the landing edge.",
+   "key": "staggered"
+  },
+  {
+   "type": "meter",
+   "emoji": "danger",
+   "label": "TRIP HAZARD",
+   "value": 0.8,
+   "line": "This flattening motion gives your brain a flat surface to securely step off without losing balance.",
+   "key": "balance"
+  },
+  {
+   "type": "reveal",
+   "emoji": "wrench",
+   "text": "Teeth comb out trapped shoes",
+   "line": "The craziest part is that those metal teeth at the end are designed to sweep debris out of step grooves.",
+   "key": "groove"
+  },
+  {
+   "type": "cta",
+   "emoji": "shoe",
+   "text": "Ever get your shoelace caught?",
+   "line": "Have you ever gotten your shoelace stuck, and did you notice the steps flattening out?",
+   "key": "flatten"
+  }
+ ],
+ "sources": [
+  "Smithsonian Magazine",
+  "ASME Engineering History",
+  "Popular Mechanics"
+ ],
+ "youtube": {
+  "keyword": "why escalators flatten out",
+  "title": "Why Do Escalators Flatten Out at the Ends? #shorts",
+  "description": "Why do escalators flatten out into a level surface before you reach the top? Discover the hidden engineering behind escalator tracks, how steps level out at landings, and how combplates protect riders from tripping. Sources: ASME, Smithsonian Magazine. Subscribe for a new science Short every day.\n\n#shorts #engineering #escalator #science",
+  "hashtags": [
+   "engineering",
+   "escalator",
+   "science"
+  ],
+  "tags": [
+   "why escalators flatten out",
+   "escalator mechanism",
+   "how escalators work",
+   "engineering marvels",
+   "hidden engineering",
+   "escalator steps",
+   "mechanical design",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "escalator safety",
+   "combplate",
+   "urban engineering",
+   "how things work",
+   "science facts"
+  ]
+ },
+ "brand": "CURIOUS UNIVERSE"
+}
