@@ -129,3 +129,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2027-01-01 | Can a Space Suit Actually Protect You From a Meteoroid? | gh-template | Can a Spacesuit Protect You From a Meteoroid? #shorts | https://www.youtube.com/watch?v=Zc_j3qOvk8E
 - 2027-01-01 | Why Does Hydrogen Peroxide Bubble on Cuts? | gh-template | Why Does Hydrogen Peroxide Bubble on Cuts? (The Truth) #shorts | https://www.youtube.com/watch?v=sV6B1rN3bXY
 - 2027-01-02 | What happens if a badger attacks you? | gh-template | What Happens If a Badger Attacks You? #shorts | https://www.youtube.com/watch?v=5Ygs5d4ZFoc
+- 2027-01-01 | shooting stars / Quadrantid meteor shower | deep-dive | What Is a Shooting Star? It's Not a Star #shorts | https://www.youtube.com/watch?v=PMGkdo0b-g0
