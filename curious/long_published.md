@@ -11,3 +11,4 @@
 - 2026-12-29 | holding your breath until you pass out | 8.6 min | Hold Your Breath Until You Pass Out? Your Brain Cheats | https://www.youtube.com/watch?v=pBJ748yJAWI
 - 2026-12-30 | 11 days without sleep (Randy Gardner, 24h = drunk, caffeine, microsleep, glymphatic, rat experiment) | 8.6 min | What Happens If You Don't Sleep for 11 Days? A Teen Did It | https://www.youtube.com/watch?v=O3cJCpf_dP0
 - 2026-12-31 | falling into a crevasse (Denali 16 hours, snow bridges, rescue) | 8.3 min | What If You Fell Into a Crevasse? 16 Hours in the Ice | https://www.youtube.com/watch?v=6t_aYZ1l6kk
+- 2027-01-01 | driving a car to the Moon (distance, engine vs altitude, escape speed, planets fit in the gap, Lunar Roving Vehicle, Irv Gordon 3.2M miles) | 8.2 min | What If You Drove a Car to the Moon? It Takes 166 Days | https://www.youtube.com/watch?v=nn0vtLA6mwc
