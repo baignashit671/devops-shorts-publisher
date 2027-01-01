@@ -14,3 +14,4 @@ Container image has 300 CVEs — what to fix first
 AI in DevOps — what AIOps really does in an incident
 Platform engineering vs DevOps — what changed
 Load balancer returns 502 Bad Gateway — health checks and timeouts
+Kubernetes secrets from AWS Secrets Manager — External Secrets Operator
