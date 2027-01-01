@@ -16,3 +16,4 @@
 - 2026-12-29 | falling into Betelgeuse (size, Great Dimming, companion Siwarha, iron core, supernova from Earth) | 8.4 min | What If You Fell Into Betelgeuse? The Star Is Dying #shorts | https://www.youtube.com/watch?v=ijbRoPDSBz8
 - 2026-12-30 | falling into a quasar (J0529-4351, radiation pressure, accretion disk, jets, TON 618, Sgr A* Fermi bubbles) | 8.4 min | What If You Fell Into a Quasar? It Eats a Sun a Day | https://www.youtube.com/watch?v=Df8kFNXTurk
 - 2026-12-31 | falling into Neptune (supersonic winds, Great Dark Spot, ice giant ocean, diamond rain, Triton) | 8.3 min | What If You Fell Into Neptune? The Wind Is Supersonic | https://www.youtube.com/watch?v=-JaFg6amGME
+- 2027-01-01 | falling into Mars (entry, parachute, sky crane, dust storms, Opportunity, blue sunset, Phobos) | 8.5 min | What If You Fell Into Mars? Your Parachute Won't Work | https://www.youtube.com/watch?v=H4m90-QOcuo
