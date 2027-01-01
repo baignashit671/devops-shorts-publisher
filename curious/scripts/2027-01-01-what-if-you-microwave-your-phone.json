@@ -1,0 +1,133 @@
+{
+ "topic": "What happens if you use a microwave to dry your phone?",
+ "category": "survival",
+ "slug": "2027-01-01-what-if-you-microwave-your-phone",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📱",
+   "text": "MICROWAVING A WET PHONE?",
+   "line": "MICROWAVING A WET PHONE?",
+   "key": "MICROWAVING"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚡",
+   "value": "2450",
+   "unit": "MHz",
+   "label": "Frequency of destruction",
+   "cue": "megahertz",
+   "line": "Dropping your wet phone into a microwave blasting two thousand four hundred fifty megahertz sounds like a quick fix.",
+   "key": "microwave"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌊",
+    "label": "Water drop",
+    "value": 1
+   },
+   "b": {
+    "emoji": "💥",
+    "label": "Plasma arc",
+    "value": 1000
+   },
+   "unit": "danger scale",
+   "line": "That innocent moisture drop transforms rapidly into severe electrical arcing and severe destruction.",
+   "key": "destruction"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🔋",
+   "inner": "Lithium vapor explosion",
+   "label": "Battery thermal runaway",
+   "line": "Extreme thermal runaway causes the internal lithium battery to fail rapidly in a dangerous flash.",
+   "key": "internal"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🔥",
+     "text": "Sparks fly"
+    },
+    {
+     "emoji": "💨",
+     "text": "Toxic fumes"
+    },
+    {
+     "emoji": "🧨",
+     "text": "Battery blast"
+    }
+   ],
+   "cues": [
+    "sparks",
+    "fumes",
+    "blast"
+   ],
+   "line": "Inside the metal chassis, microwaves bounce off components, creating instant electrical sparks, toxic smoke, and a violent battery rupture.",
+   "key": "microwaves"
+  },
+  {
+   "type": "myth",
+   "myth": "Microwaves dry internal water",
+   "fact": "Fries your motherboard permanently",
+   "line": "Thinking it dries internal water is false because it actually fries your motherboard permanently.",
+   "key": "motherboard"
+  },
+  {
+   "type": "meter",
+   "emoji": "🔥",
+   "label": "EXPLOSION RISK",
+   "value": 0.95,
+   "line": "The explosion risk reaches extremely high levels because lithium ion cells cannot handle metal reflection and rapid heating.",
+   "key": "reflection"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛑",
+   "text": "Never microwave electronics ever again",
+   "line": "Never microwave electronics ever again",
+   "key": "electronics"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "What wild gadget myth should we test next?",
+   "line": "What wild gadget myth should we test next?",
+   "key": "gadget"
+  }
+ ],
+ "sources": [
+  "Consumer Product Safety Commission",
+  "IEEE Spectrum",
+  "NIST Physics Laboratory"
+ ],
+ "youtube": {
+  "keyword": "what happens if you microwave your phone",
+  "title": "What Happens If You Microwave Your Wet Phone #shorts",
+  "description": "What happens if you microwave your phone to dry it out? Putting your smartphone in the microwave triggers severe electrical arcing, destroys your motherboard, and causes a dangerous lithium battery explosion. Instead of drying internal water, the high-frequency radiation fries circuits instantly. Sources: CPSC, IEEE Spectrum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #science #survival #physics",
+  "hashtags": [
+   "science",
+   "survival",
+   "physics"
+  ],
+  "tags": [
+   "what happens if you microwave your phone",
+   "drying phone in microwave",
+   "microwave phone myth",
+   "lithium battery explosion",
+   "smartphone survival science",
+   "wet phone rescue science",
+   "tech myths tested",
+   "microwave safety",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected exaggerated temperature claim to match realistic physical outcomes of microwave arcing.",
+ "brand": "CURIOUS UNIVERSE"
+}
