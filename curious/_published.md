@@ -130,3 +130,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2027-01-01 | Why Does Hydrogen Peroxide Bubble on Cuts? | gh-template | Why Does Hydrogen Peroxide Bubble on Cuts? (The Truth) #shorts | https://www.youtube.com/watch?v=sV6B1rN3bXY
 - 2027-01-02 | What happens if a badger attacks you? | gh-template | What Happens If a Badger Attacks You? #shorts | https://www.youtube.com/watch?v=5Ygs5d4ZFoc
 - 2027-01-01 | shooting stars / Quadrantid meteor shower | deep-dive | What Is a Shooting Star? It's Not a Star #shorts | https://www.youtube.com/watch?v=PMGkdo0b-g0
+- 2027-01-02 | What Happens If You Swallow a Cherry Pit? | gh-template | What Happens If You Swallow a Cherry Pit? The Toxic Truth #shorts | https://www.youtube.com/watch?v=JDnPPFkHGQU

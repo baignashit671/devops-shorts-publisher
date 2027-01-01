@@ -1,0 +1,119 @@
+{
+ "topic": "What Happens If You Swallow a Cherry Pit?",
+ "category": "body",
+ "slug": "2027-01-01-what-happens-if-you-swallow-a-cherry-pit",
+ "theme": "toxic",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🍒",
+   "text": "SWALLOW A CHERRY PIT?",
+   "line": "What actually happens if you accidentally swallow a cherry pit?",
+   "key": "swallow"
+  },
+  {
+   "type": "stat",
+   "emoji": "🌿",
+   "value": "0.1",
+   "unit": "mg",
+   "label": "Cyanide per crushed gram",
+   "cue": "zero point one",
+   "line": "You might have heard they contain cyanide compounds, which sounds terrifying.",
+   "key": "terrifying"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🛡️",
+   "inner": "Hard shell",
+   "label": "Natural armor coating",
+   "line": "Thankfully, the outer shell is highly resistant to standard stomach acid.",
+   "key": "Thankfully"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🧪",
+     "text": "Acid resistant"
+    },
+    {
+     "emoji": "🏃",
+     "text": "Fast transit"
+    },
+    {
+     "emoji": "🚽",
+     "text": "Safe exit"
+    }
+   ],
+   "cues": [
+    "acid",
+    "transit",
+    "exit"
+   ],
+   "line": "It passes almost entirely untouched through your digestive system instead.",
+   "key": "untouched"
+  },
+  {
+   "type": "myth",
+   "myth": "Pit grows in stomach",
+   "fact": "Passes out fully intact",
+   "line": "People worry it will sprout inside you, but that is totally impossible.",
+   "key": "impossible"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "ACTUAL DANGER",
+   "value": 0.05,
+   "line": "Unless you thoroughly chew it up, your toxic exposure is practically zero.",
+   "key": "practically"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🍎",
+   "text": "Apple seeds have it too",
+   "line": "The interesting part? Apple and peach seeds carry similar plant defenses.",
+   "key": "interesting"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "Have you ever swallowed one?",
+   "line": "Have you ever accidentally swallowed a fruit pit, or do you always spit them out?",
+   "key": "swallowed"
+  }
+ ],
+ "sources": [
+  "NIH/MedlinePlus",
+  "Encyclopaedia Britannica",
+  "CDC"
+ ],
+ "youtube": {
+  "keyword": "what happens if you swallow a cherry pit",
+  "title": "What Happens If You Swallow a Cherry Pit? The Toxic Truth #shorts",
+  "description": "What happens if you swallow a cherry pit? Discover the science behind fruit seeds, natural plant defenses, and what stomach acid actually does to a swallowed cherry pit. Learn if you need to worry about cyanide and common fruit seed myths. Sources: NIH, CDC. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #body #science #health",
+  "hashtags": [
+   "body",
+   "science",
+   "health"
+  ],
+  "tags": [
+   "what happens if you swallow a cherry pit",
+   "swallowing a cherry pit",
+   "fruit pit cyanide",
+   "cherry pit toxicity",
+   "apple seeds cyanide",
+   "stomach acid digestion",
+   "human body science",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "everyday science",
+   "body facts",
+   "biology facts",
+   "science facts"
+  ]
+ },
+ "factcheck": "Adjusted cyanide yield per gram and softened absolute claims like 'indestructible' and 'completely untouched' for scientific accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
