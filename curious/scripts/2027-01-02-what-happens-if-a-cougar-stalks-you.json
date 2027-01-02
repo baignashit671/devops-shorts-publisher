@@ -1,0 +1,111 @@
+{
+ "topic": "What happens if a cougar stalks you?",
+ "category": "nature",
+ "slug": "2027-01-02-what-happens-if-a-cougar-stalks-you",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "pumas",
+   "text": "WHAT IF A COUGAR STALKS YOU?",
+   "line": "What happens if a cougar is actively stalking you on a quiet trail?",
+   "key": "stalking"
+  },
+  {
+   "type": "stat",
+   "emoji": "running",
+   "value": "40",
+   "unit": "mph",
+   "label": "Top cougar burst speed",
+   "cue": "forty",
+   "line": "You might not even hear them coming before they hit burst speeds of forty miles per hour.",
+   "key": "coming"
+  },
+  {
+   "type": "steps",
+   "emoji": "hiking",
+   "items": [
+    {
+     "emoji": "shield",
+     "text": "Never run"
+    },
+    {
+     "emoji": "eyes",
+     "text": "Hold eye contact"
+    },
+    {
+     "emoji": "raised_hands",
+     "text": "Look massive"
+    }
+   ],
+   "cues": [
+    "run",
+    "contact",
+    "massive"
+   ],
+   "line": "Your instinct tells you to run, but sprinting triggers their chase reflex instantly.",
+   "key": "sprinting"
+  },
+  {
+   "type": "meter",
+   "emoji": "target",
+   "label": "PREDATOR TRIGGER",
+   "value": 0.9,
+   "line": "Turning your back treats you like prey, turning a quiet encounter into a deadly hunt.",
+   "key": "encounter"
+  },
+  {
+   "type": "myth",
+   "myth": "Play dead like bears",
+   "fact": "Always fight back aggressively",
+   "line": "Unlike with grizzly bears, you must never play dead because cougars will view you as easy food.",
+   "key": "because"
+  },
+  {
+   "type": "reveal",
+   "emoji": "rock",
+   "text": "Throw rocks if it approaches close",
+   "line": "The critical part is that if it crouches and twitches its tail, it is preparing to leap.",
+   "key": "preparing"
+  },
+  {
+   "type": "cta",
+   "emoji": "chat",
+   "text": "Could you stay calm in this moment?",
+   "line": "Could you actually stand your ground, or what would you do if a cougar stalks you?",
+   "key": "actually"
+  }
+ ],
+ "sources": [
+  "National Park Service",
+  "California Department of Fish and Wildlife",
+  "USDA Forest Service"
+ ],
+ "youtube": {
+  "keyword": "what happens if a cougar stalks you",
+  "title": "What Happens If a Cougar Stalks You on a Hike #shorts",
+  "description": "What happens if a cougar stalks you on a trail? Discover why running is the worst possible move and how to survive a mountain lion encounter in the wild. Knowing these crucial safety steps can save your life in cougar country. Sources: National Park Service, CDFW. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #cougar #wildlife #nature #science",
+  "hashtags": [
+   "cougar",
+   "wildlife",
+   "nature"
+  ],
+  "tags": [
+   "what happens if a cougar stalks you",
+   "mountain lion attack survival",
+   "cougar encounter safety",
+   "what to do if you see a cougar",
+   "wildlife safety tips",
+   "hiking safety us",
+   "mountain lion behavior",
+   "nature facts",
+   "animal instincts",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Changed top speed from 50 to 40 mph based on biological data, and refined predator behavior details for accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
