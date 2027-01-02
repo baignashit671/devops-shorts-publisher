@@ -1,0 +1,135 @@
+{
+ "topic": "How do skyscraper cranes build themselves?",
+ "category": "engineering",
+ "slug": "2027-01-02-how-do-skyscraper-cranes-build-themselves",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏗️",
+   "text": "HOW DO TOWER CRANES GROW?",
+   "line": "Ever wonder how skyscraper cranes get so tall when nothing can lift them?",
+   "key": "skyscraper"
+  },
+  {
+   "type": "stat",
+   "emoji": "🏙️",
+   "value": "1000",
+   "unit": "FT",
+   "label": "MAX CRANE HEIGHT",
+   "cue": "thousand",
+   "line": "Ground cranes build the base, but reaching one thousand feet takes a trick.",
+   "key": "thousand"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🏗️",
+   "inner": "⚙️",
+   "label": "CLIMBING CAGE",
+   "line": "Engineers fit a steel sleeve called a climbing cage around the trunk.",
+   "key": "sleeve"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🦾",
+     "text": "Jack lifts top"
+    },
+    {
+     "emoji": "📦",
+     "text": "Insert section"
+    },
+    {
+     "emoji": "🔩",
+     "text": "Bolt tight"
+    }
+   ],
+   "cues": [
+    "lifts",
+    "inserts",
+    "bolts"
+   ],
+   "line": "A hydraulic jack lifts the top, inserts a section, and bolts it tight.",
+   "key": "hydraulic"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🚗",
+    "label": "Car Weight",
+    "value": 2
+   },
+   "b": {
+    "emoji": "🏗️",
+    "label": "Crane Segment",
+    "value": 10
+   },
+   "unit": "TONS",
+   "line": "The crane literally lifts its own ten ton steel segments into place.",
+   "key": "segments"
+  },
+  {
+   "type": "myth",
+   "myth": "Helicopters remove the crane",
+   "fact": "Crane takes itself down",
+   "line": "People think a helicopter removes it when finished, but that's a myth.",
+   "key": "helicopter"
+  },
+  {
+   "type": "meter",
+   "emoji": "🏗️",
+   "label": "SELF UNINSTALL PRECISION",
+   "value": 0.95,
+   "line": "It actually climbs down itself or uses a mini crane to disassemble.",
+   "key": "disassemble"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🛗",
+   "text": "PARTS FIT IN ELEVATORS",
+   "line": "The craziest part? That mini crane goes down in the building's passenger elevator.",
+   "key": "elevator"
+  },
+  {
+   "type": "cta",
+   "emoji": "💬",
+   "text": "WOULD YOU WORK UP THERE?",
+   "line": "So next time you see a giant skyline, ask yourself...",
+   "key": "skyline"
+  }
+ ],
+ "sources": [
+  "Occupational Safety and Health Administration (OSHA)",
+  "American Society of Civil Engineers (ASCE)",
+  "Engineering News-Record"
+ ],
+ "youtube": {
+  "keyword": "how do tower cranes grow",
+  "title": "How Do Skyscraper Cranes Build Themselves? #shorts",
+  "description": "How do skyscraper cranes build themselves? Ever wonder how tower cranes reach over 1,000 feet into the sky when no bigger crane exists to build them? Engineers use a brilliant self-climbing crane system equipped with a hydraulic climbing cage. The crane lifts its own tower segments and bolts them into place step by step. When construction finishes, a mini derrick crane disassembles the main structure and rides down the building elevator piece by piece.\n\nSources: OSHA, ASCE, Engineering News-Record.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #engineering #skyscraper #cranes #science",
+  "hashtags": [
+   "engineering",
+   "skyscraper",
+   "cranes"
+  ],
+  "tags": [
+   "how do tower cranes grow",
+   "how tower cranes build themselves",
+   "self climbing crane",
+   "skyscraper construction",
+   "engineering marvels",
+   "how cranes work",
+   "tower crane assembly",
+   "how skyscrapers are built",
+   "civil engineering",
+   "construction secrets",
+   "curious universe",
+   "science shorts",
+   "what if",
+   "science facts"
+  ]
+ },
+ "factcheck": "ok",
+ "brand": "CURIOUS UNIVERSE"
+}
