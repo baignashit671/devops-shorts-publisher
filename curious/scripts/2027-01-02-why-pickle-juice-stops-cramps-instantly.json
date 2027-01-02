@@ -1,0 +1,127 @@
+{
+ "topic": "Why does drinking pickle juice stop muscle cramps so fast?",
+ "category": "body",
+ "slug": "2027-01-02-why-pickle-juice-stops-cramps-instantly",
+ "theme": "lab",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🥒",
+   "text": "WHY DRINK PICKLE JUICE FOR CRAMPS?",
+   "line": "If a violent leg cramp strikes, athletes swear by chugging salty pickle juice.",
+   "key": "cramp"
+  },
+  {
+   "type": "stat",
+   "emoji": "⏱️",
+   "value": "85",
+   "unit": "sec",
+   "label": "CRAMP RELIEF TIME",
+   "cue": "eighty-five",
+   "line": "And research shows it can shut down muscle cramps in about eighty-five seconds flat.",
+   "key": "eighty-five"
+  },
+  {
+   "type": "myth",
+   "myth": "SODIUM ENTERS BLOODSTREAM INSTANTLY",
+   "fact": "DIGESTION TAKES MINUTES",
+   "line": "Most people think the blast of sodium rehydrates your tired muscles immediately.",
+   "key": "sodium"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🥒",
+    "label": "Relief Time",
+    "value": 1.4
+   },
+   "b": {
+    "emoji": "💧",
+    "label": "Absorption",
+    "value": 25
+   },
+   "unit": "min",
+   "line": "Well, your digestive system needs much longer just to absorb those electrolytes.",
+   "key": "electrolytes"
+  },
+  {
+   "type": "zoom",
+   "emoji": "👅",
+   "inner": "TRPV1 RECEPTORS",
+   "label": "THROAT NERVE SENSORS",
+   "line": "So how does a tiny sip unlock your locked-up calf so fast?",
+   "key": "unlock"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "🥒",
+     "text": "Acid Hits Throat"
+    },
+    {
+     "emoji": "⚡",
+     "text": "Signals Spine"
+    },
+    {
+     "emoji": "🦵",
+     "text": "Muscles Relax"
+    }
+   ],
+   "cues": [
+    "acid",
+    "receptors",
+    "throat"
+   ],
+   "line": "The harsh acetic acid in vinegar triggers sensory receptors right inside your mouth and throat.",
+   "key": "vinegar"
+  },
+  {
+   "type": "reveal",
+   "emoji": "⚡",
+   "text": "IT TRICKS YOUR NERVOUS SYSTEM",
+   "line": "That neural reflex travels to your spinal cord, rapidly inhibiting the firing of hyperactive motor neurons.",
+   "key": "spinal"
+  },
+  {
+   "type": "cta",
+   "emoji": "🥒",
+   "text": "WOULD YOU DRINK PICKLE JUICE?",
+   "line": "So next time your muscle seizes up, would you actually drink it?",
+   "key": "drink"
+  }
+ ],
+ "sources": [
+  "Medicine & Science in Sports & Exercise (Miller et al., 2010)",
+  "NIH / National Library of Medicine",
+  "Harvard Health Publishing"
+ ],
+ "youtube": {
+  "keyword": "pickle juice for cramps",
+  "title": "Why Pickle Juice Stops Muscle Cramps Instantly #shorts",
+  "description": "Why does drinking pickle juice for cramps work in seconds? Most people assume the salty brine cures dehydration by flooding tired muscles with sodium, but electrolytes take time to enter your bloodstream. Sports science revealed that the pungent acetic acid in vinegar stimulates neural receptors in the throat. That rapid reflex sends a signal down your spinal cord to quiet hyperactive motor nerves and release the spasm before the juice even reaches your stomach.\n\nSources: Medicine & Science in Sports & Exercise, NIH, Harvard Health.\n\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #humanbody #science #biology",
+  "hashtags": [
+   "humanbody",
+   "science",
+   "biology"
+  ],
+  "tags": [
+   "pickle juice for cramps",
+   "why pickle juice stops cramps",
+   "muscle cramps remedy",
+   "how to stop a charley horse",
+   "science behind pickle juice",
+   "leg cramp relief fast",
+   "electrolyte myth",
+   "human body facts",
+   "science shorts",
+   "what if",
+   "curious universe",
+   "sports science explained",
+   "how muscles cramp",
+   "science facts"
+  ]
+ },
+ "factcheck": "Adjusted phrasing to accurately reflect that relief happens around 85 seconds per studies and that neural reflexes inhibit motor neurons rather than magically shutting off signals instantly.",
+ "brand": "CURIOUS UNIVERSE"
+}
