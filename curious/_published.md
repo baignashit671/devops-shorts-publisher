@@ -134,3 +134,4 @@ One line per published Short: date | topic | style | title | YouTube link. Never
 - 2027-01-02 | What happens if a cougar stalks you? | gh-template | What Happens If a Cougar Stalks You on a Hike #shorts | https://www.youtube.com/watch?v=q1MeoGdsTXE
 - 2027-01-02 | How do skyscraper cranes build themselves? | gh-template | How Do Skyscraper Cranes Build Themselves? #shorts | https://www.youtube.com/watch?v=Zzr9oKuAbKM
 - 2027-01-02 | Why does drinking pickle juice stop muscle cramps so fast? | gh-template | Why Pickle Juice Stops Muscle Cramps Instantly #shorts | https://www.youtube.com/watch?v=IDlujeb6378
+- 2027-01-02 | Can you actually survive a fall into a woodchipper? | gh-template | Can You Survive A Woodchipper? The Brutal Reality #shorts | https://www.youtube.com/watch?v=V_6Ub9Ke4EE

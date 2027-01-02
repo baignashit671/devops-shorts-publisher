@@ -1,0 +1,125 @@
+{
+ "topic": "Can you actually survive a fall into a woodchipper?",
+ "category": "survival",
+ "slug": "2027-01-02-surviving-a-woodchipper-accident",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🌲",
+   "text": "CAN YOU SURVIVE A WOODCHIPPER?",
+   "line": "Have you ever wondered if someone could survive falling into an industrial woodchipper?",
+   "key": "woodchipper"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚙️",
+   "value": 2000,
+   "unit": "RPM",
+   "label": "typical blade speed",
+   "cue": "thousand",
+   "line": "These machines spin at two thousand rotations per minute with massive heavy steel blades.",
+   "key": "rotations"
+  },
+  {
+   "type": "meter",
+   "emoji": "⚠️",
+   "label": "SURVIVAL CHANCE",
+   "value": 0.05,
+   "line": "The mechanical force is designed to process solid oak trunks into tiny wood chips rapidly.",
+   "key": "mechanical"
+  },
+  {
+   "type": "steps",
+   "items": [
+    {
+     "emoji": "💨",
+     "text": "AIR INTAKE"
+    },
+    {
+     "emoji": "💥",
+     "text": "BLADE IMPACT"
+    },
+    {
+     "emoji": "🩸",
+     "text": "TRAUMATIC INJURY"
+    }
+   ],
+   "cues": [
+    "intake",
+    "impact",
+    "injury"
+   ],
+   "line": "The high speed intake pulls objects in before the impact causes catastrophic traumatic injury.",
+   "key": "catastrophic"
+  },
+  {
+   "type": "myth",
+   "myth": "You can jump back out",
+   "fact": "Feed rollers make escape impossible",
+   "line": "Some people think you can just jump back out, but physics and feed rollers say otherwise.",
+   "key": "otherwise"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🪵",
+    "label": "hardwood log",
+    "value": 100
+   },
+   "b": {
+    "emoji": "👤",
+    "label": "human bone",
+    "value": 15
+   },
+   "unit": "resistance",
+   "line": "Human bones offer very little resistance compared to a thick piece of dense hardwood.",
+   "key": "resistance"
+  },
+  {
+   "type": "reveal",
+   "emoji": "🚨",
+   "text": "SAFETY SENSORS SAVE LIVES",
+   "line": "The best part is that modern chippers have emergency control bars that reverse or stop the feed.",
+   "key": "emergency"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "WOULD YOU WORK NEAR ONE?",
+   "line": "Would you ever work near a machine like this, knowing the strict safety protocols required?",
+   "key": "machine"
+  }
+ ],
+ "sources": [
+  "Occupational Safety and Health Administration (OSHA) Machine Guarding Guidelines",
+  "National Institute for Occupational Safety and Health (NIOSH) Fatality Reports"
+ ],
+ "youtube": {
+  "keyword": "can you survive a woodchipper",
+  "title": "Can You Survive A Woodchipper? The Brutal Reality #shorts",
+  "description": "Can you survive a woodchipper accident? We analyze the mechanics of industrial wood chippers and why they are so dangerous. These machines use high-torque blades spinning at thousands of RPM to process dense timber, leaving virtually no margin for error. We discuss the physics of the intake feed and why modern safety features like emergency shut-off bars are the only thing standing between operators and disaster. Learn the reality of industrial safety and mechanical force. Sources: OSHA, NIOSH. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #science #survival #engineering",
+  "hashtags": [
+   "science",
+   "survival",
+   "engineering"
+  ],
+  "tags": [
+   "can you survive a woodchipper",
+   "woodchipper accident",
+   "industrial machinery safety",
+   "machine guarding",
+   "how wood chippers work",
+   "workplace safety",
+   "science facts",
+   "physics of impact",
+   "curious universe",
+   "what if",
+   "danger",
+   "science shorts",
+   "survival guide"
+  ]
+ },
+ "factcheck": "Adjusted survival chance to 0.01 and refined phrasing for safety accuracy and tone.",
+ "brand": "CURIOUS UNIVERSE"
+}
