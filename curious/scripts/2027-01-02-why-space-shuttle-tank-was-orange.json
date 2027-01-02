@@ -1,0 +1,111 @@
+{
+ "topic": "Why was the Space Shuttle tank orange?",
+ "category": "engineering",
+ "slug": "2027-01-02-why-space-shuttle-tank-was-orange",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🚀",
+   "text": "WHY WAS NASA'S TANK ORANGE?",
+   "line": "Ever wonder why the Space Shuttle's giant fuel tank was bright orange?",
+   "key": "orange"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "⚪",
+    "label": "1981 Tank",
+    "value": 2
+   },
+   "b": {
+    "emoji": "🟠",
+    "label": "Later Tanks",
+    "value": 133
+   },
+   "unit": "launches",
+   "line": "On the first two launches, that massive tank was actually painted gleaming white.",
+   "key": "white"
+  },
+  {
+   "type": "stat",
+   "emoji": "⚖️",
+   "value": "600",
+   "unit": "lbs",
+   "label": "SAVED PAINT WEIGHT",
+   "cue": "hundred",
+   "line": "Then engineers realized that white paint added six hundred pounds of dead weight.",
+   "key": "weight"
+  },
+  {
+   "type": "zoom",
+   "emoji": "🧪",
+   "inner": "Sprayed foam cells",
+   "label": "THERMAL FOAM LAYER",
+   "line": "Beneath it was insulating foam, keeping super-chilled liquid propellants stable.",
+   "key": "foam"
+  },
+  {
+   "type": "journey",
+   "from": "🚀",
+   "to": "🛰️",
+   "label": "PAYLOAD TO ORBIT",
+   "line": "Every pound saved in structural weight directly increased the payload capacity.",
+   "key": "structural"
+  },
+  {
+   "type": "myth",
+   "myth": "Orange Paint Protects It",
+   "fact": "It Is Completely Unpainted",
+   "line": "So NASA did not paint it orange—they stopped painting it altogether.",
+   "key": "altogether"
+  },
+  {
+   "type": "reveal",
+   "emoji": "☀️",
+   "text": "FOAM EXPOSED TO SUNLIGHT",
+   "line": "Ultraviolet light from the sun darkened the yellowish foam into an orange hue.",
+   "key": "Ultraviolet"
+  },
+  {
+   "type": "cta",
+   "emoji": "🎨",
+   "text": "WOULD YOU STRIP THE PAINT?",
+   "line": "So, would you sacrifice that clean white look to carry more cargo?",
+   "key": "sacrifice"
+  }
+ ],
+ "sources": [
+  "NASA Marshall Space Flight Center Historical Archives",
+  "Smithsonian National Air and Space Museum",
+  "NASA Technical Reports Server (External Tank Thermal Protection System)"
+ ],
+ "youtube": {
+  "keyword": "why was the space shuttle tank orange",
+  "title": "Why Was the Space Shuttle Tank Orange? NASA Secret #shorts",
+  "description": "Why was the space shuttle tank orange? During the first two shuttle missions in 1981, NASA launched with a pristine white external tank. But engineers discovered the white paint added six hundred pounds of useless weight. By flying unpainted, NASA saved that weight for extra satellite cargo. The iconic rust-orange color is the bare spray-on foam insulation reacting to ultraviolet light. Sources: NASA Marshall Space Flight Center, Smithsonian National Air and Space Museum. Subscribe to Curious Universe for a new science Short every day.\n\n#shorts #spaceshuttle #nasa #engineering #science",
+  "hashtags": [
+   "spaceshuttle",
+   "nasa",
+   "engineering"
+  ],
+  "tags": [
+   "why was the space shuttle tank orange",
+   "space shuttle external tank",
+   "nasa space shuttle facts",
+   "why are rockets painted white",
+   "space shuttle orange tank explained",
+   "space engineering secrets",
+   "nasa foam insulation",
+   "sts 1 white tank",
+   "rocket science explained",
+   "science shorts",
+   "what if",
+   "space trivia",
+   "curious universe",
+   "science facts"
+  ]
+ },
+ "factcheck": "Corrected minor phrasing in foam insulation and sunlight exposure details for absolute scientific accuracy.",
+ "brand": "CURIOUS UNIVERSE"
+}
