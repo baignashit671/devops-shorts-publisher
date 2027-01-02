@@ -1,0 +1,111 @@
+{
+ "topic": "Why can't we launch garbage or nuclear waste into the Sun?",
+ "category": "space",
+ "slug": "2027-01-02-why-cant-we-shoot-trash-into-the-sun",
+ "theme": "ember",
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☀️",
+   "text": "SHOOT OUR TRASH INTO SUN?",
+   "line": "Why don't we just launch all our nuclear waste straight into the Sun?",
+   "key": "waste"
+  },
+  {
+   "type": "myth",
+   "myth": "EASY TO DUMP IN SUN",
+   "fact": "ORBITAL VELOCITY STOPS US",
+   "line": "It sounds like the ultimate incinerator, but orbital physics makes it nearly impossible.",
+   "key": "impossible"
+  },
+  {
+   "type": "compare",
+   "a": {
+    "emoji": "🌍",
+    "label": "EARTH SPEED",
+    "value": 67000
+   },
+   "b": {
+    "emoji": "🚀",
+    "label": "JET SPEED",
+    "value": 600
+   },
+   "unit": "mph",
+   "line": "Earth is hurtling sideways around the Sun at sixty-seven thousand miles per hour.",
+   "key": "sideways"
+  },
+  {
+   "type": "stat",
+   "emoji": "☀️",
+   "value": "67000",
+   "unit": "mph",
+   "label": "SIDEWAYS SPEED TO CANCEL",
+   "cue": "cancel",
+   "line": "To fall inward, a rocket has to cancel all that crazy sideways speed.",
+   "key": "cancel"
+  },
+  {
+   "type": "journey",
+   "from": "🌍",
+   "to": "✨",
+   "label": "LEAVE SOLAR SYSTEM",
+   "line": "It actually takes less fuel to throw trash completely out of our solar system!",
+   "key": "fuel"
+  },
+  {
+   "type": "meter",
+   "emoji": "🚀",
+   "label": "ROCKET FAILURE RISK",
+   "value": 0.85,
+   "line": "Worse, historical orbital rocket failure rates pose a severe risk.",
+   "key": "historical"
+  },
+  {
+   "type": "reveal",
+   "emoji": "☢️",
+   "text": "FALLOUT HAZARD UPON FAILURE",
+   "line": "The craziest part? An explosion could scatter hazardous material into the upper atmosphere.",
+   "key": "atmosphere"
+  },
+  {
+   "type": "cta",
+   "emoji": "🤔",
+   "text": "SHOULD WE DUMP TRASH IN SPACE?",
+   "line": "So should we ever risk shooting trash into space?",
+   "key": "space"
+  }
+ ],
+ "sources": [
+  "NASA Solar System Exploration",
+  "European Space Agency (ESA)",
+  "Scientific American"
+ ],
+ "youtube": {
+  "keyword": "shoot trash into the sun",
+  "title": "Why Can't We Shoot Trash Into the Sun? #shorts",
+  "description": "Why can't we just shoot trash into the Sun? It seems like the ultimate incinerator for radioactive waste and toxic garbage, but orbital mechanics makes it almost impossible. Earth orbits the Sun at sixty-seven thousand miles per hour, meaning a rocket must burn massive amounts of fuel just to cancel that sideways momentum. In fact, escaping the solar system entirely requires far less rocket fuel than diving into the Sun! Adding in the risk of a launch failure raining hazardous materials across Earth, solar dumping remains off the table.\n\nSources: NASA, ESA.\nSubscribe to Curious Universe for a new science Short every day.\n\n#shorts #space #physics #nasa #science",
+  "hashtags": [
+   "space",
+   "physics",
+   "nasa"
+  ],
+  "tags": [
+   "shoot trash into the sun",
+   "launch garbage into space",
+   "dump nuclear waste in sun",
+   "why not throw trash in sun",
+   "orbital mechanics",
+   "space trash disposal",
+   "can we shoot trash into space",
+   "parker solar probe",
+   "solar system escape velocity",
+   "physics of space travel",
+   "science shorts",
+   "what if",
+   "science facts",
+   "curious universe"
+  ]
+ },
+ "factcheck": "Refined rocket failure wording and atmospheric fallout phrasing for accurate science communication.",
+ "brand": "CURIOUS UNIVERSE"
+}
